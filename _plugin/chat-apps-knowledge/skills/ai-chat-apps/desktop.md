@@ -1,27 +1,27 @@
 # デスクトップアプリ機能マップ（ChatGPT・Gemini・Claude）
 
-最終確認日: 2026-11-18 ／ 対象: 3 アプリの Windows・macOS（・Linux）向けデスクトップアプリの、**WEB 版との差分だけ**
+最終確認日: 2026-12-28（各アプリのリリースノート・変更ログと、変更のあった記事の本文。ほかは 2026-11-18 の本文） ／ 対象: 3 アプリの Windows・macOS（・Linux）向けデスクトップアプリの、**WEB 版との差分だけ**
 
 WEB 版と同じ機能は各機能マップ（[chatgpt.md](chatgpt.md)・[gemini.md](gemini.md)・[claude-ai.md](claude-ai.md)）を見る。ここに書くのは、デスクトップにしか無い機能・入手と動作環境・WEB 版と挙動が違う点・管理者による配布。上限・料金の具体値は書かない（取り方は [SKILL.md](SKILL.md)）。OS の要件は記事どうしで食い違うことがあるので、回答では記事の本文で確かめる。
 
 ## 目次
 
 - [提供 OS と入手方法](#提供-os-と入手方法)
-- [ChatGPT デスクトップ](#chatgpt-デスクトップ) — New desktop app / ChatGPT Classic / Chat Bar / Appshots / Work with Apps / Screenshots / Built-in browser (ChatGPT) / Site tools / Computer use (ChatGPT) / Local work sync / Desktop-only plugins / Computer History / Voice in Desktop / ChatGPT desktop deployment
-- [Gemini デスクトップ](#gemini-デスクトップ) — Gemini for Mac / Gemini for Windows / Global shortcut (Gemini) / Share window / Speak to Window / Task on Mac / Remote control of Mac / Antigravity in the Gemini app
-- [Claude Desktop](#claude-desktop) — Install and release channel / Quick entry / Deep links / Desktop extensions (Desktop) / Cowork on Desktop / Computer use (Claude) / Built-in browser (Claude) / Dispatch / Code tab / Claude Desktop deployment / Claude Desktop on a cloud provider
+- [ChatGPT デスクトップ](#chatgpt-デスクトップ) — New desktop app / ChatGPT Classic / Chat Bar / Appshots / Work with Apps / Screenshots / Built-in browser (ChatGPT) / Site tools / Computer use (ChatGPT) / Local work sync / Desktop-only plugins / Computer History / Voice in Desktop / Skydive / ChatGPT desktop deployment
+- [Gemini デスクトップ](#gemini-デスクトップ) — Gemini for Mac / Gemini for Windows / Mini chat / Global shortcut (Gemini) / Share window / Speak to Window / Task on Mac / Computer use (Gemini) / Remote control of Mac / Antigravity in the Gemini app
+- [Claude Desktop](#claude-desktop) — Install and release channel / Quick entry / Quick write / Deep links / Desktop extensions (Desktop) / Cowork on Desktop / Computer use (Claude) / Built-in browser (Claude) / Dispatch / Code tab / Claude Desktop deployment / Claude Desktop on a cloud provider
 - [モバイルアプリ](#モバイルアプリ)
 
 ## 提供 OS と入手方法
 
-| アプリ  | Windows                                             | macOS                                            | Linux                                                          | 公式ページ                                                                                                                                                                                                                                                                           |
-| ------- | --------------------------------------------------- | ------------------------------------------------ | -------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| ChatGPT | あり（Microsoft Store。x64・arm64）                 | あり（Apple silicon・Intel）                     | public preview（2026-08-14〜。リリースノートのみ）             | [chatgpt.com/download](https://chatgpt.com/download)、[Downloading the ChatGPT macOS app](https://help.openai.com/en/articles/9275200-downloading-the-chatgpt-macos-app)、[Using the ChatGPT Windows app](https://help.openai.com/en/articles/9982051-using-the-chatgpt-windows-app) |
-| Gemini  | あり（2026-09-10〜。`GeminiSetup.exe`。x64・ARM64） | あり（2026-04-15〜。Apple silicon のみ。`.dmg`） | なし                                                           | [gemini.google/desktop](https://gemini.google/us/desktop/?hl=en)、[Use the Gemini app on Mac](https://support.google.com/gemini/answer/17011627?hl=en)、[Use the Gemini app for Windows](https://support.google.com/gemini/answer/18263854?hl=en)                                    |
-| Claude  | あり（MSIX。x64・arm64）                            | あり（Universal。`.pkg`）                        | beta（apt リポジトリ推奨。computer use・dictation は使えない） | [claude.com/download](https://claude.com/download)、[Install Claude Desktop](https://support.claude.com/en/articles/10065433-install-claude-desktop)                                                                                                                                 |
+| アプリ  | Windows                                             | macOS                                                         | Linux                                                          | 公式ページ                                                                                                                                                                                                                                                                           |
+| ------- | --------------------------------------------------- | ------------------------------------------------------------- | -------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| ChatGPT | あり（Microsoft Store。x64・arm64）                 | あり（Apple silicon。Intel は 2027-01-15 に公式サポート終了） | public preview（2026-08-14〜。リリースノートのみ）             | [chatgpt.com/download](https://chatgpt.com/download)、[Downloading the ChatGPT macOS app](https://help.openai.com/en/articles/9275200-downloading-the-chatgpt-macos-app)、[Using the ChatGPT Windows app](https://help.openai.com/en/articles/9982051-using-the-chatgpt-windows-app) |
+| Gemini  | あり（2026-09-10〜。`GeminiSetup.exe`。x64・ARM64） | あり（2026-04-15〜。Apple silicon のみ。`.dmg`）              | なし                                                           | [gemini.google/desktop](https://gemini.google/us/desktop/?hl=en)、[Use the Gemini app on Mac](https://support.google.com/gemini/answer/17011627?hl=en)、[Use the Gemini app for Windows](https://support.google.com/gemini/answer/18263854?hl=en)                                    |
+| Claude  | あり（MSIX。x64・arm64）                            | あり（Universal。`.pkg`）                                     | beta（apt リポジトリ推奨。computer use・dictation は使えない） | [claude.com/download](https://claude.com/download)、[Install Claude Desktop](https://support.claude.com/en/articles/10065433-install-claude-desktop)                                                                                                                                 |
 
 - 3 つとも無料プランで入れられる。デスクトップ固有の機能の多くはプラン・OS で絞られる（各節）
-- **ネイティブ機能の OS 差が大きい。** Gemini の Windows 版は WEB 版とほぼ同じ「専用ウィンドウ」で、画面共有・Speak to Window・Task のローカルファイル操作は Mac だけ（「順次 Windows にも」と製品ページ）。ChatGPT の Work with Apps・Record・Meetings・Computer History も macOS だけ。Claude の Quick entry は記事上 macOS のみ
+- **ネイティブ機能の OS 差が大きい。** Gemini の Windows 版には 2026-12-15 からミニチャット・画面共有・ローカルフォルダが加わったが、Speak to Window・Computer use・Apple 純正アプリの接続は Mac だけ。ChatGPT の Work with Apps・Record・Meetings・Computer History も macOS だけ。Claude の Quick entry は記事上 macOS のみ
 - 同じアカウントなら履歴は WEB 版と同期する。例外: ChatGPT のローカルの Work 会話と Codex の履歴、Claude の Team・Enterprise のローカル Cowork セッションと [cloud provider 版](#claude-desktop-on-a-cloud-provider) は端末に残る
 
 ## ChatGPT デスクトップ
@@ -31,14 +31,14 @@ WEB 版と同じ機能は各機能マップ（[chatgpt.md](chatgpt.md)・[gemini
 ### New desktop app
 
 - **概要**: 2026-07-09 に作り直したアプリ。Chat・Work・Codex を 1 つにまとめた。Work は許可を得てローカルファイル・デスクトップアプリを使う。クラウドで動く Work の会話は web・モバイルと同期し、ローカルの会話は手元にだけ残る。Codex は web では選べない（モバイルの **Remote** タブから見られる）
-- **入口**: メニューで ChatGPT か Codex を選び、ChatGPT では入力欄の上の Chat / Work のトグル。短い質問は New chat の右の Quick chat アイコン
+- **入口**: メニューで ChatGPT か Codex を選ぶ。2026-12-14 から Chat / Work のトグルは無くなり、同じ会話で使う（未統合のアカウントには残る。[chatgpt.md の ChatGPT Work](chatgpt.md#chatgpt-work)）
 - **公式ページ**: [ChatGPT desktop app](https://learn.chatgpt.com/docs/app)、[for Windows](https://learn.chatgpt.com/docs/windows/windows-app)（Store・`winget`、Windows sandbox・WSL2）、[for Linux](https://learn.chatgpt.com/docs/linux/linux-app)（preview。対応ディストリビューションとパッケージ）、[Moving to the new ChatGPT desktop app](https://help.openai.com/en/articles/20001276-moving-to-the-new-chatgpt-desktop-app)、リリースノート（2026-07-09・07-16）
 - **プラン・提供範囲**: macOS・Windows の全プラン（2026-07-16）。Work は Plus・Pro・Business・Enterprise。根拠: 20001276・6825453・chatgpt.com/download
-- **注意**: Windows の Store ID は新アプリが `9PLM9XGG6VKS`（ChatGPT Learn）、記事 9982051 に書かれた `9NT1R1C2HH7J` は旧アプリ側。9982051 は今も「有料プラン向けの early version」と書き、リリースノートの「all plans」と食い違う。Codex の中身は ChatGPT アプリの機能マップの範囲外（`codex-docs`）
+- **注意**: Windows の Store ID は新アプリが `9PLM9XGG6VKS`（ChatGPT Learn）、記事 9982051 に書かれた `9NT1R1C2HH7J` は旧アプリ側。9982051 は今も「有料プラン向けの early version」と書き、リリースノートの「all plans」と食い違う。Codex の中身は ChatGPT アプリの機能マップの範囲外（`codex-docs`）。9982051 は冒頭で「ChatGPT Classic の手順」と明記するようになった。Intel Mac は 2027-01-15 で公式サポート終了（入れたものは止まらない。[End of Intel Mac support](https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex)）
 
 ### ChatGPT Classic
 
-- **概要**: 作り直し前のデスクトップアプリの新しい名前。残して使い続けられ、モデル更新・修正・セキュリティ更新は続くが、新しいエージェント機能は来ない
+- **概要**: 作り直し前のデスクトップアプリ。**2027-01-30 に終了予定**（macOS・Windows）。それまでは使えるが、新しいエージェント機能は来ない
 - **公式ページ**: [Moving to the new ChatGPT desktop app](https://help.openai.com/en/articles/20001276-moving-to-the-new-chatgpt-desktop-app)
 - **注意**: Chat Bar・Work with Apps・スクリーンショット・Record の記事は Classic の記述。macOS（旧アプリ）の Voice は 2026-01-15 に終了
 
@@ -47,8 +47,8 @@ WEB 版と同じ機能は各機能マップ（[chatgpt.md](chatgpt.md)・[gemini
 - **別名**: Companion window（Windows と古いリリースノート）
 - **概要**: どの画面からでも呼べる小さな入力ウィンドウ。質問・ファイル添付・スクリーンショット・写真撮影
 - **入口**: macOS は ⌥+Space かメニューバーのアイコン（変更は "ChatGPT -> Settings -> Keyboard Shortcut"）。Windows は Alt + Space（アプリ起動中のみ。変更は "Settings > App > Companion window hotkey"）
-- **公式ページ**: [How to launch the Chat Bar](https://help.openai.com/en/articles/9295241-how-to-launch-the-chat-bar)、[Using the ChatGPT Windows app](https://help.openai.com/en/articles/9982051-using-the-chatgpt-windows-app)
-- **プラン・提供範囲**: macOS・Windows。プランの記載なし。根拠: 9295241・9982051
+- **公式ページ**: [Using the Chat Bar, files, and screenshots in ChatGPT Classic for Mac](https://help.openai.com/en/articles/9295234-using-the-chat-bar-files-and-screenshots-in-chatgpt-classic-for-mac)、[Using the ChatGPT Windows app](https://help.openai.com/en/articles/9982051-using-the-chatgpt-windows-app)
+- **プラン・提供範囲**: macOS・Windows。プランの記載なし。根拠: 9295234・9982051
 - **注意**: ヘルプの記事は Classic の記述。ChatGPT Learn には Chat Bar・Alt + Space の記述が無く（2026-11-18、llms.txt と app・windows-app のページで確認）、新アプリでは画面を渡すのは下の Appshots、短い質問は Quick chat。新アプリで Chat Bar が残っているかは未確認と明示する
 
 ### Appshots
@@ -63,7 +63,7 @@ WEB 版と同じ機能は各機能マップ（[chatgpt.md](chatgpt.md)・[gemini
 
 - **概要**: IDE・ターミナル・メモアプリの内容（開いているペインの末尾か選択範囲）を読み取って会話に付ける。IDE では差分を作って直接適用もできる
 - **入口**: Chat Bar の "Work with Apps"、"ChatGPT > Settings > Work with Apps > Manage Apps"。macOS の Accessibility 許可が要り、VS Code 系は拡張 `openai.chatgpt` が要る
-- **公式ページ**: [Work with Apps on macOS](https://help.openai.com/en/articles/10119604-work-with-apps-on-macos)（対応アプリの一覧あり）、[How to install the Work with Apps Visual Studio Code extension](https://help.openai.com/en/articles/10128592-how-to-install-the-work-with-apps-visual-studio-code-extension)
+- **公式ページ**: [Work with Apps on macOS](https://help.openai.com/en/articles/10119604-work-with-apps-on-macos)（対応アプリの一覧あり）、[How to install the Work with Apps Visual Studio Code extension](https://help.openai.com/en/articles/10128592-installing-the-work-with-apps-extension-for-chatgpt-classic-on-mac)
 - **プラン・提供範囲**: **macOS のみ**。Enterprise・Edu は管理者が無効にできる。根拠: 10119604
 - **注意**: Classic 時代の記述。新アプリでは Work（ローカル）がアプリ操作を担う
 
@@ -71,8 +71,8 @@ WEB 版と同じ機能は各機能マップ（[chatgpt.md](chatgpt.md)・[gemini
 
 - **概要**: ウィンドウ・画面のスクリーンショット、カメラの写真を添付する
 - **入口**: macOS は "Plus icon > Take Screenshot"（ショートカットあり）。Windows は Snipping Tool 経由
-- **公式ページ**: [ChatGPT macOS app - Screenshot Tool](https://help.openai.com/en/articles/9295245-chatgpt-macos-app-screenshot-tool)、[File Uploads and Photos](https://help.openai.com/en/articles/9295234-chatgpt-macos-app-file-uploads-and-photos)、保持は [How is data retained in the macOS app](https://help.openai.com/en/articles/9268871-how-is-data-retained-in-the-macos-app)
-- **プラン・提供範囲**: macOS・Windows。根拠: 9295245・10003026
+- **公式ページ**: [Using the Chat Bar, files, and screenshots in ChatGPT Classic for Mac](https://help.openai.com/en/articles/9295234-using-the-chat-bar-files-and-screenshots-in-chatgpt-classic-for-mac)、保持は [How is data retained in the macOS app](https://help.openai.com/en/articles/9268871-data-retention-in-the-chatgpt-macos-app)
+- **プラン・提供範囲**: macOS・Windows。根拠: 9295234・10003026
 - **注意**: 添付はクラウドに保存され、保持期間は web と同じ
 
 ### Built-in browser (ChatGPT)
@@ -124,6 +124,14 @@ WEB 版と同じ機能は各機能マップ（[chatgpt.md](chatgpt.md)・[gemini
 - **プラン・提供範囲**: macOS・Windows。料金・上限はデスクトップ用に別建て。根拠: 20001274
 - **注意**: Voice in Chat の提供先は web・iOS・Android と書かれている
 
+### Skydive
+
+- **概要**: 画面を見せながら、アプリの操作を教わる・代わりにやらせる。声でも文字でも頼める（2026-12-14〜）
+- **入口**: サイドバーの下の **Skydive**
+- **公式ページ**: [Using Skydive on Mac and Windows](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows)
+- **プラン・提供範囲**: Pro は EEA・英国・スイスを除く。Business の Premium は全提供地域。Plus と Business の Standard は「試せる」（条件は本文）。根拠: 20001745
+- **注意**: 待ち受け中も使用量を消費する。リリースノート（12-14）は Mac だけ、記事は Mac と Windows
+
 ### ChatGPT desktop deployment
 
 - **概要**: Windows は Microsoft Store 版を Intune 等の MDM や `winget` で配る。内蔵ブラウザは Chrome の Enterprise ポリシーを受け付ける（デバイス単位のみ）。macOS のアプリ許可リスト用に Team ID・証明書の値が公開されている。Work・Codex の使用量は "Settings > Usage & billing"
@@ -145,11 +153,18 @@ WEB 版と同じ機能は各機能マップ（[chatgpt.md](chatgpt.md)・[gemini
 
 ### Gemini for Windows
 
-- **概要**: 2026-09-10 公開。ショートカットで呼べる専用ワークスペースで、中身は WEB 版とほぼ同じ。Mac のネイティブ機能は「順次」
+- **概要**: 2026-09-10 公開。2026-12-15 からミニチャット・画面共有・Task のローカルフォルダに対応
 - **入口**: gemini.google/desktop の **Download**（`GeminiSetup.exe`）。タスクバー・システムトレイのアイコン。更新は起動時の通知の **Click Restart to update**
 - **公式ページ**: [Use the Gemini app for Windows](https://support.google.com/gemini/answer/18263854?hl=en)（動作要件あり）、[The Gemini app is now on Windows](https://blog.google/innovation-and-ai/products/gemini-app/gemini-app-now-on-windows/)
 - **プラン・提供範囲**: Windows 10 以上、無料、アカウント条件は Mac と同じ。根拠: 18263854
-- **注意**: skills の提供面について食い違いがある。リリースノート 2026.10.13 は「Windows・macOS のデスクトップアプリ、全ティア」、skills の記事 17094296 は「モバイル・Mac・web」で Windows が無い（17094296 は tav extract で取れた版で、古い可能性がある）
+- **注意**: ローカルフォルダは Windows 11 24H2 以降で、Tasks が使える地域だけ（18263854）。skills の提供面は食い違う。リリースノート 2026.10.13 は「Windows・macOS のデスクトップアプリ」、17094296 は「モバイル・Mac・web」で Windows が無い（2026-12-28 も同じ）
+
+### Mini chat
+
+- **概要**: 使用中のアプリの上に出る小さなチャット（Windows。2026-12-15〜）
+- **入口**: Alt + G。全画面のチャットは Alt + Shift + G
+- **公式ページ**: [Use the Gemini app for Windows](https://support.google.com/gemini/answer/18263854?hl=en)
+- **プラン・提供範囲**: Workspace を含む全ユーザー。根拠: リリースノート 2026.12.15
 
 ### Global shortcut (Gemini)
 
@@ -162,10 +177,10 @@ WEB 版と同じ機能は各機能マップ（[chatgpt.md](chatgpt.md)・[gemini
 ### Share window
 
 - **概要**: 開いているウィンドウを共有し、その内容を前提に答えさせる
-- **入口**: ヘルプは "Add files and tools > Share window"。製品ページは両方の ⌘ キー（⌘ + ⌘）
-- **公式ページ**: [Use the Gemini app on Mac](https://support.google.com/gemini/answer/17011627?hl=en)、製品ページ
-- **プラン・提供範囲**: **Mac のみ**。macOS の Screen & System Audio Recording と Accessibility の許可が要る。根拠: 17011627
-- **注意**: ⌘ + ⌘ はヘルプに無い。継続配信か 1 回のスナップショットかは公式に記載なし
+- **入口**: Mac のヘルプは "Add files and tools > Share window"、製品ページは両方の ⌘ キー。Windows は **Share screen** → ウィンドウを選ぶ → **Continue**
+- **公式ページ**: [Use the Gemini app on Mac](https://support.google.com/gemini/answer/17011627?hl=en)、[Use the Gemini app for Windows](https://support.google.com/gemini/answer/18263854?hl=en)、製品ページ
+- **プラン・提供範囲**: Mac と Windows（2026-12-15〜、Workspace を含む）。Mac は Screen & System Audio Recording と Accessibility の許可が要る。根拠: 17011627・18263854
+- **注意**: Windows では共有を止めるまで有効で、送信のたびに新しいスクリーンショットを撮る（18263854）。Mac の動きは記載なし
 
 ### Speak to Window
 
@@ -179,8 +194,15 @@ WEB 版と同じ機能は各機能マップ（[chatgpt.md](chatgpt.md)・[gemini
 - **概要**: Connected folders に追加した Mac のフォルダのファイルを分析・編集・整理し、文書化・メール送信まで行う。作業中は一時バックアップを作る
 - **入口**: テキストボックス下の **Task** → **Connected folders** の Add Mac folder
 - **公式ページ**: [Assign tasks in the Gemini app on Mac](https://support.google.com/gemini/answer/17208717?hl=en)、リリースノート 2026.06.30・2026.11.17
-- **プラン・提供範囲**: Mac、「tasks が使える地域」。2026.06.30 時点は英語・Google AI Ultra・18 歳以上。2026.11.17 に Tasks in Gemini が日本を含む 6 か国で無料展開（Mac のローカルファイル操作にも及ぶかは書かれていない）。根拠: 17208717・リリースノート
-- **注意**: 「Gemini Spark」と「Tasks in Gemini」の関係（改名か）は明記されていない。タスク一般は [gemini.md の Tasks](gemini.md#tasks) を見る。クラウド同期フォルダを入れたときのデータ共有の注意が記事にある
+- **プラン・提供範囲**: Tasks が使える地域（日本を含む。有料プランの条件は無い。[gemini.md の Tasks](gemini.md#tasks)）。根拠: 17208717・17094507
+- **注意**: タスク一般は [gemini.md の Tasks](gemini.md#tasks) を見る。Windows にも同じ機能がある（[Gemini for Windows](#gemini-for-windows)）。クラウド同期フォルダを入れたときのデータ共有の注意が記事にある
+
+### Computer use (Gemini)
+
+- **概要**: Mac のファイル・デスクトップアプリ・Web をまたぐ作業を、専用の仮想ディスプレイで代わりにやらせる。アプリごとに許可する
+- **公式ページ**: リリースノート 2026.12.15（https://gemini.google/release-notes/ ）。ヘルプ記事は未特定
+- **プラン・提供範囲**: Mac のみ。2026-12-15 から無料プランでも使える（18 歳以上・個人アカウント・英語。米国・インド・日本・韓国）。根拠: リリースノート
+- **注意**: 同じ日に Apple のメール・メモ・リマインダー・カレンダー・メッセージの接続も出た（米国・英語）
 
 ### Remote control of Mac
 
@@ -199,7 +221,7 @@ WEB 版と同じ機能は各機能マップ（[chatgpt.md](chatgpt.md)・[gemini
 
 ## Claude Desktop
 
-情報源: ヘルプの "Claude Desktop" 節（`webref_cli.py search desktop --source claude`）と、[release notes](https://support.claude.com/en/articles/12138966-release-notes)（Desktop を含む 1 本）。設定画面は新レイアウト（`Settings > Desktop app` にまとまる）と旧レイアウト（`Settings > System`・`Settings > Extensions`・`Settings > Developer`）を併記した記事が多い。診断は `Help > Troubleshooting`。
+情報源: ヘルプの "Claude Desktop" 節（`webref_cli.py search desktop --source claude`）と、[変更ログ](https://claude.com/changelog)（Desktop を含む。取り方は [claude-ai.md の情報源](claude-ai.md#情報源)）。設定画面は新レイアウト（`Settings > Desktop app` にまとまる）と旧レイアウト（`Settings > System`・`Settings > Extensions`・`Settings > Developer`）を併記した記事が多い。診断は `Help > Troubleshooting`。
 
 ### Install and release channel
 
@@ -215,7 +237,15 @@ WEB 版と同じ機能は各機能マップ（[chatgpt.md](chatgpt.md)・[gemini
 - **入口**: 既定は Option の 2 回押し。`Settings > Desktop app`（旧 `Settings > System`）の **Quick access shortcut**・**Voice shortcut**
 - **公式ページ**: [Use quick entry with Claude Desktop on Mac](https://support.claude.com/en/articles/12626668-use-quick-entry-with-claude-desktop-on-mac)
 - **プラン・提供範囲**: 全プラン、macOS（Screen recording・Accessibility・Speech recognition の許可が要る）。根拠: 12626668
-- **注意**: 対応 OS が記事で食い違う。12626668 は「macOS のみ、Windows では使えない」、10065433 とダウンロードページは Linux（X11）で Quick Entry のホットキーが動くと書く。必要な macOS の版も 12626668 とアプリ本体の要件で違う。Windows の dictation の記事は無い
+- **注意**: 対応 OS が記事で食い違う。12626668 は「macOS のみ、Windows では使えない」、10065433 とダウンロードページは Linux（X11）で Quick Entry のホットキーが動くと書く（2026-11-18）。Windows で音声入力をしたいなら [Quick write](#quick-write)
+
+### Quick write
+
+- **概要**: キーを押している間に話すと、どのアプリのカーソル位置にも文字が入る。別のキーで下書き・編集・質問も頼める（2026-12-17〜）
+- **入口**: **Settings > Desktop app**（旧 **Settings > System**）→ **Quick write** の **Dictate anywhere**
+- **公式ページ**: [Use quick write in Claude Desktop](https://support.claude.com/en/articles/18981055-use-quick-write-in-claude-desktop)
+- **プラン・提供範囲**: beta。Free・Pro・Max・Ultra。macOS 14 以上・Windows・Linux（X11）。根拠: 18981055
+- **注意**: Quick entry（macOS のみ）とは別物。依頼はチャット履歴に残らないが、使用量は消費する
 
 ### Deep links
 
@@ -243,7 +273,7 @@ WEB 版と同じ機能は各機能マップ（[chatgpt.md](chatgpt.md)・[gemini
 - **概要**: スクリーンショットを撮り、クリック・入力でデスクトップアプリを操作する。connector → ブラウザ → 画面操作の順に手段を選ぶ。アプリごとの許可とブロックリスト
 - **入口**: `Settings > Capabilities` → **Computer use**（無ければ `Settings > System`）
 - **公式ページ**: [Let Claude use your computer in Cowork](https://support.claude.com/en/articles/14128542-let-claude-use-your-computer-in-cowork)
-- **プラン・提供範囲**: beta。**Pro・Max・Ultra のみ**（本文に "Team and Enterprise plans don't have access to computer use at this time." とある）。Desktop の Cowork と Claude Code、Mac・Windows（Linux 不可）。根拠: 14128542・10065433
+- **プラン・提供範囲**: **Pro・Max・Ultra**（一般提供）。Team・Enterprise は 2026-11-20 から beta で、オーナーがオンにすると新しい Claude experience と Claude Code で使える（"Cowork" を選んだタスクでは不可）。Mac・Windows（Linux 不可）。根拠: 14128542・10065433
 - **注意**: パソコンが起きていて Desktop が開いている必要がある
 
 ### Built-in browser (Claude)
@@ -256,11 +286,11 @@ WEB 版と同じ機能は各機能マップ（[chatgpt.md](chatgpt.md)・[gemini
 
 ### Dispatch
 
-- **概要**: スマホから送った指示を手元の Desktop で実行させる 1 本の続いたスレッド
-- **入口**: Cowork の左パネル → "Dispatch" → "Get started"
-- **公式ページ**: [Assign tasks from anywhere in Claude Cowork](https://support.claude.com/en/articles/13947068-assign-tasks-from-anywhere-in-claude-cowork)
-- **プラン・提供範囲**: 一部の Pro・Max・Ultra の限定 beta で、新規ユーザーは使えない。根拠: 13947068
-- **注意**: ダウンロードページは今も宣伝している。新しく始めるならクラウドの Cowork が代わり
+- **概要**: スマホから送った指示を手元の Desktop で実行させる機能。**2026-12-11 に終了済み**
+- **入口**: なし。データの取り出しは **Settings > Desktop app** の **Dispatch is going away**（**Copy to project**／**Download files**。告知から 30 日以上は残る）
+- **公式ページ**: [What happened to Dispatch in Claude Cowork](https://support.claude.com/en/articles/13947068-what-happened-to-dispatch-in-claude-cowork)
+- **プラン・提供範囲**: なし。根拠: 13947068・[変更ログ](https://claude.com/changelog/dispatch-is-now-retired)
+- **注意**: 代わりはクラウドの Cowork か新版 projects（beta）。Claude Code の Remote Control は影響を受けない
 
 ### Code tab
 
@@ -284,6 +314,6 @@ WEB 版と同じ機能は各機能マップ（[chatgpt.md](chatgpt.md)・[gemini
 
 機能マップは作っていない。WEB 版の各節の「プラン・提供範囲」にモバイルの可否が書いてあればそれを使い、無ければ次の情報源から探す。
 
-- ChatGPT: 専用の記事は少ない（[ChatGPT iOS and Android app FAQ](https://help.openai.com/en/articles/8142208-chatgpt-ios-and-android-app-faq) ほか数本）。モバイルの差分は主にリリースノートと各機能の記事の中
+- ChatGPT: 専用の記事は少ない（[ChatGPT iOS and Android app FAQ](https://help.openai.com/en/articles/8142208-using-the-chatgpt-mobile-app-classic-experience) ほか数本）。モバイルの差分は主にリリースノートと各機能の記事の中
 - Gemini: 記事のプラットフォームタブで分かれる。`co=GENIE.Platform%3DAndroid`・`%3DiOS` を付けて取る
 - Claude: ヘルプに "Claude Mobile apps" 節がある（`webref_cli.py search mobile --source claude`）

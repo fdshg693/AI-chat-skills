@@ -1,8 +1,8 @@
 ---
 source: https://help.openai.com/en
-fetched_at: 2026-12-06T15:22:45.697257+00:00
-generated_at: 2026-12-06T15:22:45.697366+00:00
-articles: 506
+fetched_at: 2026-12-28T02:40:58.125563+00:00
+generated_at: 2026-12-28T02:40:58.125746+00:00
+articles: 526
 ---
 
 # OpenAI Help Center (help.openai.com/en)
@@ -23,7 +23,7 @@ articles: 506
 - [How to use the OpenAI API for Q&A or to build a chatbot?](https://help.openai.com/en/articles/6643167-how-to-use-the-openai-api-for-qa-or-to-build-a-chatbot): Learn how to use embeddings and the Chat Completions API to build a question-answering application.
 - [IP allowlisting for OpenAI API](https://help.openai.com/en/articles/20001201-ip-allowlisting-for-openai-api): Restrict which IP addresses can access your OpenAI API.
 - [Migrating from GPT-4.x to GPT-6 Luna](https://help.openai.com/en/articles/20001600-migrating-from-gpt-4x-to-gpt-6-luna): Evaluate GPT-6 Luna, compare cost and performance, and plan your migration from GPT-4.x.
-- [OpenAI CSAM Image Classifier access and data retention](https://help.openai.com/en/articles/20001655-openai-csam-image-classifier-access-and-data-retention): Learn about access to the OpenAI CSAM Image Classifier and OpenAI’s data retention policy for submitted images.
+- [OpenAI CSAM Image Classifier access and data retention](https://help.openai.com/en/articles/20001655-openai-csam-image-classifier-access-and-data-retention): Learn how organizations, including trust and safety vendors, can apply to use the OpenAI CSAM Image Classifier and how OpenAI handles submitted images.
 - [Prompt management in Playground](https://help.openai.com/en/articles/9824968-prompt-management-in-playground): High-quality prompts to kickstart every successful integration
 - [Responses API support on Amazon Bedrock](https://help.openai.com/en/articles/20001254-responses-api-support-on-amazon-bedrock): Learn how AWS operates an OpenAI-compatible Responses API implementation for supported OpenAI models on Amazon Bedrock.
 - [Sharing feedback, evaluation and fine-tuning data, and API inputs and outputs with OpenAI](https://help.openai.com/en/articles/10306912-sharing-feedback-evaluation-and-fine-tuning-data-and-api-inputs-and-outputs-with-openai): Manage how your organization shares API feedback, evaluation data, fine-tuning data, and inputs or outputs with OpenAI.
@@ -75,7 +75,7 @@ articles: 506
 
 - [Fast mode FAQ](https://help.openai.com/en/articles/11647665-fast-mode-faq): Frequently asked questions about Fast mode and the Ultrafast service tier.
 - [Is the Moderation endpoint free to use?](https://help.openai.com/en/articles/4936833-is-the-moderation-endpoint-free-to-use): Learn about the cost of using the Moderation endpoint.
-- [Is there an SLA for latency guarantees on the various engines?](https://help.openai.com/en/articles/5008641-is-there-an-sla-for-latency-guarantees-on-the-various-engines): Learn how to contact OpenAI about latency requirements and check current or historical uptime on the OpenAI Status page.
+- [Is there an SLA for latency guarantees on the various engines?](https://help.openai.com/en/articles/5008641-is-there-an-sla-for-latency-guarantees-on-the-various-engines): Check whether your API service tier includes a latency guarantee and where to find uptime information.
 - [Reviewing API usage and costs](https://help.openai.com/en/articles/10478918-reviewing-api-usage-and-costs): Review API activity in Analytics, check token counts in API responses, and understand project filters, exports, and Scale Tier costs.
 - [Understanding and counting tokens](https://help.openai.com/en/articles/4936856-understanding-and-counting-tokens): Learn how input, output, cached, and reasoning tokens affect API usage, model limits, and costs.
 
@@ -88,10 +88,10 @@ articles: 506
 - [Advanced Account Security](https://help.openai.com/en/articles/20001221-advanced-account-security): Learn how to enroll in Advanced Account Security, what protections it adds, and who can use it.
 - [ChatGPT and API services in unsupported countries and territories](https://help.openai.com/en/articles/9131992-chatgpt-and-api-services-in-unsupported-countries-and-territories): Understand how unsupported countries, territories, and payment methods affect access to ChatGPT and the API.
 - [ChatGPT Desktop Referral Promotions](https://help.openai.com/en/articles/20001271-chatgpt-desktop-referral-promotions): Terms for ChatGPT Desktop referral offers
-- [Flexible pricing for the Enterprise, Edu, and Business plans](https://help.openai.com/en/articles/11487671-flexible-pricing-for-the-enterprise-edu-and-business-plans): Frequently asked questions and key information about flexible pricing.
+- [Flexible pricing for the Enterprise, Edu, and Business plans](https://help.openai.com/en/articles/11487671-flexible-pricing-for-the-enterprise-edu-and-business-plans): Learn how your workspace pays for ChatGPT usage and what to check when you reach a limit.
 - [How can I contact sales?](https://help.openai.com/en/articles/9047878-how-can-i-contact-sales): Learn how to connect with OpenAI’s Sales team for Enterprise or API needs.
 - [How do I get access to OpenAI's Discord server?](https://help.openai.com/en/articles/9092629-how-do-i-get-access-to-openais-discord-server): Join OpenAI's official Discord server and complete the verification needed to access the community.
-- [Multi‑currency billing](https://help.openai.com/en/articles/10421635-multicurrency-billing): Learn about which currencies and payment methods you can use to pay for your ChatGPT subscription
+- [Multi‑currency billing](https://help.openai.com/en/articles/10421635-multicurrency-billing): Learn which currencies and payment methods you can use for your ChatGPT subscription.
 - [My account was deactivated because I didn't verify my age in time.](https://help.openai.com/en/articles/9047784-my-account-was-deactivated-because-i-didnt-verify-my-age-in-time): How to deal with expired age verification.
 - [OpenAI + Yubico YubiKey bundle](https://help.openai.com/en/articles/20001269-openai-yubico-yubikey-bundle): Learn about the YubiKey bundle for eligible OpenAI users.
 - [Passkeys to secure your OpenAI account](https://help.openai.com/en/articles/20001039-passkeys-to-secure-your-openai-account): Learn how passkeys work and how to add or manage passkeys for your OpenAI account.
@@ -99,7 +99,7 @@ articles: 506
 - [Taiwan VAT and eGUI](https://help.openai.com/en/articles/11173733-taiwan-vat-and-egui): Understand Taiwan VAT charges and find or download your electronic Government Uniform Invoice.
 - [Troubleshooting “deleted or deactivated” account errors](https://help.openai.com/en/articles/8958977-troubleshooting-deleted-or-deactivated-account-errors): Learn what the deleted or deactivated account message means and how to get help with account access.
 - [Updating billing information, Tax ID, and VAT ID](https://help.openai.com/en/articles/9038389-updating-billing-information-tax-id-and-vat-id): Learn how to update billing information, Tax ID, and VAT ID for ChatGPT and OpenAI API accounts.
-- [Why Am I Being Asked to Verify My Login?](https://help.openai.com/en/articles/9889414-why-am-i-being-asked-to-verify-my-login): Understand login verification requests and troubleshoot one-time passwords or push-notification approvals.
+- [Why am I being asked to verify my login?](https://help.openai.com/en/articles/9889414-why-am-i-being-asked-to-verify-my-login): Understand login verification requests and troubleshoot one-time passwords or push-notification approvals.
 - [Why am I getting "Sorry, you have been blocked" Error?](https://help.openai.com/en/articles/7967834-why-am-i-getting-sorry-you-have-been-blocked-error): Resolve Cloudflare access blocks by checking your VPN, network location, or temporary IP restrictions.
 
 ## Account, login and billing > Account management
@@ -155,23 +155,24 @@ articles: 506
 
 - [How many times can I use the same phone number to complete the phone verification associated with an OpenAI account's first API key generation?](https://help.openai.com/en/articles/8983031-how-many-times-can-i-use-the-same-phone-number-to-complete-the-phone-verification-associated-with-an-openai-accounts-first-api-key-generation): Learn the three-account limit for phone verification during initial API key generation and when a phone number may be reused after account deletion.
 - [How to change the phone number associated with your account](https://help.openai.com/en/articles/9135134-how-to-change-the-phone-number-associated-with-your-account): Article includes confirmation that changing the phone number for your account is not supported
-- [What does phone verification look like?](https://help.openai.com/en/articles/8983040-what-does-phone-verification-look-like): Learn about phone verification for Codex in the ChatGPT desktop app and first API key creation, and what to do if you cannot complete it.
+- [What does phone verification look like?](https://help.openai.com/en/articles/8983040-what-does-phone-verification-look-like): Learn about phone verification for Codex in the ChatGPT desktop app, Codex CLI sign-in with a ChatGPT account, and first API key creation, and what to do if you cannot complete it.
 
 ## ChatGPT
 
 - [1-800-ChatGPT - Calling and Messaging ChatGPT with your phone](https://help.openai.com/en/articles/10193193-1-800-chatgpt-calling-and-messaging-chatgpt-with-your-phone): Learn how to call or message ChatGPT by phone, including availability, usage limits, privacy, and troubleshooting.
-- [About ChatGPT Pro tiers](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers): Information about our paid subscription plan, Pro.
+- [About ChatGPT Pro tiers](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers): Compare the prices, included usage, and features of ChatGPT Pro 100, Pro 200, and Pro 500.
 - [Age prediction in ChatGPT](https://help.openai.com/en/articles/12652064-age-prediction-in-chatgpt): Learn why your account’s age category can change, how teen protections apply, and how to verify your age.
+- [Agentic tools in ChatGPT](https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt): Ask questions and use tools in ChatGPT, or switch to Codex for software development.
 - [API credits benefit for eligible ChatGPT subscriptions](https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions): Learn eligibility, activation, monthly grants, API usage, billing, and subscription changes for the ChatGPT-linked API credits benefit.
 - [Astra for Law](https://help.openai.com/en/articles/20001528-astra-for-law): Learn about Astra for Law’s legal research capabilities, access requirements, and legal plugins.
+- [Bringing Chat and Work together in ChatGPT](https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt): You can now go from a quick question to building a site, creating slides, or getting things done on the web, all in the same conversation.
 - [CAPTCHAs in ChatGPT](https://help.openai.com/en/articles/8184038-captchas-in-chatgpt): How CAPTCHAs are used by ChatGPT, and common troubleshooting suggestions
 - [Changing the language of ChatGPT’s menus and controls](https://help.openai.com/en/articles/8357869-changing-the-language-of-chatgpts-menus-and-controls): Learn where to change the language on the web, on iOS, and on Android.
 - [Characteristics in ChatGPT](https://help.openai.com/en/articles/20001038-characteristics-in-chatgpt): Adjust ChatGPT characteristics to personalize response warmth, enthusiasm, formatting, and emoji use.
-- [ChatGPT agent - release notes](https://help.openai.com/en/articles/11794368-chatgpt-agent-release-notes): Review release updates for ChatGPT agent, including availability and newly introduced capabilities.
 - [ChatGPT and OpenAI API supported countries and territories](https://help.openai.com/en/articles/7947663-chatgpt-and-openai-api-supported-countries-and-territories): Find where ChatGPT and the OpenAI API are supported, including guidance on the message "OpenAI's services are not available in your country."
 - [ChatGPT Atlas retirement](https://help.openai.com/en/articles/20001371-chatgpt-atlas-retirement): Get help with saved browser data, privacy, subscriptions, and removing ChatGPT Atlas after its retirement.
 - [ChatGPT Back to School offer for students](https://help.openai.com/en/articles/20001493-chatgpt-back-to-school-offer-for-students): Learn about eligibility, SheerID verification, and four free months of ChatGPT Plus through the 2026 Back to School offer.
-- [ChatGPT capabilities overview](https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview): Learn about ChatGPT’s tools for working with text, images, files, audio, and data.
+- [ChatGPT capabilities overview](https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview): Learn about ChatGPT’s tools for working with text, images, files, audio, video, and data.
 - [ChatGPT Custom Instructions](https://help.openai.com/en/articles/8096356-chatgpt-custom-instructions): Learn about custom instructions in ChatGPT.
 - [ChatGPT Edu at OpenAI](https://help.openai.com/en/articles/9377311-chatgpt-edu-at-openai): Learn how ChatGPT Edu helps educational institutions deploy AI safely and effectively across campuses.
 - [ChatGPT for Clinicians](https://help.openai.com/en/articles/20001202-chatgpt-for-clinicians): Learn what ChatGPT for Clinicians includes, who can use it, and how to sign up.
@@ -182,7 +183,7 @@ articles: 506
 - [ChatGPT for Teens](https://help.openai.com/en/articles/20001421-chatgpt-for-teens): Learn how ChatGPT for Teens supports learning, creativity, and everyday life with age-appropriate protections and optional parental controls.
 - [ChatGPT for Word](https://help.openai.com/en/articles/20001526-chatgpt-for-word): Use ChatGPT in Microsoft Word to draft, edit, and format documents.
 - [ChatGPT Free referral campaign](https://help.openai.com/en/articles/20001479-chatgpt-free-referral-campaign): Selected ChatGPT Free users in India, Indonesia, and Mexico may earn temporary usage-limit increases through referrals from August 18 to September 17, 2026.
-- [ChatGPT Free Tier FAQ](https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq): ChatGPT is free to use. Free tier users have access to a range of chat capabilities, tools, and GPTs. The default model and available limits can change over time.
+- [ChatGPT Free Tier FAQ](https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq): ChatGPT is free to use. Free tier users have access to a range of chat capabilities and tools. The default model and available limits can change over time.
 - [ChatGPT generated links](https://help.openai.com/en/articles/10984597-chatgpt-generated-links): Assessing links that ChatGPT generates for you
 - [ChatGPT Go India trial renewals and continuation offers](https://help.openai.com/en/articles/20001631-chatgpt-go-india-trial-renewals-and-continuation-offers): Learn what happens when your India ChatGPT Go trial ends and how to review a continuation offer.
 - [ChatGPT Go promotions and referrals](https://help.openai.com/en/articles/12501659-chatgpt-go-promotions-and-referrals): Learn about terms, eligibility, and billing for ChatGPT Go promotions.
@@ -190,16 +191,16 @@ articles: 506
 - [ChatGPT Plus for Service Members, Veterans & Retirees - Terms of Service](https://help.openai.com/en/articles/12803158-chatgpt-plus-for-service-members-veterans-retirees-terms-of-service): Review eligibility, verification, and offer terms for ChatGPT Plus promotions for U.S. service members, veterans, and retirees.
 - [ChatGPT Plus promotions and referrals](https://help.openai.com/en/articles/10492689-chatgpt-plus-promotions-and-referrals): Learn about the terms for ChatGPT Plus promotions.
 - [ChatGPT Promotional Subscriptions/Free Trial Invites FAQ](https://help.openai.com/en/articles/8381046-chatgpt-promotional-subscriptionsfree-trial-invites-faq): Understand ChatGPT promotional subscriptions, free-trial invitations, referral eligibility, and offer terms.
+- [ChatGPT rate card for Plus, Pro, and Business](https://help.openai.com/en/articles/12642688-chatgpt-rate-card-for-plus-pro-and-business): Key information and FAQs about using credits.
 - [ChatGPT Record](https://help.openai.com/en/articles/11487532-chatgpt-record): Capture and summarize meetings and voice notes with ChatGPT Record.
 - [ChatGPT release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes): Review the latest updates and release notes for ChatGPT.
 - [ChatGPT Space: sharing, data, and controls](https://help.openai.com/en/articles/20001544-chatgpt-space-sharing-data-and-controls): Learn how to share pages in ChatGPT Space, manage access, and understand how Memory and model training settings apply to shared content.
-- [ChatGPT Work and Codex](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex): Use Chat or Work in ChatGPT, or switch to Codex for software development.
-- [ChatGPT Work's Cloud browser allowlisting](https://help.openai.com/en/articles/11845367-chatgpt-works-cloud-browser-allowlisting): Allow ChatGPT Work's Cloud browser to reach your site securely and reliably.
+- [Choosing a model in ChatGPT](https://help.openai.com/en/articles/20001354-choosing-a-model-in-chatgpt): Learn how to choose a model and thinking level in ChatGPT, use Intelligent UI, and understand availability and usage limits.
 - [Creating and collaborating on slides in ChatGPT](https://help.openai.com/en/articles/20001605-creating-and-collaborating-on-slides-in-chatgpt): Learn how to build a presentation, revise it with teammates, and present or export your deck.
-- [Creating and editing documents, spreadsheets, and presentations with ChatGPT Work](https://help.openai.com/en/articles/20001278-creating-and-editing-documents-spreadsheets-and-presentations-with-chatgpt-work): Create editable files from instructions, source material, or an existing template.
+- [Creating and editing documents, spreadsheets, and presentations with ChatGPT](https://help.openai.com/en/articles/20001278-creating-and-editing-documents-spreadsheets-and-presentations-with-chatgpt): Create editable files from instructions, source material, or an existing template.
 - [Creating and managing team tasks in ChatGPT](https://help.openai.com/en/articles/20001540-creating-and-managing-team-tasks-in-chatgpt): Learn how to create, review, and maintain recurring work with your team in ChatGPT.
 - [Crisis helpline support in ChatGPT](https://help.openai.com/en/articles/12677603-crisis-helpline-support-in-chatgpt): If you ever think you might be in danger or unable to stay safe, contacting a crisis helpline or emergency services right away is the best next step.
-- [Customer Responsibilities in Safeguarding Financial Data](https://help.openai.com/en/articles/12429613-customer-responsibilities-in-safeguarding-financial-data): Keep payment card data out of ChatGPT inputs and use designated secure payment pages for billing.
+- [Customer responsibilities in safeguarding financial data](https://help.openai.com/en/articles/12429613-customer-responsibilities-in-safeguarding-financial-data): Keep payment card data out of ChatGPT inputs and use designated secure payment pages for billing.
 - [Customizing Your ChatGPT Personality](https://help.openai.com/en/articles/11899719-customizing-your-chatgpt-personality): Choose a ChatGPT personality and understand how it shapes response style alongside your other preferences.
 - [Data analysis with ChatGPT](https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt): Use ChatGPT to inspect uploaded data, create tables and charts, and review code-backed analysis.
 - [Deep research in ChatGPT](https://help.openai.com/en/articles/10500283-deep-research-in-chatgpt): Plan, research, and synthesize complex questions into a documented report.
@@ -210,11 +211,12 @@ articles: 506
 - [Finances in ChatGPT](https://help.openai.com/en/articles/20001222-finances-in-chatgpt): Connect financial accounts to ChatGPT in the U.S. to review spending, balances, subscriptions, and account data.
 - [Finding your chats, projects, and files in ChatGPT](https://help.openai.com/en/articles/10056348-finding-your-chats-projects-and-files-in-chatgpt): Learn how to find your chats, projects, images, files, and other available content in ChatGPT.
 - [Flashcards in ChatGPT](https://help.openai.com/en/articles/20001533-flashcards-in-chatgpt): Create, review, and edit flashcards in ChatGPT, then revisit saved decks in your library.
+- [Generating sound in ChatGPT and Codex](https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex): Learn how to add sound effects, ambient sounds, instrumental music, and speech to a project.
+- [Getting started with ChatGPT for Marketing](https://help.openai.com/en/articles/20001758-getting-started-with-chatgpt-for-marketing): Set up a marketing Space, connect your tools, and build shared brand context for your first workflow.
 - [Getting started with ChatGPT for Sales](https://help.openai.com/en/articles/20001707-getting-started-with-chatgpt-for-sales): Install Sales, connect your tools, and try your first sales workflow in ChatGPT.
 - [Getting started with Space in ChatGPT](https://help.openai.com/en/articles/20001549-getting-started-with-space-in-chatgpt): Create and organize pages, work with ChatGPT, and collaborate on documents.
 - [Getting started with your dot](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot): Learn how to set up your dot in ChatGPT, connect apps, and manage tasks and controls.
 - [Gifting credits in ChatGPT](https://help.openai.com/en/articles/20001417-gifting-credits-in-chatgpt): Learn how eligible customers can buy ChatGPT credits as a gift, share a claim link, and redeem gifted credits to a personal ChatGPT account.
-- [GPT-6 and other models in ChatGPT](https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt): Learn how to choose a model and thinking level in ChatGPT, use Intelligent UI, and understand availability and usage limits.
 - [Health in ChatGPT](https://help.openai.com/en/articles/20001036-health-in-chatgpt): Learn how to use Health in ChatGPT, manage your privacy and data controls, and troubleshoot common issues.
 - [How do I create a good prompt for an AI model?](https://help.openai.com/en/articles/4936848-how-do-i-create-a-good-prompt-for-an-ai-model): Tips and suggestions to create great prompts for large language models
 - [How to apply to OpenWorks and follow up on your application](https://help.openai.com/en/articles/20001724-how-to-apply-to-openworks-and-follow-up-on-your-application): Learn who can apply to OpenWorks, which form to use, and what to expect after you submit an application or nomination.
@@ -222,21 +224,20 @@ articles: 506
 - [I'm seeing unrecognized activity on my OpenAI account.](https://help.openai.com/en/articles/8485685-im-seeing-unrecognized-activity-on-my-openai-account): What to do if you think your ChatGPT account was hacked / accessed by someone else.
 - [Images in ChatGPT](https://help.openai.com/en/articles/11084440-images-in-chatgpt): Learn how to create, edit, save, and manage images with ChatGPT Images.
 - [Intelligent UI in ChatGPT](https://help.openai.com/en/articles/20001598-intelligent-ui-in-chatgpt): Intelligent UI lets ChatGPT combine text, visuals, and interactive elements in your conversations.
-- [Luna Reserve in Codex and ChatGPT Work](https://help.openai.com/en/articles/20001499-luna-reserve-in-codex-and-chatgpt-work): Learn about Luna Reserve availability, usage limits, and options for returning to regular usage.
 - [Making purchases with ChatGPT Wallet](https://help.openai.com/en/articles/20001654-making-purchases-with-chatgpt-wallet): Learn how to add a card to ChatGPT Wallet, review and approve purchases, manage saved cards, and get help.
 - [Managing parental controls in ChatGPT](https://help.openai.com/en/articles/12315553-managing-parental-controls-in-chatgpt): Learn how to link a teen account, manage parental controls, and understand safety notifications and privacy protections.
 - [Model Release Notes](https://help.openai.com/en/articles/9624314-model-release-notes): Review OpenAI model releases, capability updates, retirements, and changes to the Model Spec.
-- [Moving to the new ChatGPT desktop app](https://help.openai.com/en/articles/20001276-moving-to-the-new-chatgpt-desktop-app): Learn how to move from the Codex app or the previous ChatGPT desktop app.
 - [Network recommendations for ChatGPT errors on web and apps](https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps): Guidance on general tips for handling network configuration issues related to errors seen in ChatGPT on the web.
 - [OpenAI Academy courses](https://help.openai.com/en/articles/20001270-openai-academy-courses): Learn what OpenAI Academy courses are, who they are for, how to access them, and how assessments and OpenAI Academy badges work.
 - [Projects in ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt): Learn how to organize chats, files, and instructions in projects and understand how privacy and memory settings apply.
 - [Prompt engineering best practices for ChatGPT](https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt): Learn how to craft effective prompts to get the best out of ChatGPT.
 - [Reduce sensitive content in ChatGPT](https://help.openai.com/en/articles/12315645-reduce-sensitive-content-in-chatgpt): Learn about reducing sensitive content, who can manage it, and how it relates to teen protections, parental controls, age verification, and workspace settings.
 - [Resolving access issues for ChatGPT Mac or iOS Apps with Cloudflare Zero Trust](https://help.openai.com/en/articles/10496569-resolving-access-issues-for-chatgpt-mac-or-ios-apps-with-cloudflare-zero-trust): Resolve access issues with the ChatGPT macOS or iOS apps when your organization uses Cloudflare Zero Trust.
-- [Retiring Advanced and Standard Voice in ChatGPT](https://help.openai.com/en/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt): Advanced and Standard voice will be retiring on December 11, 2026.
+- [Retiring Advanced and Standard Voice in ChatGPT](https://help.openai.com/en/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt): Advanced and Standard Voice retired on December 11, 2026.
 - [Retiring GPT-4o and other ChatGPT models](https://help.openai.com/en/articles/20001051-retiring-gpt-4o-and-other-chatgpt-models): GPT-4o and additional models were deprecated in ChatGPT on February 13, 2026. These models will continue to be available in the API.
 - [Retiring group chats in ChatGPT](https://help.openai.com/en/articles/12703475-retiring-group-chats-in-chatgpt): Group chat retirement began on July 9, 2026, and existing group chat history remains available.
 - [Scheduled tasks in ChatGPT](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt): Automate your work with tasks in ChatGPT.
+- [Set up and use your dot’s email](https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email): Learn how to give your dot an email address, send it tasks, and see who can receive its replies.
 - [Setting up your business on ChatGPT](https://help.openai.com/en/articles/20001635-setting-up-your-business-on-chatgpt): Claim your business, keep its information up to date, and set up an agent that can answer customer questions.
 - [Shareable profiles in ChatGPT](https://help.openai.com/en/articles/20001539-shareable-profiles-in-chatgpt): Learn how to customize your ChatGPT profile, manage who can see it, and showcase your Sites.
 - [Sharing conversations and scheduled tasks in ChatGPT](https://help.openai.com/en/articles/7925741-sharing-conversations-and-scheduled-tasks-in-chatgpt): Learn how to create, manage, and delete shared links to ChatGPT conversations and scheduled tasks.
@@ -249,24 +250,22 @@ articles: 506
 - [Troubleshooting ChatGPT Error Messages](https://help.openai.com/en/articles/7996703-troubleshooting-chatgpt-error-messages): Common error messages in ChatGPT and how to resolve them
 - [Troubleshooting model feature access](https://help.openai.com/en/articles/10258669-troubleshooting-model-feature-access): Learn how to troubleshoot limits, workspace permissions, and other restrictions on model access.
 - [Understanding card and device limits in ChatGPT](https://help.openai.com/en/articles/20001559-understanding-card-and-device-limits-in-chatgpt): Find out what to do if ChatGPT blocks a subscription purchase or shows “Device limit reached” when you sign in.
-- [Understanding ChatGPT and Codex usage limits](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits): Learn how ChatGPT and Codex share a usage allowance on Plus, Pro, and Business plans, and what to do if you reach your limit.
+- [Understanding ChatGPT and Codex shared usage limits](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits): Learn how ChatGPT and Codex share a usage allowance on Plus, Pro, and Business plans, and what to do if you reach your limit.
 - [Updating your visual experience on ChatGPT](https://help.openai.com/en/articles/11958281-updating-your-visual-experience-on-chatgpt): Learn how to adjust appearance, contrast, accent colors, and app zoom in ChatGPT on web, mobile, and desktop.
 - [Using ChatGPT for accounting work](https://help.openai.com/en/articles/20001709-using-chatgpt-for-accounting-work): Learn how to set up ChatGPT for accounting work and review the results.
 - [Using ChatGPT in Viber](https://help.openai.com/en/articles/20001324-using-chatgpt-in-viber): Learn how ChatGPT-powered features work in Rakuten Viber, including account connection, usage limits, data use, and where to get support.
 - [Using cloud browser in ChatGPT](https://help.openai.com/en/articles/20001280-using-cloud-browser-in-chatgpt): Let ChatGPT handle supported web tasks, including on websites where you sign in.
 - [Using College Planner in ChatGPT](https://help.openai.com/en/articles/20001603-using-college-planner-in-chatgpt): Organize college application requirements, deadlines, and financial-aid steps in a plan you can return to.
-- [Using Credits for Flexible Usage in ChatGPT (Personal plans)](https://help.openai.com/en/articles/12642688-using-credits-for-flexible-usage-in-chatgpt-personal-plans): Key information and FAQs about using credits.
 - [Using Library to manage files in ChatGPT](https://help.openai.com/en/articles/20001052-using-library-to-manage-files-in-chatgpt): Find and manage saved files, favorite products and places, and organize items in ChatGPT Library.
 - [Using locked chats in ChatGPT](https://help.openai.com/en/articles/20001411-using-locked-chats-in-chatgpt): Learn how to protect saved chats with an account PIN and manage access, memory, files, and related privacy settings.
-- [Using site tools in the ChatGPT desktop app](https://help.openai.com/en/articles/20001423-using-site-tools-in-the-chatgpt-desktop-app): Search, edit, and complete tasks on supported websites without leaving ChatGPT.
 - [Using study mode in ChatGPT](https://help.openai.com/en/articles/11780217-using-study-mode-in-chatgpt): Learn how to use study mode in ChatGPT, including how to turn it on, what it can help with, and how to troubleshoot common issues.
-- [Using the built-in browser in the ChatGPT desktop app](https://help.openai.com/en/articles/20001277-using-the-built-in-browser-in-the-chatgpt-desktop-app): Browse, sign in, download files, and review pages without leaving ChatGPT.
-- [Using the new experience in the ChatGPT mobile app](https://help.openai.com/en/articles/20001723-using-the-new-experience-in-the-chatgpt-mobile-app): Learn how to use Home and More in the new ChatGPT mobile experience on iPhone and Android to find chats, open projects, and pin shortcuts.
 - [Using your ChatGPT plan in other apps and sites](https://help.openai.com/en/articles/20001542-using-your-chatgpt-plan-in-other-apps-and-sites): Sign in to a participating app or site with ChatGPT, then choose whether to use your ChatGPT plan for AI requests there.
+- [Using your dot on Apple Watch](https://help.openai.com/en/articles/20001746-using-your-dot-on-apple-watch): Learn how to sign in with your iPhone, switch workspaces, and manage ChatGPT notifications on your Apple Watch.
 - [What changes when a ChatGPT user turns 18](https://help.openai.com/en/articles/20001262-what-changes-when-a-chatgpt-user-turns-18): Learn how ChatGPT updates teen protections, parental controls, and account settings when an account is identified as 18 or older.
 - [What is ChatGPT Go?](https://help.openai.com/en/articles/11989085-what-is-chatgpt-go): Learn about ChatGPT Go, a paid subscription plan.
-- [What is ChatGPT Plus?](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus): Information about our paid subscription plan, Plus.
-- [What is ChatGPT?](https://help.openai.com/en/articles/6783457-what-is-chatgpt): Commonly asked questions about ChatGPT
+- [What is ChatGPT Plus?](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus): Learn what’s included with ChatGPT Plus, how to choose a reasoning level, and where to check your usage.
+- [What is ChatGPT: FAQ](https://help.openai.com/en/articles/12677804-what-is-chatgpt-faq): Get started with ChatGPT and find answers about conversations, available plans and privacy.
+- [What is ChatGPT?](https://help.openai.com/en/articles/6783457-what-is-chatgpt): Commonly asked questions about ChatGPT.
 - [What to expect when models change](https://help.openai.com/en/articles/20001053-what-to-expect-when-models-change): An overview of model updates and how to approach transitions
 - [What to know about the Sora discontinuation](https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation): Understand the Sora discontinuation, including content exports, data deletion, refunds, and credits.
 - [Why am I being asked to verify my age?](https://help.openai.com/en/articles/8411987-why-am-i-being-asked-to-verify-my-age): Understand why ChatGPT may require age verification and how to complete or troubleshoot the process.
@@ -275,15 +274,19 @@ articles: 506
 - [Why is my ChatGPT taking so long to respond?](https://help.openai.com/en/articles/9047779-why-is-my-chatgpt-taking-so-long-to-respond): Troubleshoot slow ChatGPT responses by checking browser settings, network conditions, and service status.
 - [Working with writing blocks and code blocks in ChatGPT](https://help.openai.com/en/articles/20001246-working-with-writing-blocks-and-code-blocks-in-chatgpt): Learn how to edit drafts, work with code, preview supported content, and run supported Python code in ChatGPT.
 
-## ChatGPT > Android app
+## ChatGPT > ChatGPT Sites
 
-- [Using the ChatGPT mobile app (classic experience)](https://help.openai.com/en/articles/8142208-using-the-chatgpt-mobile-app-classic-experience): Find your chats and projects in the sidebar and manage your settings in the classic ChatGPT experience on iPhone, iPad, and Android.
+- [Complying with data protection laws for ChatGPT Sites](https://help.openai.com/en/articles/20001340-complying-with-data-protection-laws-for-chatgpt-sites): Understand your data protection responsibilities when creating and operating a ChatGPT Site.
+- [Connecting ChatGPT Sites to private services with tunnels](https://help.openai.com/en/articles/20001606-connecting-chatgpt-sites-to-private-services-with-tunnels): Learn how tunnels connect Sites to services on your company’s private network and what access you need.
+- [Creating and using ChatGPT Sites](https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites): Create, edit, publish, share, and manage Sites in ChatGPT.
+- [Hosting a plugin with ChatGPT Sites](https://help.openai.com/en/articles/20001547-hosting-a-plugin-with-chatgpt-sites): Learn how to host MCP tools on a Site, use them through a plugin, and share access with your workspace.
+- [Managing ChatGPT Sites for your workspace](https://help.openai.com/en/articles/20001338-managing-chatgpt-sites-for-your-workspace): Manage Site creation, publishing, sharing, and connected-app access for your workspace.
+- [Preparing a privacy policy for your ChatGPT Site](https://help.openai.com/en/articles/20001341-preparing-a-privacy-policy-for-your-chatgpt-site): Learn what to include in a privacy policy for your ChatGPT Site.
+- [Understanding responsibilities for your ChatGPT Sites](https://help.openai.com/en/articles/20001337-understanding-responsibilities-for-your-chatgpt-sites): Learn your responsibilities for reviewing, publishing, and operating a ChatGPT Site.
 
 ## ChatGPT > ChatGPT for Kakao
 
-- [ChatGPT and Kakao - Announcement at if(kakao)25](https://help.openai.com/en/articles/12316469-chatgpt-and-kakao-announcement-at-ifkakao25): Learn what the ChatGPT and Kakao partnership announcement means for KakaoTalk, account access, and privacy.
 - [ChatGPT for Kakao: Overview and Kakao Tools](https://help.openai.com/en/articles/12677933-chatgpt-for-kakao-overview-and-kakao-tools): Learn how to use ChatGPT in KakaoTalk, link your account, and access Kakao Tools.
-- [What is ChatGPT: FAQ](https://help.openai.com/en/articles/12677804-what-is-chatgpt-faq): Get started with ChatGPT and find answers about conversations, available plans and privacy.
 
 ## ChatGPT > Connected apps
 
@@ -302,28 +305,31 @@ articles: 506
 - [Google app data controls FAQ](https://help.openai.com/en/articles/10408842-google-app-data-controls-faq): Learn how your data is accessed and used when you connect Google services to ChatGPT.
 - [Google Drive app and setup in ChatGPT](https://help.openai.com/en/articles/10929079-google-drive-app-and-setup-in-chatgpt): Connect Google Drive to ChatGPT and manage access to Google Docs, Sheets, and Slides.
 - [Importing and syncing plugin marketplaces from GitHub](https://help.openai.com/en/articles/20001504-importing-and-syncing-plugin-marketplaces-from-github): Learn how to import a plugin marketplace from GitHub, manage workspace access, and keep its plugins up to date.
+- [Managed Authorization for ChatGPT plugins](https://help.openai.com/en/articles/20001751-managed-authorization-for-chatgpt-plugins): Learn how to choose an identity source, test the connection, and turn on automatic sign-in for a supported plugin.
 - [Managing app permissions in ChatGPT](https://help.openai.com/en/articles/20001495-managing-app-permissions-in-chatgpt): Learn how app permissions, action approvals, provider access, and workspace settings affect connected apps in ChatGPT.
 - [Managing Google Drive access in ChatGPT](https://help.openai.com/en/articles/20001608-managing-google-drive-access-in-chatgpt): Configure shared-drive restrictions and My Drive access for the Google Drive app in your ChatGPT workspace.
 - [Managing Microsoft Teams access in ChatGPT](https://help.openai.com/en/articles/20001609-managing-microsoft-teams-access-in-chatgpt): Configure team access and sensitivity-label exclusions for the Microsoft Teams app in your ChatGPT workspace.
 - [Managing Outlook email sensitivity-label exclusions](https://help.openai.com/en/articles/20001610-managing-outlook-email-sensitivity-label-exclusions): Exclude Outlook emails with selected Microsoft Purview sensitivity labels from your ChatGPT workspace's Outlook access.
 - [Managing SharePoint site access and sensitivity-label exclusions](https://help.openai.com/en/articles/20001502-managing-sharepoint-site-access-and-sensitivity-label-exclusions): Learn how to manage SharePoint site access and exclude supported files with selected sensitivity labels in ChatGPT.
 - [Microsoft Teams app and setup in ChatGPT](https://help.openai.com/en/articles/12552368-microsoft-teams-app-and-setup-in-chatgpt): Connect Microsoft Teams to ChatGPT and review the Microsoft permissions and workspace controls for available actions.
+- [Migrating Okta SSO to use Managed Authorization for Plugins](https://help.openai.com/en/articles/20001750-migrating-okta-sso-to-use-managed-authorization-for-plugins): Learn when to migrate an Okta SSO connection and how to test a second connection while keeping your current sign-in method available.
 - [Notion app and setup in ChatGPT](https://help.openai.com/en/articles/12532955-notion-app-and-setup-in-chatgpt): Connect Notion to ChatGPT to search authorized pages, manage access, and troubleshoot workspace permissions.
 - [OpenAI Certified app](https://help.openai.com/en/articles/20001151-openai-certified-app): Learn about the OpenAI Certified app, including setup instructions, access requirements, and troubleshooting guidance.
 - [Outlook Email and Calendar apps in ChatGPT](https://help.openai.com/en/articles/12512241-outlook-email-and-calendar-apps-in-chatgpt): Learn how to use the Outlook Email and Calendar apps with ChatGPT, including shared and delegated mailboxes and calendars, people lookup, and contact management actions.
 - [Plugin use cases and prompts](https://help.openai.com/en/articles/12084614-plugin-use-cases-and-prompts): Use these example prompts for writing, coding, and analysis.
 - [Plugins in ChatGPT](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt): Learn how plugins work in ChatGPT Chat, Work, and Codex, how to install them, and how connected apps and workspace settings affect access.
 - [Salesforce plugin in ChatGPT](https://help.openai.com/en/articles/20001727-salesforce-plugin-in-chatgpt): Learn how to connect Salesforce, review access after an update, and troubleshoot missing workflows or record changes.
+- [Set up automatic sign-in for Slack with OpenAI](https://help.openai.com/en/articles/20001754-set-up-automatic-sign-in-for-slack-with-openai): Learn how to set up App auto-auth in Slack with your ChatGPT workspace’s issuer URL and test automatic sign-in.
 - [Set up the Databricks app template in ChatGPT](https://help.openai.com/en/articles/20001250-set-up-the-databricks-app-template-in-chatgpt): Learn how ChatGPT workspace admins and ChatGPT Plus or Pro users can connect Databricks by using their organization's OAuth client.
 - [Set up the GitHub Enterprise app template in ChatGPT](https://help.openai.com/en/articles/20001248-set-up-the-github-enterprise-app-template-in-chatgpt): Learn how workspace admins can configure the GitHub Enterprise app template in ChatGPT using their organization's own GitHub App.
 - [Set up the Snowflake app template in ChatGPT](https://help.openai.com/en/articles/20001249-set-up-the-snowflake-app-template-in-chatgpt): Learn how ChatGPT workspace admins and ChatGPT Plus or Pro users can connect ChatGPT to a Snowflake-managed MCP server.
 - [Setting up and managing @ChatGPT in Slack and Microsoft Teams](https://help.openai.com/en/articles/20001538-setting-up-and-managing-chatgpt-in-slack-and-microsoft-teams): Set up your organization’s @ChatGPT assistant, configure its company connections, and verify access in Slack and Microsoft Teams.
+- [Setting up Managed Authorization with Okta in ChatGPT](https://help.openai.com/en/articles/20001752-setting-up-managed-authorization-with-okta-in-chatgpt): Learn how to use Okta Cross App Access to sign members in to supported ChatGPT plugins automatically.
 - [Setting up the GitLab Self-Managed app template for ChatGPT and Codex](https://help.openai.com/en/articles/20001487-setting-up-the-gitlab-self-managed-app-template-for-chatgpt-and-codex): Learn how workspace admins can configure the GitLab Self-Managed app template for a GitLab Self-Managed or GitLab Dedicated instance by using their organization’s GitLab OAuth application.
 - [SharePoint app and setup in ChatGPT](https://help.openai.com/en/articles/12143177-sharepoint-app-and-setup-in-chatgpt): Connect SharePoint to ChatGPT and review the Microsoft permissions and workspace controls that determine access.
-- [The Meetings plugin in ChatGPT](https://help.openai.com/en/articles/20001546-the-meetings-plugin-in-chatgpt): Learn how to set up the Meetings plugin, have notes taken for you, and turn those notes into action.
+- [The Meetings plugin in ChatGPT](https://help.openai.com/en/articles/20001546-the-meetings-plugin-in-chatgpt): Learn where to find your existing notes, and how to take notes with your dot.
 - [Troubleshooting plugins and apps in ChatGPT](https://help.openai.com/en/articles/20001497-troubleshooting-plugins-and-apps-in-chatgpt): Resolve problems with app availability, connected accounts, provider permissions, workspace restrictions, and supported actions.
 - [Using @ChatGPT in Slack and Microsoft Teams](https://help.openai.com/en/articles/20001537-using-chatgpt-in-slack-and-microsoft-teams): Work with your organization’s @ChatGPT assistant in Slack and Microsoft Teams, and understand its account, connections, and access.
-- [Using ChatGPT in CarPlay](https://help.openai.com/en/articles/20001153-using-chatgpt-in-carplay): Use ChatGPT in Apple CarPlay to start or resume voice conversations while you drive.
 - [Using Healthcare Public Data in ChatGPT and Codex](https://help.openai.com/en/articles/20001489-using-healthcare-public-data-in-chatgpt-and-codex): Learn how to use Healthcare Public Data in ChatGPT and Codex, connect its apps, and search public healthcare sources safely.
 - [Using OneNote in ChatGPT and Codex](https://help.openai.com/en/articles/20001511-using-onenote-in-chatgpt-and-codex): Learn how to work with notes through the OneNote plugin and understand notebook access limits.
 - [Using Slack in ChatGPT](https://help.openai.com/en/articles/12525822-using-slack-in-chatgpt): Connect Slack to ChatGPT to search messages, reference permitted workspace content, and use available Slack actions.
@@ -343,19 +349,27 @@ articles: 506
 - [Transfer exported conversations between ChatGPT accounts](https://help.openai.com/en/articles/9106926-transfer-exported-conversations-between-chatgpt-accounts): Learn how to upload exported conversation files to another personal ChatGPT account so ChatGPT can use them as reference.
 - [Voice Dictation - FAQ](https://help.openai.com/en/articles/12168547-voice-dictation-faq): Learn what happens when you use dictation (the microphone icon) in ChatGPT to record an audio message.
 
-## ChatGPT > Daybreak
+## ChatGPT > Desktop app (Mac and Windows)
 
-- [Daybreak Trusted Access - troubleshooting](https://help.openai.com/en/articles/20001259-daybreak-trusted-access-troubleshooting): Troubleshoot individual account-security requirements, verification, API project controls, model access, and cyber safety messages for Daybreak Trusted Access.
-- [Enterprise Daybreak onboarding](https://help.openai.com/en/articles/20001261-enterprise-daybreak-onboarding): How to complete enterprise Daybreak onboarding, enable eligible Daybreak models for an API project, validate access, correct setup issues, and prepare a bounded first workflow.
-- [OpenAI Daybreak - Trusted Access](https://help.openai.com/en/articles/20001258-openai-daybreak-trusted-access): Learn what Daybreak is, what it supports, and how to request access.
-- [OpenAI Daybreak migration & org consolidation guide](https://help.openai.com/en/articles/20001532-openai-daybreak-migration-org-consolidation-guide): Prepare for Daybreak migration and configure access controls in your primary API organization and ChatGPT or Codex workspace.
-- [OpenAI Daybreak: Set up access for your team](https://help.openai.com/en/articles/20001531-openai-daybreak-set-up-access-for-your-team): Enable Daybreak Blue or Red for approved ChatGPT and Codex users and API projects.
-- [Using Daybreak in Codex CLI](https://help.openai.com/en/articles/20001607-using-daybreak-in-codex-cli): Use this guide to enable Daybreak in Codex CLI, configure it for automated workflows and SDK integrations, and troubleshoot access or refusal issues.
+- [ChatGPT macOS app release notes](https://help.openai.com/en/articles/9703738-chatgpt-macos-app-release-notes): Notes on updates to the ChatGPT macOS app
+- [Data retention in the ChatGPT macOS app](https://help.openai.com/en/articles/9268871-data-retention-in-the-chatgpt-macos-app): Learn what ChatGPT stores on your Mac, what it saves to your account, and what happens when you delete a chat.
+- [Downloading the ChatGPT macOS app](https://help.openai.com/en/articles/9275200-downloading-the-chatgpt-macos-app): Download the ChatGPT desktop app for macOS and check compatible Mac hardware and software requirements.
+- [End of Intel Mac support for ChatGPT and Codex](https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex): Check whether your Mac is affected and how to keep using a supported version of ChatGPT or Codex.
+- [Installing the Work with Apps extension for ChatGPT Classic on Mac](https://help.openai.com/en/articles/10128592-installing-the-work-with-apps-extension-for-chatgpt-classic-on-mac): Connect Visual Studio Code or a compatible editor to Work with Apps in ChatGPT Classic.
+- [Moving to the new ChatGPT desktop app](https://help.openai.com/en/articles/20001276-moving-to-the-new-chatgpt-desktop-app): Learn how to move from the Codex app or the previous ChatGPT desktop app.
+- [Using site tools in the ChatGPT desktop app](https://help.openai.com/en/articles/20001423-using-site-tools-in-the-chatgpt-desktop-app): Search, edit, and complete tasks on supported websites without leaving ChatGPT.
+- [Using Skydive on Mac and Windows](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows): Use your computer at the speed of thought.
+- [Using the built-in browser in the ChatGPT desktop app](https://help.openai.com/en/articles/20001277-using-the-built-in-browser-in-the-chatgpt-desktop-app): Browse, sign in, download files, and review pages without leaving ChatGPT.
+- [Using the chat bar, files, and screenshots in ChatGPT Classic for Mac](https://help.openai.com/en/articles/9295234-using-the-chat-bar-files-and-screenshots-in-chatgpt-classic-for-mac): Open the chat bar, attach a file or photo, or share a screenshot in a chat.
+- [Using the ChatGPT Windows app](https://help.openai.com/en/articles/9982051-using-the-chatgpt-windows-app): Install and use the ChatGPT Windows app, including its companion window, organizational deployment, and reset options.
+- [Windows App - Release Notes](https://help.openai.com/en/articles/10003026-windows-app-release-notes): Release notes for the ChatGPT Windows app
 
 ## ChatGPT > File uploads
 
+- [Analyze uploaded audio with Audio Understanding](https://help.openai.com/en/articles/20001743-analyze-uploaded-audio-with-audio-understanding): Learn how to use GPT‑6.3 Astra to ask questions about an audio recording in ChatGPT Work or Codex.
+- [Analyze uploaded videos with Video Understanding](https://help.openai.com/en/articles/20001708-analyze-uploaded-videos-with-video-understanding): Learn how to analyze uploaded videos in ChatGPT Work and Codex with GPT‑6.3 Astra.
 - [Chat and file retention in ChatGPT](https://help.openai.com/en/articles/8983778-chat-and-file-retention-in-chatgpt): Understand how chats and files are retained and what happens when you archive or delete them.
-- [Uploading files and audio to ChatGPT](https://help.openai.com/en/articles/8555545-uploading-files-and-audio-to-chatgpt): Upload documents, spreadsheets, presentations, images, and audio to ask questions and work with their contents.
+- [Uploading files, audio, and videos to ChatGPT](https://help.openai.com/en/articles/8555545-uploading-files-audio-and-videos-to-chatgpt): Upload documents, spreadsheets, presentations, images, audio, and videos to ask questions and work with their contents.
 
 ## ChatGPT > GPTs
 
@@ -373,10 +387,19 @@ articles: 506
 - [Memory FAQ (Business Version)](https://help.openai.com/en/articles/9295112-memory-faq-business-version): Learn how memory works with ChatGPT Business, including personal workspace migration, workspace deactivation, and managing settings.
 - [Memory in ChatGPT](https://help.openai.com/en/articles/8590148-memory-in-chatgpt): Learn how ChatGPT uses memory to personalize responses and how to review, change, or remove remembered information.
 
+## ChatGPT > Mobile app (iOS and Android)
+
+- [ChatGPT iOS app: Upgrading to a paid subscription](https://help.openai.com/en/articles/7905739-chatgpt-ios-app-upgrading-to-a-paid-subscription): Upgrade to a paid ChatGPT plan on the web or in the iOS app and understand Apple subscription requirements.
+- [Troubleshooting the ChatGPT mobile app](https://help.openai.com/en/articles/7910461-troubleshooting-the-chatgpt-mobile-app): Troubleshoot crashes, sign-in failures, and device-check errors in the ChatGPT iOS and Android apps.
+- [Using ChatGPT in CarPlay](https://help.openai.com/en/articles/20001153-using-chatgpt-in-carplay): Use ChatGPT in Apple CarPlay to start or resume voice conversations while you drive.
+- [Using the ChatGPT mobile app (classic experience)](https://help.openai.com/en/articles/8142208-using-the-chatgpt-mobile-app-classic-experience): Find your chats and projects in the sidebar and manage your settings in the classic ChatGPT experience on iPhone, iPad, and Android.
+- [Using the new experience in the ChatGPT mobile app](https://help.openai.com/en/articles/20001723-using-the-new-experience-in-the-chatgpt-mobile-app): Learn how to use Home and More in the new ChatGPT mobile experience on iPhone and Android to find chats, open projects, and pin shortcuts.
+
 ## ChatGPT > Search
 
+- [ChatGPT search recommendation, ranking, and personalization](https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization): Learn how ChatGPT search ranks web results, how Memory can affect a search, and how you can personalize your experience.
 - [Offline web search for ChatGPT workspaces](https://help.openai.com/en/articles/20001203-offline-web-search-for-chatgpt-workspaces): Learn how offline web search uses OpenAI’s indexed and cached web content for eligible ChatGPT workspaces.
-- [Searching the web with ChatGPT](https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt): Learn how ChatGPT searches the web, cites sources, uses location information, and helps you find restaurant reservations, live events, and movie showtimes.
+- [Searching the web with ChatGPT](https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt): Learn how ChatGPT searches the web, cites sources, uses location information, and helps you find restaurant reservations, live events, movie showtimes, and healthcare appointments.
 - [Shopping with ChatGPT Search](https://help.openai.com/en/articles/11128490-shopping-with-chatgpt-search): Shop from images, try on clothing and accessories virtually, save products for later, and understand how ChatGPT selects shopping results.
 
 ## ChatGPT > Trusted contact
@@ -388,82 +411,67 @@ articles: 506
 
 ## ChatGPT > Voice
 
-- [ChatGPT Voice](https://help.openai.com/en/articles/20001274-chatgpt-voice): Talk with ChatGPT in a natural, free-form voice conversation.
-
-## ChatGPT > Windows app
-
-- [Using the ChatGPT Windows app](https://help.openai.com/en/articles/9982051-using-the-chatgpt-windows-app): Install and use the ChatGPT Windows app, including its companion window, organizational deployment, and reset options.
-- [Windows App - Release Notes](https://help.openai.com/en/articles/10003026-windows-app-release-notes): Release notes for the ChatGPT Windows app
-
-## ChatGPT > iOS app
-
-- [ChatGPT iOS app: Upgrading to a paid subscription](https://help.openai.com/en/articles/7905739-chatgpt-ios-app-upgrading-to-a-paid-subscription): Upgrade to a paid ChatGPT plan on the web or in the iOS app and understand Apple subscription requirements.
-- [Troubleshooting the ChatGPT mobile app](https://help.openai.com/en/articles/7910461-troubleshooting-the-chatgpt-mobile-app): Troubleshoot crashes, sign-in failures, and device-check errors in the ChatGPT iOS and Android apps.
-
-## ChatGPT > macOS app
-
-- [ChatGPT macOS app release notes](https://help.openai.com/en/articles/9703738-chatgpt-macos-app-release-notes): Notes on updates to the ChatGPT macOS app
-- [Data retention in the ChatGPT macOS app](https://help.openai.com/en/articles/9268871-data-retention-in-the-chatgpt-macos-app): Learn what ChatGPT stores on your Mac, what it saves to your account, and what happens when you delete a chat.
-- [Downloading the ChatGPT macOS app](https://help.openai.com/en/articles/9275200-downloading-the-chatgpt-macos-app): Download the ChatGPT desktop app for macOS and check compatible Mac hardware and software requirements.
-- [Installing the Work with Apps extension for ChatGPT Classic on Mac](https://help.openai.com/en/articles/10128592-installing-the-work-with-apps-extension-for-chatgpt-classic-on-mac): Connect Visual Studio Code or a compatible editor to Work with Apps in ChatGPT Classic.
-- [Using the chat bar, files, and screenshots in ChatGPT Classic for Mac](https://help.openai.com/en/articles/9295234-using-the-chat-bar-files-and-screenshots-in-chatgpt-classic-for-mac): Open the chat bar, attach a file or photo, or share a screenshot in a chat.
+- [ChatGPT Voice](https://help.openai.com/en/articles/20001274-chatgpt-voice): Talk with ChatGPT in real time, and share your camera or screen in eligible mobile Voice conversations.
 
 ## ChatGPT Ads
 
-- [Ads in ChatGPT](https://help.openai.com/en/articles/20001047-ads-in-chatgpt): Explore general FAQs about ads in ChatGPT, including eligibility, personalization, privacy, and controls.
-- [Ads in ChatGPT: The Basics](https://help.openai.com/en/articles/20001207-ads-in-chatgpt-the-basics): An introduction to the ChatGPT Ads experience for advertisers, including ad format, delivery, pricing, and measurement.
-- [Ads Manager Account Setup](https://help.openai.com/en/articles/20001213-ads-manager-account-setup): Learn how to sign up for Ads Manager, create your first campaign, and complete your account setup.
-- [Ads Manager Availability](https://help.openai.com/en/articles/20001245-ads-manager-availability): View current Ads Manager availability by country.
-- [Ads Manager Beta Overview](https://help.openai.com/en/articles/20001206-ads-manager-beta-overview): Create, launch, and manage campaigns in OpenAI Ads Manager Beta.
-- [Bidding strategies and how pricing works in ChatGPT Ads](https://help.openai.com/en/articles/20001634-bidding-strategies-and-how-pricing-works-in-chatgpt-ads): Choose how ChatGPT Ads works toward your business goals, and understand how bidding relates to what you pay.
-- [Claiming ad credits with ChatGPT Business](https://help.openai.com/en/articles/20001633-claiming-ad-credits-with-chatgpt-business): Check whether your workspace qualifies, link your ad account, and track your credits in Ads Manager.
-- [OpenAI Ads Manager: Share an ad account with another organization](https://help.openai.com/en/articles/20001725-openai-ads-manager-share-an-ad-account-with-another-organization): Learn how Global Admins share an ad account with another organization, accept an invitation, and assign account roles.
+- [Ads and privacy controls in ChatGPT](https://help.openai.com/en/articles/20001047-ads-and-privacy-controls-in-chatgpt): Learn when you may see ads in ChatGPT, how ad personalization works, and which settings you can change.
+- [Ads Manager availability by country](https://help.openai.com/en/articles/20001245-ads-manager-availability-by-country): Check whether you can sign up for Ads Manager in your country or get started through OpenAI or a partner.
+- [Ads Manager overview](https://help.openai.com/en/articles/20001206-ads-manager-overview): Explore the tools in Ads Manager for creating, launching, and monitoring ChatGPT Ads campaigns.
+- [Bidding strategies and pricing for ChatGPT Ads](https://help.openai.com/en/articles/20001634-bidding-strategies-and-pricing-for-chatgpt-ads): Compare bidding strategies for ChatGPT Ads and learn how your bids affect what you pay.
+- [ChatGPT Ads overview for advertisers](https://help.openai.com/en/articles/20001207-chatgpt-ads-overview-for-advertisers): Learn how ChatGPT Ads selects, displays, and prices your ads and how you can measure their performance.
+- [Claiming ad credits for your ChatGPT Business workspace](https://help.openai.com/en/articles/20001633-claiming-ad-credits-for-your-chatgpt-business-workspace): Learn how ChatGPT Business workspace owners can check eligibility, claim ad credits, and track them in Ads Manager.
+- [Setting up your Ads Manager account](https://help.openai.com/en/articles/20001213-setting-up-your-ads-manager-account): Learn how to sign up for Ads Manager and choose whether to create your first campaign during setup.
+- [Sharing a ChatGPT Ads account with another organization](https://help.openai.com/en/articles/20001725-sharing-a-chatgpt-ads-account-with-another-organization): Learn how Global Admins use Admin Console to share a ChatGPT Ads account, accept an invitation, and assign account roles.
 
-## ChatGPT Ads > Campaign setup
+## ChatGPT Ads > ChatGPT Ads support and resources
 
-- [Budget pacing](https://help.openai.com/en/articles/20001515-budget-pacing): Learn how Ads Manager paces campaign spending over time with daily and campaign total budgets.
-- [Connecting Google Analytics 4 to OpenAI Ads Manager](https://help.openai.com/en/articles/20001562-connecting-google-analytics-4-to-openai-ads-manager): Connecting Google Analytics 4 (GA4) lets advertisers share GA4 data with OpenAI to support campaign optimization, where eligible, and compare attribution results between OpenAI Ads Manager and Google Analytics.
-- [Conversion-optimized Campaigns](https://help.openai.com/en/articles/20001412-conversion-optimized-campaigns): Learn how to create campaigns with the Conversion optimization objective and choose billing based on impressions or clicks in Ads Manager.
-- [Create Ad Groups for ChatGPT Ads](https://help.openai.com/en/articles/20001211-create-ad-groups-for-chatgpt-ads): Learn how to organize related ads into focused ad groups and add context hints to describe when your ads may be relevant.
-- [Create Campaigns from Product Feeds](https://help.openai.com/en/articles/20001268-create-campaigns-from-product-feeds): Learn how to upload a product feed and create a feed-based campaign in Ads Manager.
-- [Creating ads for ChatGPT Ads](https://help.openai.com/en/articles/20001212-creating-ads-for-chatgpt-ads): Starting Monday, October 26, 2026, we’re introducing the multi-image ad format in Ads Manager as an open beta.
-- [Creating campaigns for ChatGPT Ads](https://help.openai.com/en/articles/20001210-creating-campaigns-for-chatgpt-ads): Learn best practices for creating campaigns for ChatGPT Ads.
-- [Creative enhancements for ChatGPT Ads](https://help.openai.com/en/articles/20001614-creative-enhancements-for-chatgpt-ads): Learn how creative enhancements work and how to manage them in Ads Manager.
-- [Daily budgets](https://help.openai.com/en/articles/20001413-daily-budgets): Learn how daily budgets and spending limits work when creating or editing campaigns in Ads Manager.
-- [Maximize results bid strategy](https://help.openai.com/en/articles/20001425-maximize-results-bid-strategy): Learn how the maximize results bid strategy works in Ads Manager.
-- [Set up ChatGPT Ads for Shopify](https://help.openai.com/en/articles/20001523-set-up-chatgpt-ads-for-shopify): Connect your Shopify store to ChatGPT Ads Manager.
-- [Setting up a Sponsored Business Agent in Ads Manager](https://help.openai.com/en/articles/20001651-setting-up-a-sponsored-business-agent-in-ads-manager): This guide explains how to build, test, and publish a Sponsored Business Agent in Ads Manager and add it to an eligible campaign.
-- [Troubleshooting conversion tracking for ChatGPT Ads](https://help.openai.com/en/articles/20001604-troubleshooting-conversion-tracking-for-chatgpt-ads): Find the next step when events are missing, requests fail, or conversion reports differ.
-- [Use the ChatGPT Ads Manager plugin](https://help.openai.com/en/articles/20001558-use-the-chatgpt-ads-manager-plugin): Create and manage ChatGPT ads, analyze performance, and get recommendation-only reviews from ChatGPT or Codex.
-- [Writing context hints for ChatGPT Ads](https://help.openai.com/en/articles/20001521-writing-context-hints-for-chatgpt-ads): Learn how to write context hints that help our systems understand when your ads may be relevant.
+- [Allowing OpenAI web crawlers to access your ad landing pages](https://help.openai.com/en/articles/20001243-allowing-openai-web-crawlers-to-access-your-ad-landing-pages): Learn which OpenAI crawlers need access to landing pages for ChatGPT Ads and how to troubleshoot blocked access.
+- [Billing and payments for ChatGPT Ads](https://help.openai.com/en/articles/20001216-billing-and-payments-for-chatgpt-ads): Learn how to set up billing for ChatGPT Ads, when you’re charged for campaigns, and what to do if a payment fails.
+- [ChatGPT Ads FAQ for advertisers](https://help.openai.com/en/articles/20001220-chatgpt-ads-faq-for-advertisers): Find answers about ChatGPT Ads availability, campaign performance, delivery, and budgets.
+- [Managing sign-in and account access for Ads Manager](https://help.openai.com/en/articles/20001273-managing-sign-in-and-account-access-for-ads-manager): Learn how to manage sign-in methods and ad account roles for Ads Manager and remove access when someone leaves your organization.
+- [Schema checklist for bulk campaign uploads in Ads Manager](https://help.openai.com/en/articles/20001218-schema-checklist-for-bulk-campaign-uploads-in-ads-manager): Use this Ads Manager checklist to review the required fields and formatting in your bulk upload file.
+- [Sponsored Agents in ChatGPT Ads](https://help.openai.com/en/articles/20001524-sponsored-agents-in-chatgpt-ads): Learn how Sponsored Agents work in ChatGPT Ads and whether they’re available to your business.
+- [Troubleshooting Ads Manager](https://help.openai.com/en/articles/20001217-troubleshooting-ads-manager): Get help with Ads Manager account setup, campaign launches, reporting, and billing.
+- [Troubleshooting onboarding and policy issues in Ads Manager](https://help.openai.com/en/articles/20001534-troubleshooting-onboarding-and-policy-issues-in-ads-manager): Troubleshoot Ads Manager issues with business verification, industry eligibility, ad review, and domain approval.
 
-## ChatGPT Ads > Launch campaigns
+## ChatGPT Ads > Launching ChatGPT Ads campaigns
 
-- [Launch Campaigns](https://help.openai.com/en/articles/20001209-launch-campaigns): Follow this step-by-step process to launch campaigns in OpenAI Ads Manager Beta.
-- [Quickstart: Launch your first campaign](https://help.openai.com/en/articles/20001224-quickstart-launch-your-first-campaign): A quickstart guide to creating, launching, and monitoring your first campaign in OpenAI Ads Manager Beta.
+- [Launching campaigns in Ads Manager](https://help.openai.com/en/articles/20001209-launching-campaigns-in-ads-manager): Learn how to create a campaign in Ads Manager, add ad groups and ads, and check your setup before launch.
+- [Launching your first ChatGPT Ads campaign (video)](https://help.openai.com/en/articles/20001224-launching-your-first-chatgpt-ads-campaign-video): This video shows you how to set up Ads Manager, launch your first campaign, and check its early results.
 
-## ChatGPT Ads > Manage and optimize campaigns
+## ChatGPT Ads > Managing and optimizing ChatGPT Ads campaigns
 
-- [Conversion Measurement](https://help.openai.com/en/articles/20001409-conversion-measurement): Understand how conversion measurement works and how to improve measurement quality.
-- [Edit Campaigns](https://help.openai.com/en/articles/20001215-edit-campaigns): Learn how to make updates to campaigns, ad groups, and ads.
-- [Measure Results](https://help.openai.com/en/articles/20001214-measure-results): Understand the reporting tools available in Ads Manager Beta.
-- [Set up Custom Audiences for your Campaign](https://help.openai.com/en/articles/20001346-set-up-custom-audiences-for-your-campaign): Understand what custom audiences are and how to set them up in Ads Manager.
-- [Set up Measurement Partner Integrations](https://help.openai.com/en/articles/20001416-set-up-measurement-partner-integrations): Connect a measurement partner to ChatGPT Ads.
-- [Set up Mobile Measurement Partner Integrations](https://help.openai.com/en/articles/20001372-set-up-mobile-measurement-partner-integrations): Connect a mobile measurement partner to ChatGPT Ads.
-- [Setting up ChatGPT Ads in HubSpot](https://help.openai.com/en/articles/20001522-setting-up-chatgpt-ads-in-hubspot): Connect your ChatGPT Ads account, create campaigns, and review performance in HubSpot.
-- [Understanding and improving event quality](https://help.openai.com/en/articles/20001513-understanding-and-improving-event-quality): Learn what event quality warnings mean for your pixel or data source and how to improve your integration.
-- [Why conversion totals differ between platforms](https://help.openai.com/en/articles/20001632-why-conversion-totals-differ-between-platforms): Conversion totals won’t always match across OpenAI Ads Manager, your analytics tool and your store or CRM.
+- [Comparing conversion totals in Ads Manager and other tools](https://help.openai.com/en/articles/20001632-comparing-conversion-totals-in-ads-manager-and-other-tools): Learn why Ads Manager may count conversions differently from your analytics tool or store and what to check when totals differ.
+- [Connecting measurement partners to ChatGPT Ads](https://help.openai.com/en/articles/20001416-connecting-measurement-partners-to-chatgpt-ads): Find setup instructions for supported partners that measure ChatGPT Ads campaign performance.
+- [Connecting mobile measurement partners to ChatGPT Ads](https://help.openai.com/en/articles/20001372-connecting-mobile-measurement-partners-to-chatgpt-ads): Learn how to connect a supported mobile measurement partner to ChatGPT Ads and report eligible app conversions.
+- [Editing campaigns, ad groups, and ads in Ads Manager](https://help.openai.com/en/articles/20001215-editing-campaigns-ad-groups-and-ads-in-ads-manager): Learn how to update campaigns, ad groups, and ads in Ads Manager individually or in bulk.
+- [Improving conversion event quality in Ads Manager](https://help.openai.com/en/articles/20001513-improving-conversion-event-quality-in-ads-manager): Learn what event quality scores and warnings in Ads Manager mean and how to improve the conversion data you send.
+- [Measuring campaign performance in Ads Manager](https://help.openai.com/en/articles/20001214-measuring-campaign-performance-in-ads-manager): Learn how to compare campaign metrics, review reported conversions, and download reports in Ads Manager.
+- [Measuring conversions for ChatGPT Ads](https://help.openai.com/en/articles/20001409-measuring-conversions-for-chatgpt-ads): Learn how ChatGPT Ads measures conversions and how to improve the quality of the event data you send.
+- [Setting up ChatGPT Ads in HubSpot](https://help.openai.com/en/articles/20001522-setting-up-chatgpt-ads-in-hubspot): Learn how to connect your ChatGPT Ads account to HubSpot, create campaigns, and review their performance.
+- [Setting up custom audiences for ChatGPT Ads](https://help.openai.com/en/articles/20001346-setting-up-custom-audiences-for-chatgpt-ads): Learn how to prepare an audience file, create a custom audience in Ads Manager, and use it in a campaign.
 
-## ChatGPT Ads > Support & Resources
+## ChatGPT Ads > Setting up ChatGPT Ads campaigns
 
-- [Advertiser Guidance for Allowing OpenAI Web Crawlers](https://help.openai.com/en/articles/20001243-advertiser-guidance-for-allowing-openai-web-crawlers): Learn how to make your ad landing pages accessible to OpenAI and troubleshoot common access issues.
-- [Billing & Payment](https://help.openai.com/en/articles/20001216-billing-payment): Learn how billing works for ChatGPT Ads.
-- [Bulk Upload Campaign Schema Checklist](https://help.openai.com/en/articles/20001218-bulk-upload-campaign-schema-checklist): Use this checklist to review your bulk upload file before uploading it in Ads Manager Beta.
-- [Frequently asked questions](https://help.openai.com/en/articles/20001220-frequently-asked-questions): Learn more about how ChatGPT Ads works today and what to expect as the platform evolves.
-- [Managing identity and access for Ads Manager](https://help.openai.com/en/articles/20001273-managing-identity-and-access-for-ads-manager): Manage Ads sign-in, advertising-account roles, synchronized users, and safe offboarding.
-- [Sponsored Agents in ChatGPT Ads](https://help.openai.com/en/articles/20001524-sponsored-agents-in-chatgpt-ads): Learn what Sponsored Agents are and how availability and early access work in ChatGPT Ads.
-- [Troubleshooting Common Issues](https://help.openai.com/en/articles/20001217-troubleshooting-common-issues): A guide to resolving common setup, launch, measurement, and payment issues in Ads Manager Beta.
-- [Troubleshooting Common Onboarding and Policy Issues](https://help.openai.com/en/articles/20001534-troubleshooting-common-onboarding-and-policy-issues): A guide to resolving common onboarding and policy issues related to account or ad review in Ads Manager Beta.
+- [Budget pacing for ChatGPT Ads campaigns](https://help.openai.com/en/articles/20001515-budget-pacing-for-chatgpt-ads-campaigns): Learn how Ads Manager spreads campaign spending over time when you set a daily budget or a total campaign budget.
+- [Connecting Google Analytics 4 to Ads Manager](https://help.openai.com/en/articles/20001562-connecting-google-analytics-4-to-ads-manager): Learn how to connect Google Analytics 4 to Ads Manager, share data with OpenAI, and compare how each platform credits conversions.
+- [Creating ad groups for ChatGPT Ads](https://help.openai.com/en/articles/20001211-creating-ad-groups-for-chatgpt-ads): Learn how to group related ads in Ads Manager and use context hints to describe when those ads may be relevant.
+- [Creating ads in Ads Manager](https://help.openai.com/en/articles/20001212-creating-ads-in-ads-manager): Learn how to write ad titles and descriptions, choose images, and prepare landing pages for ChatGPT Ads.
+- [Creating campaigns for ChatGPT Ads](https://help.openai.com/en/articles/20001210-creating-campaigns-for-chatgpt-ads): Learn how to set a campaign objective, budget, and target locations in Ads Manager.
+- [Creating campaigns from product feeds in Ads Manager](https://help.openai.com/en/articles/20001268-creating-campaigns-from-product-feeds-in-ads-manager): Learn how to upload a product feed to Ads Manager, fix import errors, and create a campaign from your catalog.
+- [Creating conversion-optimized campaigns in Ads Manager](https://help.openai.com/en/articles/20001412-creating-conversion-optimized-campaigns-in-ads-manager): Learn how to select a conversion event in Ads Manager and choose whether you’re billed for impressions or clicks.
+- [Creative enhancements for ChatGPT Ads](https://help.openai.com/en/articles/20001614-creative-enhancements-for-chatgpt-ads): Learn how to manage ChatGPT Ads enhancements that can change ad text, resize images, or adjust landing page URLs.
+- [Daily budgets and spending limits for ChatGPT Ads](https://help.openai.com/en/articles/20001413-daily-budgets-and-spending-limits-for-chatgpt-ads): Learn how Ads Manager uses your daily budget to set spending limits and why spending can vary from day to day.
+- [Maximize results bid strategy in Ads Manager](https://help.openai.com/en/articles/20001425-maximize-results-bid-strategy-in-ads-manager): Learn how ChatGPT Ads automatically adjusts bids to get more clicks or conversions within your campaign budget.
+- [Setting up a Business Agent in Ads Manager](https://help.openai.com/en/articles/20001651-setting-up-a-business-agent-in-ads-manager): Learn how to build, test, and publish a Business Agent in Ads Manager and add it to an eligible campaign.
+- [Setting up ChatGPT Ads for Cafe24](https://help.openai.com/en/articles/20001748-setting-up-chatgpt-ads-for-cafe24): Learn how to connect your Cafe24 store to ChatGPT Ads, sync your product catalog, and measure conversions.
+- [Setting up ChatGPT Ads for Shopify](https://help.openai.com/en/articles/20001523-setting-up-chatgpt-ads-for-shopify): Learn how to connect your Shopify store to Ads Manager to use your product catalog in campaigns and measure conversions.
+- [Setting up ChatGPT Ads for website builders and platforms](https://help.openai.com/en/articles/20001749-setting-up-chatgpt-ads-for-website-builders-and-platforms): Find the ChatGPT Ads setup guide for your website builder or ecommerce platform.
+- [Testing a Business Agent in Ads Manager](https://help.openai.com/en/articles/20001735-testing-a-business-agent-in-ads-manager): Learn how to test your Business Agent in Ads Manager, review its responses, and refine its guidelines.
+- [Troubleshooting conversion tracking for ChatGPT Ads](https://help.openai.com/en/articles/20001604-troubleshooting-conversion-tracking-for-chatgpt-ads): Troubleshoot ChatGPT Ads conversion tracking when events are missing, requests fail, or reports differ.
+- [Using the Ads Manager plugin in ChatGPT and Codex](https://help.openai.com/en/articles/20001558-using-the-ads-manager-plugin-in-chatgpt-and-codex): Learn how to use the Ads Manager plugin in ChatGPT or Codex to draft ads, manage campaigns, and review performance.
+- [Writing context hints for ChatGPT Ads](https://help.openai.com/en/articles/20001521-writing-context-hints-for-chatgpt-ads): Learn how to write context hints for ChatGPT Ads that describe when an ad group may be relevant to a conversation.
 
 ## ChatGPT Business
 
@@ -471,12 +479,12 @@ articles: 506
 - [ChatGPT Business - Single Seat Configuration](https://help.openai.com/en/articles/20001624-chatgpt-business-single-seat-configuration): This article explains how eligible customers can start and manage a ChatGPT Business workspace with 1 paid seat.
 - [ChatGPT Business models and limits](https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits): Learn which models are available in ChatGPT Business and where to check current model options and usage limits.
 - [ChatGPT Business overview](https://help.openai.com/en/articles/8792828-chatgpt-business-overview): Learn what ChatGPT Business is, how different seat types work, and how pricing, privacy, and admin controls work.
-- [ChatGPT Business plugin credit promotions](https://help.openai.com/en/articles/20001514-chatgpt-business-plugin-credit-promotions): Learn about eligibility, qualifying workflows, and terms for partner plugin credit offers in ChatGPT Business.
+- [ChatGPT Business plugin credit promotions](https://help.openai.com/en/articles/20001514-chatgpt-business-plugin-credit-promotions): Learn about eligibility, qualifying workflows, and terms for plugin credit offers in ChatGPT Business.
 - [ChatGPT Business release notes](https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes): Review the latest features and updates for the ChatGPT Business plan.
 - [ChatGPT Business: General FAQ](https://help.openai.com/en/articles/8542115-chatgpt-business-general-faq): Overview of ChatGPT Business features, pricing, and policies for organizations.
 - [Claiming ChatGPT Business winback credits](https://help.openai.com/en/articles/20001640-claiming-chatgpt-business-winback-credits): Eligible recipients of a ChatGPT Business winback offer can receive workspace usage credits for qualifying paid seats.
 - [Getting ChatGPT Business credits on an eligible Lenovo PC](https://help.openai.com/en/articles/20001705-getting-chatgpt-business-credits-on-an-eligible-lenovo-pc): Learn how to claim promotional workspace credits on an eligible Lenovo Windows PC that came with ChatGPT preinstalled.
-- [Managing billing and seats in ChatGPT Business](https://help.openai.com/en/articles/8792536-managing-billing-and-seats-in-chatgpt-business): Learn how standard ChatGPT seats, Codex seats, credits, and billing cadence work in ChatGPT Business.
+- [Managing billing and seats in ChatGPT Business](https://help.openai.com/en/articles/8792536-managing-billing-and-seats-in-chatgpt-business): Learn how Standard and Premium ChatGPT seats, legacy Codex seats, credits, and billing cadence work in ChatGPT Business.
 - [Managing credits and spend controls in ChatGPT Business](https://help.openai.com/en/articles/20001155-managing-credits-and-spend-controls-in-chatgpt-business): Learn when ChatGPT Business needs credits, how to add credits and manage automatic reload, and how to review usage and set monthly credit limits.
 - [Managing data, sharing, and privacy in ChatGPT Business](https://help.openai.com/en/articles/8798634-managing-data-sharing-and-privacy-in-chatgpt-business): Learn how ChatGPT Business handles workspace data, shared links, chat visibility, and usage analytics visibility.
 - [Managing legacy Codex seats in ChatGPT Business](https://help.openai.com/en/articles/20001492-managing-legacy-codex-seats-in-chatgpt-business): Learn which ChatGPT Business workspaces can use legacy Codex seats, how those seats are billed, and how to manage access, credits, and seat assignments.
@@ -493,8 +501,8 @@ articles: 506
 - [ChatGPT Enterprise and Edu release notes](https://help.openai.com/en/articles/10128477-chatgpt-enterprise-and-edu-release-notes): Review new features, administrative controls, and product updates for ChatGPT Enterprise and Edu.
 - [ChatGPT for Academic Researchers](https://help.openai.com/en/articles/20001406-chatgpt-for-academic-researchers): ChatGPT for Academic Researchers provides eligible research faculty and postdoctoral researchers with complimentary access to a dedicated ChatGPT workspace.
 - [ChatGPT for Teachers](https://help.openai.com/en/articles/12844995-chatgpt-for-teachers): Learn who can use ChatGPT for Teachers, how to get started, and how to set up a school or district workspace.
-- [ChatGPT Rate Card (Business, Enterprise/Edu credit-based pricing)](https://help.openai.com/en/articles/11481834-chatgpt-rate-card-business-enterpriseedu-credit-based-pricing): Learn how credit rates work for ChatGPT Chat, Work, and Codex for Business & Enterprise/Edu plans.
-- [ChatGPT Rate Card (Enterprise token-based pricing)](https://help.openai.com/en/articles/20001415-chatgpt-rate-card-enterprise-token-based-pricing): Learn how token rates work for ChatGPT models and features across Chat, ChatGPT Work, and Codex.
+- [ChatGPT rate card for Enterprise (USD pricing)](https://help.openai.com/en/articles/20001415-chatgpt-rate-card-for-enterprise-usd-pricing): Learn how token rates work for ChatGPT models and features across Chat, ChatGPT Work, and Codex.
+- [ChatGPT rate card for Enterprise and Edu (credit-based pricing)](https://help.openai.com/en/articles/11481834-chatgpt-rate-card-for-enterprise-and-edu-credit-based-pricing): Learn which credit rates apply to ChatGPT and Codex on Enterprise and Edu plans.
 - [ChatGPT Workspace Agents for Enterprise and Business](https://help.openai.com/en/articles/20001143-chatgpt-workspace-agents-for-enterprise-and-business): Learn how to create, use, share, and manage ChatGPT workspace agents in ChatGPT and Slack for Business and Enterprise workspaces.
 - [Company knowledge in ChatGPT](https://help.openai.com/en/articles/12628342-company-knowledge-in-chatgpt): Use the Company Knowledge plugin and the sources available to you to get organization-specific answers in ChatGPT.
 - [Corporate network controls in ChatGPT Enterprise](https://help.openai.com/en/articles/20001323-corporate-network-controls-in-chatgpt-enterprise): Workspace Blocking is a feature that allows ChatGPT Enterprise customers to restrict access to specific ChatGPT workspaces, ensuring that users can log in and interact within the allowed workspaces.
@@ -507,6 +515,7 @@ articles: 506
 - [OpenAI Compliance Platform for Enterprise and Edu customers](https://help.openai.com/en/articles/9261474-openai-compliance-platform-for-enterprise-and-edu-customers): Obtain audit and compliance data in your workspace.
 - [OpenAI Marketplace for enterprise customers](https://help.openai.com/en/articles/20001553-openai-marketplace-for-enterprise-customers): Learn how eligible enterprise customers can apply part of their OpenAI commitment toward qualifying partner products.
 - [OpenAI Presence](https://help.openai.com/en/articles/20001405-openai-presence): Learn what OpenAI Presence is, how managed deployments work, and what availability, safeguards, and support to expect.
+- [Requesting access to Voyager for your organization](https://help.openai.com/en/articles/20001760-requesting-access-to-voyager-for-your-organization): Learn how your organization can express interest and what happens if it’s approved.
 - [Setting up and using ChatGPT for Financial Services](https://help.openai.com/en/articles/20001613-setting-up-and-using-chatgpt-for-financial-services): Learn how to set up your workspace, use financial data, and adapt ChatGPT for Financial Services to your team’s workflows.
 - [Setting up ChatGPT for Intune](https://help.openai.com/en/articles/20001232-setting-up-chatgpt-for-intune): Learn how administrators can prepare and validate ChatGPT for Intune on iOS and iPadOS.
 - [Token-based billing for ChatGPT Enterprise](https://help.openai.com/en/articles/20001520-token-based-billing-for-chatgpt-enterprise): Learn how token-based billing works for eligible ChatGPT Enterprise agreements, including usage charges, seat fees, spend controls, and reporting.
@@ -540,7 +549,6 @@ articles: 506
 - [Pricing and billing for dots in ChatGPT Enterprise](https://help.openai.com/en/articles/20001641-pricing-and-billing-for-dots-in-chatgpt-enterprise): Learn about dot pricing, billing, and access controls in ChatGPT Enterprise.
 - [What is a ChatGPT Enterprise workspace? How can I switch workspaces?](https://help.openai.com/en/articles/8265430-what-is-a-chatgpt-enterprise-workspace-how-can-i-switch-workspaces): Learn how ChatGPT Enterprise workspaces are structured, how they differ from personal workspaces, and how to switch between them.
 - [What is ChatGPT Enterprise?](https://help.openai.com/en/articles/8265053-what-is-chatgpt-enterprise): Learn what ChatGPT Enterprise includes, how organizations and members get access, how workspaces and seat types behave, and what happens when you migrate from an individual paid plan.
-- [What is the difference between different roles on my ChatGPT Enterprise and Edu workspace?](https://help.openai.com/en/articles/8266431-what-is-the-difference-between-different-roles-on-my-chatgpt-enterprise-and-edu-workspace): Exploring workspace roles in ChatGPT Enterprise and Edu
 - [Workspace analytics for ChatGPT Enterprise and Edu](https://help.openai.com/en/articles/10875114-workspace-analytics-for-chatgpt-enterprise-and-edu): Understand adoption, engagement, and how teams use ChatGPT across your workspace with built-in analytics and reporting.
 
 ## ChatGPT Enterprise and Edu > Manage Third-Party Offerings
@@ -548,36 +556,46 @@ articles: 506
 - [ChatGPT search for Enterprise and Edu](https://help.openai.com/en/articles/10093903-chatgpt-search-for-enterprise-and-edu): Learn how ChatGPT search works for Enterprise and Edu workspaces, including admin controls, data sharing, sources, and usage limits.
 - [Work with Apps on macOS](https://help.openai.com/en/articles/10119604-work-with-apps-on-macos): ChatGPT for macOS can now work with your apps, starting with coding tools like IDEs, terminals, and Notes.
 
-## ChatGPT Sites
-
-- [Complying with data protection laws for ChatGPT Sites](https://help.openai.com/en/articles/20001340-complying-with-data-protection-laws-for-chatgpt-sites): Understand your data protection responsibilities when creating and operating a ChatGPT Site.
-- [Connecting ChatGPT Sites to private services with tunnels](https://help.openai.com/en/articles/20001606-connecting-chatgpt-sites-to-private-services-with-tunnels): Learn how tunnels connect Sites to services on your company’s private network and what access you need.
-- [Creating and using ChatGPT Sites](https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites): Create, edit, publish, share, and manage Sites in ChatGPT.
-- [Hosting a plugin with ChatGPT Sites](https://help.openai.com/en/articles/20001547-hosting-a-plugin-with-chatgpt-sites): Learn how to host MCP tools on a Site, use them through a plugin, and share access with your workspace.
-- [Managing ChatGPT Sites for your workspace](https://help.openai.com/en/articles/20001338-managing-chatgpt-sites-for-your-workspace): Manage Site creation, publishing, sharing, and connected-app access for your workspace.
-- [Preparing a privacy policy for your ChatGPT Site](https://help.openai.com/en/articles/20001341-preparing-a-privacy-policy-for-your-chatgpt-site): Learn what to include in a privacy policy for your ChatGPT Site.
-- [Understanding responsibilities for your ChatGPT Sites](https://help.openai.com/en/articles/20001337-understanding-responsibilities-for-your-chatgpt-sites): Learn your responsibilities for reviewing, publishing, and operating a ChatGPT Site.
-
 ## Codex
 
+- [Prism to Codex migration guide](https://help.openai.com/en/articles/20001615-prism-to-codex-migration-guide): This guide explains how to request a copy of your LaTeX projects from Prism and continue working on them in Codex.
+- [Using Codex with your ChatGPT plan](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan): Learn how to access and get started with Codex.
+
+## Codex > Codex setup, features, and integrations
+
 - [Archiving and deleting Codex chats in the ChatGPT app](https://help.openai.com/en/articles/20001333-archiving-and-deleting-codex-chats-in-the-chatgpt-app): Archive Codex chats to hide them from the sidebar, or permanently delete chats you’ve already archived.
-- [Codex credits for Students - Terms of Service](https://help.openai.com/en/articles/20001147-codex-credits-for-students-terms-of-service): Review eligibility, verification, redemption, and terms for Codex credits offered to university students.
+- [Capturing screenshots and videos in Codex](https://help.openai.com/en/articles/20001731-capturing-screenshots-and-videos-in-codex): Use the Capture plugin to show what changed in a running app with a screenshot or short video.
 - [Codex Security](https://help.openai.com/en/articles/20001107-codex-security): Find, validate, and review potential vulnerabilities in your repositories.
 - [Codex workload identity federation](https://help.openai.com/en/articles/20001726-codex-workload-identity-federation): Learn how to use your organization’s identity provider to run Codex jobs without storing long-lived OpenAI credentials.
 - [Composer predictions](https://help.openai.com/en/articles/20001601-composer-predictions): Get suggestions for your next message.
 - [Configure Codex with Amazon Bedrock](https://help.openai.com/en/articles/20001253-configure-codex-with-amazon-bedrock): Configure Codex with Amazon Bedrock, including supported models, AWS credentials, and local client settings.
-- [How resets work in Codex](https://help.openai.com/en/articles/20001498-how-resets-work-in-codex): Learn how banked resets work, how to use them, when they expire, and how to troubleshoot reset issues.
-- [Managing usage with GPT-6 Astra in Work and Codex](https://help.openai.com/en/articles/20001516-managing-usage-with-gpt-6-astra-in-work-and-codex): Understand model choices, usage allowances, and Ultrafast in Work and Codex.
-- [Paid weekly Work and Codex rate limit resets](https://help.openai.com/en/articles/20001507-paid-weekly-work-and-codex-rate-limit-resets): Learn how to buy an immediate reset of your weekly rate limit for Codex and Work and how it affects your usage and next reset date.
-- [Prism to Codex migration guide](https://help.openai.com/en/articles/20001615-prism-to-codex-migration-guide): This guide explains how to export your LaTeX projects from Prism before it shuts down and continue working on them in Codex.
-- [Response speed and usage resets in Work and Codex](https://help.openai.com/en/articles/20001596-response-speed-and-usage-resets-in-work-and-codex): Get help with slow tasks, missing usage resets, and refund questions.
 - [Review pull requests with Codex](https://help.openai.com/en/articles/20001552-review-pull-requests-with-codex): Find pull requests, inspect changes, and work through review feedback with Codex.
-- [Reviewing Work and Codex usage and using Personal Analytics in ChatGPT Desktop](https://help.openai.com/en/articles/20001478-reviewing-work-and-codex-usage-and-using-personal-analytics-in-chatgpt-desktop): Learn how to review Work and Codex usage, check monthly usage limits, and use Personal Analytics to explore activity patterns.
 - [Use Codex with Amazon Bedrock](https://help.openai.com/en/articles/20001252-use-codex-with-amazon-bedrock): Learn how Codex uses OpenAI models on Amazon Bedrock and which local workflows and features are supported.
 - [Using Codex Cloud](https://help.openai.com/en/articles/20001545-using-codex-cloud): Learn how Codex Cloud runs coding tasks, keeps task files, and works with your account and workspace.
-- [Using Codex with your ChatGPT plan](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan): Learn how to access and get started with Codex.
 
-## Open Models (gpt-oss)
+## Codex > Usage limits, credits, and resets
+
+- [Codex credits for Students - Terms of Service](https://help.openai.com/en/articles/20001147-codex-credits-for-students-terms-of-service): Review eligibility, verification, redemption, and terms for Codex credits offered to university students.
+- [How resets work in Codex](https://help.openai.com/en/articles/20001498-how-resets-work-in-codex): Learn how banked resets work, how to use them, when they expire, and how to troubleshoot reset issues.
+- [Luna Reserve in Codex and ChatGPT](https://help.openai.com/en/articles/20001499-luna-reserve-in-codex-and-chatgpt): Learn about Luna Reserve availability, usage limits, and options for returning to regular usage.
+- [Managing usage with GPT-6 Astra in ChatGPT and Codex](https://help.openai.com/en/articles/20001516-managing-usage-with-gpt-6-astra-in-chatgpt-and-codex): Understand model choices, usage allowances, and Ultrafast in ChatGPT and Codex.
+- [Response speed and usage resets in Work and Codex](https://help.openai.com/en/articles/20001596-response-speed-and-usage-resets-in-work-and-codex): Get help with slow tasks, missing usage resets, and refund questions.
+- [Reviewing Work and Codex usage and using Personal Analytics in ChatGPT Desktop](https://help.openai.com/en/articles/20001478-reviewing-work-and-codex-usage-and-using-personal-analytics-in-chatgpt-desktop): Learn how to review Work and Codex usage, check monthly usage limits, and use Personal Analytics to explore activity patterns.
+- [Support for ChatGPT and Codex usage on personal plans](https://help.openai.com/en/articles/20001730-support-for-chatgpt-and-codex-usage-on-personal-plans): Learn what OpenAI Support can investigate and how unfinished or unsuccessful tasks affect your usage.
+
+## Daybreak Trusted Access
+
+- [Daybreak - Trusted Access on Amazon Bedrock](https://help.openai.com/en/articles/20001738-daybreak-trusted-access-on-amazon-bedrock): Learn how to apply, enroll, and verify Daybreak Blue access for one AWS account.
+- [Daybreak Trusted Access - troubleshooting](https://help.openai.com/en/articles/20001259-daybreak-trusted-access-troubleshooting): Troubleshoot individual account-security requirements, verification, API project controls, model access, and cyber safety messages for Daybreak Trusted Access.
+- [Enterprise Daybreak onboarding](https://help.openai.com/en/articles/20001261-enterprise-daybreak-onboarding): How to complete enterprise Daybreak onboarding, enable eligible Daybreak models for an API project, validate access, correct setup issues, and prepare a bounded first workflow.
+- [OpenAI Daybreak - Trusted Access](https://help.openai.com/en/articles/20001258-openai-daybreak-trusted-access): Learn what Daybreak is, what it supports, and how to request access.
+- [OpenAI Daybreak migration & org consolidation guide](https://help.openai.com/en/articles/20001532-openai-daybreak-migration-org-consolidation-guide): Prepare for Daybreak migration and configure access controls in your primary API organization and ChatGPT or Codex workspace.
+- [OpenAI Daybreak Trusted Access requirements](https://help.openai.com/en/articles/20001734-openai-daybreak-trusted-access-requirements): Review the eligibility and security requirements for Daybreak Blue and Red, including what individuals and organizations need to apply.
+- [OpenAI Daybreak: Set up access for your team](https://help.openai.com/en/articles/20001531-openai-daybreak-set-up-access-for-your-team): Enable Daybreak Blue or Red for approved ChatGPT and Codex users and API projects.
+- [Quickstart - Daybreak Blue on Amazon Bedrock](https://help.openai.com/en/articles/20001755-quickstart-daybreak-blue-on-amazon-bedrock): Set up Daybreak Blue on Amazon Bedrock and run your first Codex Security scan.
+- [Using Daybreak in Codex CLI](https://help.openai.com/en/articles/20001607-using-daybreak-in-codex-cli): Use this guide to enable Daybreak in Codex CLI, configure it for automated workflows and SDK integrations, and troubleshoot access or refusal issues.
+
+## Open-weight models (gpt-oss)
 
 - [OpenAI open-weight models (gpt-oss)](https://help.openai.com/en/articles/11870455-openai-open-weight-models-gpt-oss): Learn about OpenAI’s open‑weight models (gpt-oss) and where to get support.
 
@@ -587,6 +605,7 @@ articles: 506
 - [Child sexual abuse material (CSAM) warnings and account suspensions in ChatGPT](https://help.openai.com/en/articles/20001637-child-sexual-abuse-material-csam-warnings-and-account-suspensions-in-chatgpt): Learn what a CSAM warning or suspension in ChatGPT means, how account access is affected, and how to request a review.
 - [Communicating with OpenAI support](https://help.openai.com/en/articles/10082939-communicating-with-openai-support): Learn about our expectations for safe and constructive communications with OpenAI support.
 - [Complying with the EU AI Act’s Prohibited Practices Requirements](https://help.openai.com/en/articles/10658393-complying-with-the-eu-ai-acts-prohibited-practices-requirements): Understand AI practices prohibited under the EU AI Act and your responsibilities when using OpenAI services.
+- [Controller Policy](https://help.openai.com/en/articles/20001728-controller-policy): This policy covers data protection for dots in the EEA and the UK.
 - [Elevated Risk labels](https://help.openai.com/en/articles/20001062-elevated-risk-labels): Understand Elevated Risk labels and the additional security considerations for connected apps and web access.
 - [EU AI Act: OpenAI Resources and Customer Guidance](https://help.openai.com/en/articles/12141645-eu-ai-act-openai-resources-and-customer-guidance): This article sets out helpful information on our compliance with the EU AI Act.
 - [How OpenAI identifies and responds to problematic content](https://help.openai.com/en/articles/8940831-how-openai-identifies-and-responds-to-problematic-content): Learn how OpenAI identifies and responds to potentially harmful content in ChatGPT, ChatGPT Images, and GPTs.
@@ -602,7 +621,7 @@ articles: 506
 - [Reporting content in ChatGPT and OpenAI platforms](https://help.openai.com/en/articles/10245791-reporting-content-in-chatgpt-and-openai-platforms): Learn how to report content across conversations, shared links, GPTs, and forums that may violate OpenAI’s Terms of Use or applicable laws.
 - [Right to be forgotten and personal data removal from ChatGPT](https://help.openai.com/en/articles/20001057-right-to-be-forgotten-and-personal-data-removal-from-chatgpt): Learn how the right to be forgotten applies to ChatGPT, who can request personal data removal, how to submit a request, and how reviews work under privacy laws.
 - [Training Data Summary Pursuant to California Civil Code Section 3111](https://help.openai.com/en/articles/20001044-training-data-summary-pursuant-to-california-civil-code-section-3111): Read OpenAI’s training-data disclosures required under California Civil Code Section 3111.
-- [U.S. State Privacy Laws](https://help.openai.com/en/articles/20001055-us-state-privacy-laws): See which U.S. states have privacy laws that require specific disclosures in OpenAI’s Privacy Policy.
+- [U.S. state privacy laws](https://help.openai.com/en/articles/20001055-us-state-privacy-laws): See which U.S. states have privacy laws that require specific disclosures in OpenAI’s Privacy Policy.
 - [Why ChatGPT ended your conversation or temporarily suspended your account over concerns about violence](https://help.openai.com/en/articles/20001424-why-chatgpt-ended-your-conversation-or-temporarily-suspended-your-account-over-concerns-about-violence): Learn why ChatGPT may end a conversation or temporarily suspend your account due to concerns about violence, what happens next, and where to find support.
 - [Why was my chat paused or ended as a precaution?](https://help.openai.com/en/articles/20001509-why-was-my-chat-paused-or-ended-as-a-precaution): Learn what to review when a conversation is paused or ended as a precaution in ChatGPT, Codex, or the API.
 
@@ -622,11 +641,10 @@ articles: 506
 - [How ChatGPT and our foundation models are developed](https://help.openai.com/en/articles/7842364-how-chatgpt-and-our-foundation-models-are-developed): Learn more about how we develop our models and apply them in products like ChatGPT.
 - [How do I log out of all of my devices?](https://help.openai.com/en/articles/9243857-how-do-i-log-out-of-all-of-my-devices): Discover how to disable all of your active ChatGPT and Platform sessions across all devices.
 - [How OpenAI handles data in consumer services](https://help.openai.com/en/articles/7039943-how-openai-handles-data-in-consumer-services): Learn how OpenAI uses, shares, and protects data from ChatGPT and other consumer services and how to manage your privacy choices.
-- [Terms of Use](https://help.openai.com/en/articles/6837156-terms-of-use): Find OpenAI’s Terms of Use and Privacy Policy.
-- [Troubleshooting Prism](https://help.openai.com/en/articles/20001050-troubleshooting-prism): Learn how to troubleshoot Prism, resolve LaTeX compilation issues, import projects, and get support.
+- [Summary of OpenAI’s terms and policies](https://help.openai.com/en/articles/6837156-summary-of-openais-terms-and-policies): This guide summarizes OpenAI’s terms of use in Europe, transparency and content moderation processes, and Usage policies.
 - [What happens after I submit my ID for age verification?](https://help.openai.com/en/articles/9981739-what-happens-after-i-submit-my-id-for-age-verification): Find out what happens after age verification, including review times, account reactivation, and ID data deletion.
 - [Why am I being asked to verify my identity?](https://help.openai.com/en/articles/8774323-why-am-i-being-asked-to-verify-my-identity): Learn why OpenAI may request identity verification and what to do if you encounter problems.
-- [Why Was My ChatGPT Prompt Blocked?](https://help.openai.com/en/articles/9824988-why-was-my-chatgpt-prompt-blocked): Understand why a ChatGPT prompt may be blocked and how to review the applicable safety and usage policies.
+- [Why was my prompt blocked in ChatGPT or Codex?](https://help.openai.com/en/articles/9824988-why-was-my-prompt-blocked-in-chatgpt-or-codex): Learn why a request may be blocked and what you can do if you think it should have been answered.
 
 ## Privacy and policies > Policy FAQ
 
@@ -640,12 +658,14 @@ articles: 506
 
 ## SSO, SCIM, and User Management
 
+- [Managing access to personal ChatGPT workspaces](https://help.openai.com/en/articles/20001597-managing-access-to-personal-chatgpt-workspaces): Use Admin Console to restrict or allow access to personal ChatGPT workspaces for each verified email domain.
 - [Managing Admin keys in Admin Console](https://help.openai.com/en/articles/20001407-managing-admin-keys-in-admin-console): Create and manage workspace-scoped Admin keys for supported ChatGPT and Codex administration APIs.
 - [Managing feature access with role-based access control in ChatGPT](https://help.openai.com/en/articles/11750701-managing-feature-access-with-role-based-access-control-in-chatgpt): Learn how to configure workspace defaults and custom roles, assign feature permissions, and understand a member's access.
 - [Managing your tenant in Admin Console](https://help.openai.com/en/articles/12289294-managing-your-tenant-in-admin-console): Find your tenant, switch between products, and manage the users, roles, and settings available in Admin Console.
 - [Onboarding employees with existing ChatGPT accounts](https://help.openai.com/en/articles/10479654-onboarding-employees-with-existing-chatgpt-accounts): Prepare employees with existing personal, Plus, or Pro ChatGPT accounts to join a company workspace safely.
 - [SCIM provisioning and management](https://help.openai.com/en/articles/10011769-scim-provisioning-and-management): Set up directory sync for your OpenAI tenant or eligible products, manage groups and control who has access, and resolve common provisioning issues.
 - [Setting up single sign-on (SSO) for ChatGPT Business](https://help.openai.com/en/articles/11489188-setting-up-single-sign-on-sso-for-chatgpt-business): Set up SSO for a ChatGPT Business workspace, verify your domain, manage member access, and understand plan limits.
+- [Setting up SSO with multiple identity providers](https://help.openai.com/en/articles/20001741-setting-up-sso-with-multiple-identity-providers): Choose which identity providers people can use to sign in to ChatGPT workspaces and API organizations, then test each sign-in path.
 - [Single sign-on (SSO) setup for OpenAI products](https://help.openai.com/en/articles/9534785-single-sign-on-sso-setup-for-openai-products): Connect an identity provider, verify a domain, and configure single sign-on for eligible OpenAI products.
 - [Troubleshooting SSO, workspace access, and domain verification](https://help.openai.com/en/articles/10489721-troubleshooting-sso-workspace-access-and-domain-verification): Fix missing workspaces, SSO sign-in failures, identity-provider mismatches, and domain-verification errors.
 

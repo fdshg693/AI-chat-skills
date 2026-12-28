@@ -1,6 +1,6 @@
 # ChatGPT（chatgpt.com）機能マップ
 
-最終確認日: 2026-11-18 ／ 対象: chatgpt.com の WEB 版。デスクトップアプリ固有の機能は [desktop.md](desktop.md)。モバイルは記事に差分が書かれている範囲だけ注記する
+最終確認日: 2026-12-28（リリースノート全件と、変更のあった記事の本文。変更の無い記事は 2026-11-18 の本文） ／ 対象: chatgpt.com の WEB 版。デスクトップアプリ固有の機能は [desktop.md](desktop.md)。モバイルは記事に差分が書かれている範囲だけ注記する
 
 機能名 → 公式ページの索引。上限・料金・対応プランの**具体値は書かない**（変わりやすい）。回答前に必ずリンク先の本文を取る（取り方は [SKILL.md](SKILL.md)）。
 
@@ -8,7 +8,7 @@
 
 - ヘルプセンター: https://help.openai.com/en/
 - リリースノート: [ChatGPT release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)（全プラン共通。巨大なので先頭から読む）、[ChatGPT Business release notes](https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes)、[ChatGPT Enterprise and Edu release notes](https://help.openai.com/en/articles/10128477-chatgpt-enterprise-and-edu-release-notes)
-- プランと上限: [Understanding ChatGPT and Codex usage limits](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits)、料金ページ https://chatgpt.com/pricing（価格は JS 描画で抜けることがある）。詳細は「[プランと上限](#プランと上限)」
+- プランと上限: [Understanding ChatGPT and Codex shared usage limits](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits)、料金ページ https://chatgpt.com/pricing（価格は JS 描画で抜けることがある）。詳細は「[プランと上限](#プランと上限)」
 - 範囲外（別物。利用者向けアプリの仕様として流用しない）: 開発者ドキュメント developers.openai.com（Apps SDK・MCP サーバーの構築手順。プラン条件はヘルプと食い違うことがある）、OpenAI API、Codex（`codex-docs` スキル）、ChatGPT Ads
 
 ## 目次
@@ -40,20 +40,20 @@
 ### GPTs
 
 - **別名**: custom GPTs／GPT Store（公開先）
-- **概要**: 指示・知識ファイル・機能を組み合わせた目的別の ChatGPT。**廃止予定で、移行先は Plugins**
-- **入口**: **Explore GPTs**（利用）。移行は **My GPTs** → **Migrate to plugin**
+- **概要**: 指示・知識ファイル・機能を組み合わせた目的別の ChatGPT。**2026-12-11 に廃止済み**（FAQ・Free Tier FAQ とも過去形）。移行先は Plugins
+- **入口**: なし（サイドバーから消えた）。未移行の GPT のリンクは Not Found、移行済みのリンクは plugin の権限がある人にだけ plugin の詳細を開く
 - **公式ページ**: [GPTs in ChatGPT](https://help.openai.com/en/articles/8554407-gpts-in-chatgpt)、[Custom GPT retirement and migration FAQ](https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq)、[Creating and editing GPTs](https://help.openai.com/en/articles/8554397-creating-and-editing-gpts)、[Sharing and publishing GPTs](https://help.openai.com/en/articles/8798878-sharing-and-publishing-gpts)
-- **プラン・提供範囲**: 既存 GPT の利用はサインインした全ユーザー。**個人アカウント（Free・Go・Plus・Pro）は新規作成・公開ができない**。Business・Enterprise・Edu は workspace 設定次第。対象の Enterprise workspace は 2026-10-26 で新規作成終了（FedRAMP を除く）。根拠: GPTs in ChatGPT
-- **注意**: 標準の廃止日は **2026-12-11**（FedRAMP と延期承認済み workspace は 2027-02-11）。廃止日に GPT とそのページは使えなくなる（過去の会話は残る）。移行で指示は plugin 内の skill に、知識ファイルは参照ファイルに、connected apps は apps になる。custom actions とモデル選択は移らない（custom actions の置き換えは custom MCP server が要ることがある）。移行後の元 GPT は読み取り専用。継続作業用ならプロジェクトでもよい、と FAQ にある。今から作る人には GPT ではなく Plugins を案内する
+- **プラン・提供範囲**: 延期の対象（FedRAMP と、延期を承認された Enterprise workspace）だけ **2027-02-28** まで使える。ChatGPT の画面での移行もこの対象だけ。Enterprise の管理者は、廃止日に関係なく 2027-02-28 まで ChatGPT Admin plugin で移行できる。根拠: Custom GPT retirement and migration FAQ
+- **注意**: 過去の会話は残る。移行した GPT の指示は plugin 内の skill に、知識ファイルは参照ファイルに、connected apps は apps になる。custom actions・モデル選択・共有範囲は移らない。個人プランで移行しなかった GPT の移行手段は FAQ に無い（作り直す）。継続作業用ならプロジェクトでもよい、と FAQ にある。GPTs in ChatGPT・Creating and editing GPTs などの記事には廃止前の手順が残る
 
 ### Plugins
 
 - **別名**: 日本語 UI「プラグイン」（サイドバー。2026-11-18 Plus の実画面で確認）
 - **概要**: skills（指示・手順）、connected apps、app templates、extensions（対話型 UI）を束ねる単位。ChatGPT（Chat・Work）と Codex で使う。関連するときは自動で使われ、`@` でも呼べる
-- **入口**: サイドバーの **Plugins**（directory。Public／Your workspace／Personal／Installed）。作成は **Plugin Creator** を入れて `@plugin-creator` に頼むか、**Plugins** → **Add (+)**。会話では `@`・**+**・コンポーザーの **Plugins**
-- **公式ページ**: [Plugins in ChatGPT](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt)、[Plugin use cases and prompts](https://help.openai.com/en/articles/12084614-plugin-use-cases-and-prompts)、[Troubleshooting plugins and apps in ChatGPT](https://help.openai.com/en/articles/20001497-troubleshooting-plugins-and-apps-in-chatgpt)
+- **入口**: サイドバーの **Plugins**（directory。Public／Your workspace／Personal／Installed）。作成は **Plugin Creator** を入れて `@plugin-creator` に頼むか、**Plugins** → **Add (+)**。ZIP の取り込みは web の **Plugins** → **Add ZIP file**。編集は plugin の **•••** → **Edit**（visual editor。2026-12-03〜）。会話では `@`・**+**・コンポーザーの **Plugins**
+- **公式ページ**: [Plugins in ChatGPT](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt)、[Plugin use cases and prompts](https://help.openai.com/en/articles/12084614-plugin-use-cases-and-prompts)、[Troubleshooting plugins and apps in ChatGPT](https://help.openai.com/en/articles/20001497-troubleshooting-plugins-and-apps-in-chatgpt)。作り方は ChatGPT Learn の [Build plugins](https://learn.chatgpt.com/docs/build-plugins)、フォルダ構成と `plugin.json` は開発者ドキュメントの [Build plugins](https://developers.openai.com/plugins/build/plugins)
 - **プラン・提供範囲**: directory は全プラン。個々の plugin の導入・利用はプラン・workspace・ロール・地域・中身次第。workspace 内での共有は Business・Enterprise。根拠: Plugins in ChatGPT
-- **注意**: 2023 年にベータで出た旧「ChatGPT plugins」（リリースノートの古い項目）とは別物。**Desktop only** の plugin や、local MCP apps を含む plugin はデスクトップアプリでしか動かない。ZIP のアップロード・GitHub からの marketplace 取り込みもある（権限が要る）。個人の plugin を Public に出すには別の plugin submission process が要ると FAQ にあるが、その手順の記事はヘルプセンターに無い（2026-11-18、索引を submit／submission／plugin directory で検索）。GPT ストアの後継を聞かれたら、そう明示する
+- **注意**: 2023 年にベータで出た旧「ChatGPT plugins」（リリースノートの古い項目）とは別物。**Desktop only** の plugin や、local MCP apps を含む plugin はデスクトップアプリでしか動かない。個人の plugin は ZIP でダウンロードして渡せる（受け手の側は写しで、更新は届かない）。ZIP の取り込みは「アップロードの項目が出ているとき」と条件付きで、対応する個人プランの名前は書かれていない。**同梱スクリプトは、標準の Chat（Instant を含む）では実行できない**（20001519。参照ファイルは読めるが、コードを動かすツールからは見えないことがある）。medium 以上の推論で動くかは書かれていない。skill だけの plugin を Public に出せるのは選ばれた公開者だけ。GPT ストアの後継を聞かれたら、そう明示する
 
 ### Skills
 
@@ -61,8 +61,8 @@
 - **概要**: 指示・例・コードを持つ再利用できるワークフロー。関連するとき自動で使われ、複数併用できる。plugin の中身にもなる
 - **入口**: サイドバー **Plugins** → **Plugin Directory** の **Skills** タブ → **Create**（**Create with chat**／**Create with editor**／**Upload from your computer**）
 - **公式ページ**: [Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
-- **プラン・提供範囲**: Business・Enterprise・Healthcare・Edu の対象ユーザー（workspace 設定次第）。根拠: 同上、Plugins in ChatGPT の FAQ「Why don't I have access to skills?」
-- **注意**: 個人プランでは skills の作成画面は案内されていないが、GPT 移行や Plugin Creator で作る plugin には skill が含まれる。アップロードした skill はスキャンされ、**Needs Review**／**Blocked** になることがある
+- **プラン・提供範囲**: Business・Enterprise・Healthcare・Edu の対象ユーザー（workspace 設定次第）。単体の skill は、ほかにデスクトップアプリ・Codex CLI・IDE 拡張で使える。plugin に入れた skill は web・デスクトップ・モバイルで使える。根拠: 同上、Plugins in ChatGPT の FAQ「Why don't I have access to skills?」、[Build skills](https://learn.chatgpt.com/docs/build-skills)
+- **注意**: 個人プランでは、web の skills の作成・アップロード画面は案内されていない。個人プランの web で自作の skill を使う公式の道は plugin に入れること（[Plugins](#plugins)）。アップロードした skill はスキャンされ、**Needs Review**／**Blocked** になることがある。`SKILL.md` の必須項目は `name` と `description`。形式の上限は記事に無い。自動で選ばれる条件は、ヘルプが「説明が依頼に合うとき」（20001519）、ChatGPT Learn が「`name` が作業に合うとき」と書き、食い違う
 
 ## 外部連携
 
@@ -81,7 +81,7 @@
 - **概要**: 自作・他者作のリモート MCP サーバーを繋ぎ、plugin として使う。ローカルのサーバーは直接は繋げず、Secure MCP Tunnel を使う
 - **入口**: **Plugins** → プラスボタン → **Add custom MCP server** → 接続先（HTTPS の URL か **Tunnel**）・認証 → リスク警告の **I understand and want to continue** → **Create as a plugin**。**Developer Mode を先に有効にする必要はない**（旧手順）。workspace 公開は Admin console → **Plugins** → **Manage Legacy Apps**
 - **公式ページ**: [Connecting custom MCP servers in ChatGPT](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt)。構築側の参考（範囲外）: developers.openai.com `/api/docs/guides/custom-mcp-server`
-- **プラン・提供範囲**: **公式どうしで食い違う**。ヘルプ記事は「Business と Enterprise/Edu の ChatGPT web」とし、FAQ で「Full MCP は Business・Enterprise/Edu のみ、Pro は read/fetch 権限で接続可」とする（Plus への言及なし）。開発者ドキュメントはプラン制限を書かず、個人の plugins に出るとする。2026-11-18 に日本の Plus の実画面で追加画面が開くことを確認した。根拠: 上記 2 ページ、[tests/scenarios.md](tests/scenarios.md) の S1 補足
+- **プラン・提供範囲**: **公式どうしで食い違う**。ヘルプ記事は「Business と Enterprise/Edu の ChatGPT web」とし、個人プランに触れない（2026-11-18 の FAQ にあった「Pro は read/fetch 権限で接続可」は 2026-12-28 の本文には無い）。開発者ドキュメントはプラン制限を書かず、個人の plugins に出るとする。2026-11-18 に日本の Plus の実画面で追加画面が開くことを確認した。根拠: 上記 2 ページ、[tests/scenarios.md](tests/scenarios.md) の S1 補足
 - **注意**: 回答では両方の記述を示し、実画面での確認を促す。Plus で書き込みツールが使えるかは未確認。モバイルからは追加できない（web のみ）。地域制限は「なし」と FAQ にある。workspace では作成は管理者・オーナー（Enterprise/Edu は RBAC で許可された人）、公開は管理者・オーナーのみ
 
 ## メモリ・パーソナライズ
@@ -128,9 +128,9 @@
 ### File uploads
 
 - **概要**: 文書・表・スライド・画像・音声をアップロードして質問・分析する
-- **公式ページ**: [Uploading files and audio to ChatGPT](https://help.openai.com/en/articles/8555545-uploading-files-and-audio-to-chatgpt)、[Data analysis with ChatGPT](https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt)、[Using Library to manage files in ChatGPT](https://help.openai.com/en/articles/20001052-using-library-to-manage-files-in-chatgpt)
-- **プラン・提供範囲**: 文書・画像は Free と有料（プラン別の上限あり）。音声のアップロードは有料プランと workspace のみ。根拠: Uploading files and audio to ChatGPT
-- **注意**: 音声の文字起こしは Chat だけで、Work・Codex では不可。Space が使えるアカウントでは Library が Space に置き換わる
+- **公式ページ**: [Uploading files, audio, and videos to ChatGPT](https://help.openai.com/en/articles/8555545-uploading-files-audio-and-videos-to-chatgpt)、[Data analysis with ChatGPT](https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt)、[Using Library to manage files in ChatGPT](https://help.openai.com/en/articles/20001052-using-library-to-manage-files-in-chatgpt)、[Analyze uploaded audio](https://help.openai.com/en/articles/20001743-analyze-uploaded-audio-with-audio-understanding)・[videos](https://help.openai.com/en/articles/20001708-analyze-uploaded-videos-with-video-understanding)
+- **プラン・提供範囲**: 文書・画像は Free と有料（プラン別の上限あり）。音声は対象の有料プランと workspace、動画は Work・Codex の GPT-6.3 Astra（Plus 以上）。根拠: Uploading files, audio, and videos to ChatGPT
+- **注意**: データ分析は状態を保つ Jupyter 環境の Python で動き、**外部への Web リクエスト・API 呼び出しはできない**（8437071）。medium 以上の推論で使うクラウドの実行環境は別物（[ChatGPT Work](#chatgpt-work)）。Space が使えるアカウントでは Library が Space に置き換わる
 
 ## 作成物
 
@@ -155,8 +155,8 @@
 - **概要**: pages（共同編集できる文書）・ファイル・slides をまとめて共有する場所。Pages、Slides（作成・共同編集・書き出し）を含む
 - **入口**: Slides は **Work** でプレゼンの作成を頼む
 - **公式ページ**: [Getting started with Space in ChatGPT](https://help.openai.com/en/articles/20001549-getting-started-with-space-in-chatgpt)、[Creating and collaborating on slides in ChatGPT](https://help.openai.com/en/articles/20001605-creating-and-collaborating-on-slides-in-chatgpt)
-- **プラン・提供範囲**: 作成・編集は Pro・Business・Enterprise（web とデスクトップ。モバイルは閲覧のみ）。根拠: Getting started with Space
-- **注意**: Space が使えるアカウントでは Library を置き換える。Projects は別に残る
+- **プラン・提供範囲**: 作成・編集は Pro・Business・Enterprise と、段階展開中の Plus（2026-11-20〜）。18 歳以上。web・デスクトップ・iOS・Android。根拠: Getting started with Space、リリースノート
+- **注意**: Space が使えるアカウントでは Library を置き換える。Projects は別に残る。Free の人は共有されたページを開けず、公開リンクは無い
 
 ### ChatGPT Sites
 
@@ -170,12 +170,12 @@
 
 ### ChatGPT Work
 
-- **別名**: Work（Chat と並ぶモード）
-- **概要**: 長い多段の作業と成果物（文書・表・スライド）のためのエージェント。cloud browser で Web 操作もする。旧 ChatGPT agent（[廃止](#chatgpt-agent)）の後継
-- **入口**: web・モバイルで **Work** を選ぶ
-- **公式ページ**: [ChatGPT Work and Codex](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex)、[Using cloud browser in ChatGPT](https://help.openai.com/en/articles/20001280-using-cloud-browser-in-chatgpt)、[Creating and editing documents, spreadsheets, and presentations with ChatGPT Work](https://help.openai.com/en/articles/20001278-creating-and-editing-documents-spreadsheets-and-presentations-with-chatgpt-work)
-- **プラン・提供範囲**: 対象の有料プラン（web・モバイル、プラン次第でデスクトップ）。cloud browser は Free・Go 不可。根拠: 上記 2 本目まで
-- **注意**: Work の使用量は Codex と同じ枠組み。Work 用のモデルは Chat のモデル選択とは別
+- **別名**: Work（以前は Chat と並ぶタブ。2026-12-14 に Chat と統合）
+- **概要**: 長い多段の作業と成果物（文書・表・スライド）のためのエージェント機能。cloud browser で Web 操作もする。旧 ChatGPT agent（[廃止](#chatgpt-agent)）の後継。**統合後は Chat／Work のタブが無くなり、同じ会話で使う**
+- **入口**: 入力欄のモデル名 → スライダーで **medium 以上の推論**を選ぶ（Instant から自動で切り替わることもある。止めるのは **Settings → General** の **Higher Intelligence**）。未統合のアカウントでは **Work** タブ
+- **公式ページ**: [Bringing Chat and Work together in ChatGPT](https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt)（最初に読む）、[Agentic tools in ChatGPT](https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt)、[Using cloud browser in ChatGPT](https://help.openai.com/en/articles/20001280-using-cloud-browser-in-chatgpt)、[Creating and editing documents, spreadsheets, and presentations with ChatGPT](https://help.openai.com/en/articles/20001278-creating-and-editing-documents-spreadsheets-and-presentations-with-chatgpt)、コードとシェルの隔離環境は ChatGPT Learn の [Sandboxing](https://learn.chatgpt.com/docs/sandboxing?surface=web)
+- **プラン・提供範囲**: 統合は Pro・Business と、段階展開中の Plus。Enterprise は beta（オーナーが有効化）。cloud browser は Free・Go 不可。根拠: 20001733・20001280
+- **注意**: クラウドの隔離環境でコードとシェルコマンドを動かす。外部通信は **Settings > Data controls > Work network access** の **Allow public internet access** で決まり、オフなら管理された許可リストのホストだけ（既定値は記載なし）。環境は再利用も入れ替えもされる（企業向け文書）。共有プロジェクトとプロジェクト内だけのメモリのプロジェクトでは、使えるツールが減る。使用量は Codex と共通の枠
 
 ### Scheduled tasks
 
@@ -191,8 +191,8 @@
 - **概要**: 目標を渡すと会話の合間も作業を進める常駐エージェント。専用のクラウドコンピューターを持つ。ChatGPT Wallet（代理購入）は dot の中で使う
 - **入口**: デスクトップアプリ・デスクトップ web・モバイルアプリで作成（オンボーディングに従う）
 - **公式ページ**: [Getting started with your dot](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot)、[Making purchases with ChatGPT Wallet](https://help.openai.com/en/articles/20001654-making-purchases-with-chatgpt-wallet)、[Managing dots in ChatGPT workspaces](https://help.openai.com/en/articles/20001554-managing-dots-in-chatgpt-workspaces)
-- **プラン・提供範囲**: Pro（18 歳以上、EEA・スイス・英国を除く）と Business Premium、対象の Enterprise・Edu・Healthcare。Wallet は米国の Pro のみ・段階展開。根拠: 上記 2 本
-- **注意**: 2026-09-29 開始、Wallet は 2026-11-13 開始の新機能
+- **プラン・提供範囲**: Plus・Pro（18 歳以上。2026-12-02 から Plus と、EEA・英国・スイスの Pro にも拡大）、Business の Standard・Premium、対象の Enterprise・Edu・Healthcare。Wallet は米国の Plus・Pro。根拠: Getting started with your dot、リリースノート
+- **注意**: 2026-09-29 開始、Wallet は 2026-11-13 開始。専用のメールアドレス（2026-12-08〜）、Apple Watch（12-17〜）、会議の記録（macOS、Business・Enterprise、12-22〜）が加わった
 
 ### Workspace agents
 
@@ -207,17 +207,17 @@
 ### ChatGPT Voice
 
 - **概要**: リアルタイムの音声会話。**Live**（GPT-Live）は検索・メモリ・plugins を使える。Work でも使える
-- **入口**: モードの切り替えは **Settings > Voice**
+- **入口**: 新規チャットの Voice。設定は **Settings > Voice**
 - **公式ページ**: [ChatGPT Voice](https://help.openai.com/en/articles/20001274-chatgpt-voice)、[Voice Dictation - FAQ](https://help.openai.com/en/articles/12168547-voice-dictation-faq)
 - **プラン・提供範囲**: Free を含む全プラン（プラン別の時間上限は本文の表）。workspace は設定次第。根拠: ChatGPT Voice
-- **注意**: **Advanced と Standard は 2026-12-11 に廃止**し、Live へ自動で切り替わる（2026-11-10 発表）。動画・画面共有は当面 Advanced（モバイル）で提供
+- **注意**: **Advanced と Standard は 2026-12-11 に廃止済み**で、Live が既定。2026-12-18 から Live 1.2 を展開中。カメラ・画面の共有は Plus・Pro の iOS・Android だけ
 
 ### ChatGPT Record
 
 - **概要**: 会議や音声メモを録音し、要約・メモにする
 - **公式ページ**: [ChatGPT Record](https://help.openai.com/en/articles/11487532-chatgpt-record)
-- **プラン・提供範囲**: **macOS デスクトップアプリのみ**（web 版は無い）。対象プランは本文の冒頭と注記で書き方が違う。根拠: 同上
-- **注意**: デスクトップアプリの Meetings plugin（2026-09-29、ベータ）が会議メモの新しい手段として出ている（[The Meetings plugin in ChatGPT](https://help.openai.com/en/articles/20001546-the-meetings-plugin-in-chatgpt)）
+- **プラン・提供範囲**: **ChatGPT Classic の macOS 版のみ**（web 版は無い）。Plus・Pro・Business・Enterprise・Edu。根拠: 同上
+- **注意**: Classic は 2027-01-30 に終了予定（[desktop.md](desktop.md#chatgpt-classic)）。新アプリでは Meetings plugin（[The Meetings plugin in ChatGPT](https://help.openai.com/en/articles/20001546-the-meetings-plugin-in-chatgpt)）か dot の会議メモを使う
 
 ## 共有・チーム管理
 
@@ -240,15 +240,15 @@
 ### Usage limits
 
 - **概要**: プラン別の使用量の考え方と、workspace プランのモデル・上限
-- **入口**: 残量とリセット時刻は **Settings → Usage**（下の注意の移行後）
-- **公式ページ**: [Understanding ChatGPT and Codex usage limits](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits)、[ChatGPT Business models and limits](https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits)、[ChatGPT Enterprise and Edu models and limits](https://help.openai.com/en/articles/11165333-chatgpt-enterprise-and-edu-models-and-limits)、[About ChatGPT Pro tiers](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers)、[What is ChatGPT Plus?](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus)、[What is ChatGPT Go?](https://help.openai.com/en/articles/11989085-what-is-chatgpt-go)
-- **注意**: **2026 年 12 月から Plus・Pro・Business の使用量は ChatGPT と Codex で共通の枠になり、トークンで測る**（Instant の Chat は消費しない）と予告されている。12 月以降の質問は、この記事とリリースノートで移行後の状態を確かめる。機能別の上限（Voice・scheduled tasks・projects など）は各機能の記事にある
+- **入口**: 残量とリセット時刻は **Settings → Usage**
+- **公式ページ**: [Understanding ChatGPT and Codex shared usage limits](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits)、[ChatGPT Business models and limits](https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits)、[ChatGPT Enterprise and Edu models and limits](https://help.openai.com/en/articles/11165333-chatgpt-enterprise-and-edu-models-and-limits)、[About ChatGPT Pro tiers](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers)、[What is ChatGPT Plus?](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus)、[What is ChatGPT Go?](https://help.openai.com/en/articles/11989085-what-is-chatgpt-go)
+- **注意**: 2026-12-14 から Plus・Pro・Business の使用量は ChatGPT と Codex で共通の枠になり、トークンで測る。**Instant のテキストのチャットは消費しない**（検索・ファイルへの質問・Python を使っても）。Plus と Business Standard は 5 時間と週、Pro と Business Premium は週だけ。Pro は Pro 100・200・500 の 3 段。機能別の上限（scheduled tasks・projects など）は各機能の記事にある
 
 ### Free tier
 
 - **概要**: 無料プランで使える機能と制限
 - **公式ページ**: [ChatGPT Free Tier FAQ](https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq)
-- **注意**: 本文に「Discover and use GPTs」が残っているが、GPT の新規作成は不可で GPT 自体も廃止予定（[GPTs](#gpts)）
+- **注意**: GPT の節は廃止後の内容に直っている（[GPTs](#gpts)）
 
 ## 廃止・終了した機能
 

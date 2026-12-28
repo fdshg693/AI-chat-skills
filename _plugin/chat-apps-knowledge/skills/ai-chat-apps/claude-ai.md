@@ -1,13 +1,14 @@
 # Claude（claude.ai）機能マップ
 
-最終確認日: 2026-11-18 ／ 対象: claude.ai の WEB 版。デスクトップアプリ固有の機能は [desktop.md](desktop.md)。モバイルは記事に差分が書かれている範囲だけ注記する
+最終確認日: 2026-12-28（変更ログと、更新のあった記事の本文。変更ログは 12-15 以降を全件、それより前は機能に関わる項目だけ見た。ほかは 2026-11-18 の本文） ／ 対象: claude.ai の WEB 版。デスクトップアプリ固有の機能は [desktop.md](desktop.md)。モバイルは記事に差分が書かれている範囲だけ注記する
 
 機能名 → 公式ページの索引。上限・料金・対応プランの**具体値は書かない**（変わりやすい）。回答前に必ずリンク先の本文を取る（取り方は [SKILL.md](SKILL.md)。Claude の記事は `fetch` で `.md` を直取得できる）。
 
 ## 情報源
 
 - ヘルプセンター: https://support.claude.com/en/ （日本語版 `/ja/` もあるが英語版を正にする。`fetch` は `/en/articles/` だけ受け付ける）
-- リリースノート: https://support.claude.com/en/articles/12138966-release-notes （claude.ai・Desktop・Mobile・Enterprise 管理をまとめた 1 本。新しい順）
+- 変更ログ: https://claude.com/changelog （旧リリースノートの記事 12138966 はここへ転送され、`fetch` では取れない）。一覧は RSS https://claude.com/changelog/rss.xml を `curl -sL` で取る（直近 50 件・日付付き）。それより古い項目は https://claude.com/sitemap.xml の `/changelog/<slug>` から個別ページを開く。下の「リリースノート」は旧記事で確認したもの
+- 公式ドキュメント: https://claude.com/docs/ （skills・plugins・connectors。ヘルプより詳しいことがある）
 - プランと上限: [How do usage and length limits work?](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work)、プラン別の記事は「プランと上限」の節。料金ページ https://claude.com/pricing （価格は JS 描画で抜けることがある）
 - 範囲外（別物。利用者向けアプリの仕様として流用しない）
   - Claude Code（ヘルプの「Claude Code」節、code.claude.com）→ `claude-code-docs` スキル。新版 projects（beta）は Claude Code から先に展開しているので、その詳細もこちら
@@ -22,7 +23,7 @@
 - [外部連携](#外部連携) — Connectors / Custom connectors / Desktop extensions / Interactive connectors / Personal Finance
 - [メモリ・パーソナライズ](#メモリパーソナライズ) — Memory / Search and reference chats / Import and export memory / Incognito chats / Instructions
 - [調査](#調査) — Research
-- [作成物](#作成物) — Artifacts / Claude Docs / Claude Design
+- [作成物](#作成物) — Files and code execution / Artifacts / Claude Docs / Claude Design
 - [エージェント・自動化](#エージェント自動化) — Claude Cowork / Scheduled tasks / Claude in Chrome / Cloud browser / Claude Meetings / Claude Duet
 - [音声](#音声) — Voice mode
 - [共有・チーム管理](#共有チーム管理) — Share chats / Share artifacts / Organization settings
@@ -41,10 +42,10 @@
 
 ### Projects (new version, beta)
 
-- **概要**: 1 プロジェクト = 1 会話。依頼を Claude が並列スレッドに分けてクラウドで実行し、ノートを閉じても続く。各スレッドはプロジェクトのファイル・リポジトリ・指示・メモリを持って始まり、成果物は project の Library に集まる
+- **概要**: 1 プロジェクト = 1 会話。依頼を Claude が並列スレッドに分けてクラウドで実行し、ノートを閉じても続く。各スレッドはプロジェクトのファイル・リポジトリ・指示・メモリを持って始まり、成果物は project の Library に集まる。ほかのプロジェクトへメッセージを送れる（2026-12-22〜、beta）
 - **入口**: 提供済みなら claude.ai/code のサイドバーと Claude Desktop の Code タブに "Projects" が出る
 - **公式ページ**: [What are projects?](https://support.claude.com/en/articles/9517075-what-are-projects) の "The new version of projects (beta)" 節。詳細は Claude Code docs の Projects（`claude-code-docs` スキル側）
-- **プラン・提供範囲**: Claude Code を使う一部の Pro・Max・Ultra から段階展開。chat・Cowork・Team・Enterprise は後から。ウェイトリストあり。根拠: 9517075
+- **プラン・提供範囲**: beta。Pro・Max・Ultra の chat・Cowork・Claude Code に段階展開（ウェイトリストあり）。Team・Enterprise も beta で、オーナーが可否を決める。根拠: 9517075
 - **注意**: 一部の Pro・Max・Ultra では既存 projects（指示・ファイル・履歴・scheduled tasks）が新版へ移行され始めている。並列スレッドは使用量の消費が速い。「Projects の仕様」を聞かれたら旧版・新版のどちらかを確かめる
 
 ## カスタムアシスタント・再利用できる指示
@@ -54,10 +55,10 @@ GPTs（ChatGPT）や Gems（Gemini）に当たる単一の機能は無い。用�
 ### Skills
 
 - **概要**: 指示・スクリプト・リソースをまとめたフォルダ。Claude が関係するものだけを動的に読み込む。Anthropic 製・自作（ZIP をアップロード、または画面操作の録画から作成）・組織配布・パートナー製がある。Agent Skills のオープン標準
-- **入口**: 本文の表記は **Customize > Skills**（"+" → "+ Create skill" → "Upload a skill"）。チャットでは "+" か "/" で呼ぶ。前提として **Settings > Capabilities** の "Code execution and file creation"（新しい Settings では "Create and edit files"）をオン
-- **公式ページ**: [What are skills?](https://support.claude.com/en/articles/12512176-what-are-skills)、[Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude)、[How to create custom skills](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills)、組織配布は [Provision and manage skills for your organization](https://support.claude.com/en/articles/13119606-provision-and-manage-skills-for-your-organization)
+- **入口**: サイドバーの **Plugins**（claude.ai/plugins）→ **Add** → **Upload plugin** で skill の ZIP を上げる（**Your plugins** に出る）。サイドバーが **Customize** のままなら **Customize > Skills** → "+" → "+ Create skill" → "Upload a skill"。新しい見た目では **Explore** の中。チャットでは "+" か "/" で呼ぶ。前提として **Settings > Capabilities** の "Code execution and file creation"（新しい Settings では "Create and edit files"）をオン
+- **公式ページ**: [What are skills?](https://support.claude.com/en/articles/12512176-what-are-skills)、[Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude)、[How to create custom skills](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills)、[Skills overview](https://claude.com/docs/skills/overview)、組織配布は [Provision and manage skills for your organization](https://support.claude.com/en/articles/13119606-provision-and-manage-skills-for-your-organization)
 - **プラン・提供範囲**: Free を含む全プラン（code execution が必要）。特定の人・グループへの共有と "Publish to org" は Team・Enterprise。録画からの作成は Mac の Cowork で一部プランのみ。根拠: 12512176・12512180・12512198
-- **注意**: 「Customize」は Plugins に改名済み（下の Plugins）だが、skills の記事本文はまだ Customize 表記。有効にした skills は同じアカウントの Claude Code にも同期される（Claude Code 側の話は `claude-code-docs`）。Claude Code での提供状況を 12512176 は available、12512198 は beta と書いており食い違う
+- **注意**: ZIP は **skill のフォルダごと**固める（中身を直接ルートに置かない）。フォルダ名は skill 名と同じにする。必須は `name`（64 字まで）と `description`（1024 字まで）、任意は `dependencies`。ほかの項目を受け付けるか、ZIP の大きさの上限は記事に無い。同梱スクリプトは実行でき、PyPI・npm から導入もできる（ネットワークの設定次第。下の [Files and code execution](#files-and-code-execution)）。有効にした skills は同じアカウントの Claude Code にも同期される（一方向。`syncClaudeAiSkills` で止められる）。connector（MCP サーバー）が配る skills も使える（2026-12-18 一般提供。Pro・Max・Ultra は既定オン）。Claude Code での提供状況を 12512176 は available、12512198 は beta と書いており食い違う
 
 ### Plugins
 
@@ -65,7 +66,7 @@ GPTs（ChatGPT）や Gems（Gemini）に当たる単一の機能は無い。用�
 - **概要**: skills・connectors・sub-agents を 1 つにまとめたパッケージ。Plugins ページで plugins・skills・connectors を一元管理する（個別の Skills / Connectors / Plugins タブを置き換え）。Plugin Create で自作もできる
 - **入口**: サイドバーの **Plugins** → **Your plugins** / ディレクトリ（クイックフィルターで skills・connectors に絞れる）。公開 plugin には **Verified** / **Community** の表示
 - **公式ページ**: [Manage plugins, skills, and connectors from one Plugins page](https://support.claude.com/en/articles/17740565-manage-plugins-skills-and-connectors-from-one-plugins-page)、[Use plugins in Claude](https://support.claude.com/en/articles/13837440-use-plugins-in-claude)、[Browse skills, connectors, and plugins in one directory](https://support.claude.com/en/articles/14328846-browse-skills-connectors-and-plugins-in-one-directory)、組織管理は [Manage plugins for your organization](https://support.claude.com/en/articles/13837433-manage-plugins-for-your-organization)
-- **プラン・提供範囲**: plugins の利用は有料プラン（Pro・Max・Ultra・Team・Enterprise）。Plugins ページへの統合は Free〜Team が 2026-11-09 に一般提供、Enterprise は 2026-11-30 から既定でオン。根拠: 13837440・17740565
+- **プラン・提供範囲**: plugins の利用は **Free を含む全プラン**（13837440。2026-11-18 時点の「有料のみ」から変わった）。Plugins ページは Free〜Ultra が提供済み、Team は 2026-11-30、Enterprise は 2026-12-07 から順次。根拠: 13837440・17740565・[変更ログ](https://claude.com/changelog/plugins-page-on-enterprise-plans)
 - **注意**: chat（web）では plugin の skills・commands は動くが、hooks・sub-agents・ローカル MCP サーバーは Cowork と Claude Code でしか動かない（chat では灰色表示）。13837440・14328846 の手順はまだ旧 "Customize" 表記。Team・Enterprise で Skills を無効にしている組織は 2026-11-30 から Desktop でも plugins が止まる。Claude の公式ディレクトリへは developer portal から plugin を申請できる（リリースノート 2026-09-25。審査・利用状況の分析つき）
 
 ## 外部連携
@@ -149,7 +150,7 @@ GPTs（ChatGPT）や Gems（Gemini）に当たる単一の機能は無い。用�
 - **別名**: 旧レイアウトでは "Instructions for Claude"（Account の中）
 - **概要**: 全会話に効くアカウント単位の指示（custom instructions）。ほかに Styles などのパーソナライズがある
 - **入口**: 左下のイニシャル → "Settings" → "Your Claude"（旧 "Account"）→ "Instructions"
-- **公式ページ**: [Understanding Claude's personalization features](https://support.claude.com/en/articles/10185728-understanding-claude-s-personalization-features)
+- **公式ページ**: [Use Claude's personalization features](https://support.claude.com/en/articles/10185728-use-claude-s-personalization-features)
 - **注意**: 組織全体の指示は Team・Enterprise の [Set organization instructions](https://support.claude.com/en/articles/14546867-set-organization-instructions)
 
 ## 調査
@@ -165,12 +166,21 @@ GPTs（ChatGPT）や Gems（Gemini）に当たる単一の機能は無い。用�
 
 ## 作成物
 
+### Files and code execution
+
+- **別名**: Code execution and file creation／Create and edit files（新しい Settings）／Cloud code execution and file creation（組織設定）
+- **概要**: 会話ごとの隔離された環境でコードを動かし、Excel・PowerPoint・Word・PDF などを作る。skills と chat の artifacts の前提
+- **入口**: **Settings > Capabilities**。外部通信は同じ画面の **Allow network egress**
+- **公式ページ**: [Create and edit files with Claude](https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude)、[Upload files to Claude](https://support.claude.com/en/articles/8241126-upload-files-to-claude)
+- **プラン・提供範囲**: 全プラン、web・Desktop・Mobile。Free〜Ultra は既定でオン（ネットワークもオン）。Team はパッケージの配布元だけ許可、Enterprise はネットワークが既定でオフ。根拠: 12111783
+- **注意**: 届く先は承認されたドメイン（PyPI・npm・GitHub 等。本文に一覧）で、個人プランに任意のドメインを足す手順は書かれていない。1 回の作業の長さと 1 つの環境を使える時間には上限があるが、値は書かれていない。ファイルは「会話の間」ダウンロードできる。**添付の上限が記事どうしで違う**（8241126 は 1 ファイル 500 MB、12111783 は 30 MB）
+
 ### Artifacts
 
-- **概要**: 会話の横に開く成果物（文書・スライド・デザイン・ダッシュボード・小さなアプリ）。どの会話からでも頼めるほか、**Artifacts** タブかメッセージ欄の "Output" からテンプレート（Docs・Slides・Design・Data・Sheets・Whiteboards・Motion）で始める。Claude を呼ぶアプリ、connectors 連携、データ保存もできる
+- **概要**: 会話の横に開く成果物（文書・スライド・デザイン・ダッシュボード・小さなアプリ）。どの会話からでも頼めるほか、テンプレート（Docs・Slides・Design・Data・Sheets・Whiteboards・Motion・3D Builds）で始める。Claude を呼ぶアプリ、connectors 連携、データ保存、デスクトップアプリとしてのインストール（beta）もできる。一覧は **Your library**（Team・Enterprise とモバイルは **Artifacts**）、他の人の作品は **Explore**（beta）
 - **公式ページ**: [What are artifacts and how do I use them?](https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them)、テンプレート別は [Claude Sheets](https://support.claude.com/en/articles/18324300-get-started-with-claude-sheets)・[Claude Whiteboards](https://support.claude.com/en/articles/18324319-get-started-with-claude-whiteboards)・[Claude Data](https://support.claude.com/en/articles/17454700-get-started-with-claude-data)・[Claude Motion](https://support.claude.com/en/articles/17454997-get-started-with-claude-motion)、表計算などのファイル作成は [Create and edit files with Claude](https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude)
-- **プラン・提供範囲**: artifacts 自体と Docs・Slides・Design テンプレートは Free を含む全プラン。Data は有料プラン。Sheets・Whiteboards は有料プランで beta。Motion は Team・Enterprise で beta。connectors 連携・データ保存は有料プラン。Enterprise は Owner の設定で既定が変わる。根拠: 17153992
-- **注意**: 2026-09-16 に今の形に刷新（リリースノート）。それ以前の chat の artifacts は legacy 扱い（[廃止・終了した機能](#廃止終了した機能)）。ChatGPT の canvas・Gemini の Canvas と 1 対 1 ではない
+- **プラン・提供範囲**: artifacts 自体と Docs・Slides・Design・Sheets・Whiteboards は Free を含む全プラン（Sheets・Whiteboards は展開中）。Data は有料プラン。Motion は Team・Enterprise。3D Builds は Pro・Max・Ultra で beta。connectors 連携・データ保存は有料プラン。Enterprise は Owner の設定で既定が変わる。根拠: 17153992
+- **注意**: 2026-09-16 に今の形に刷新（リリースノート）。それ以前の chat の artifacts は legacy 扱い（[廃止・終了した機能](#廃止終了した機能)）。ChatGPT の canvas・Gemini の Canvas と 1 対 1 ではない。chat で作る・直すには code execution が要る。保存データには個人用と共有用があり、上限は本文にある
 
 ### Claude Docs
 
@@ -184,7 +194,7 @@ GPTs（ChatGPT）や Gems（Gemini）に当たる単一の機能は無い。用�
 - **概要**: デザイン・モックアップ・プロトタイプ・1 枚資料を作る。design system を取り込める。単独サイトから Claude の artifacts に統合された
 - **公式ページ**: [Get started with Claude Design](https://support.claude.com/en/articles/14604416-get-started-with-claude-design)、[Set up your design system in Claude Design](https://support.claude.com/en/articles/14604397-set-up-your-design-system-in-claude-design)、[Move from standalone Claude Design to Claude](https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude)
 - **プラン・提供範囲**: Free を含む全プラン。根拠: 17440474・17153992
-- **注意**: 単独版（claude.ai/design）は 2026-12-14 に終了（下の「廃止・終了した機能」）。Slides（スライド）も同じ artifacts テンプレートの 1 つで、説明は 17153992 にある
+- **注意**: 単独版（claude.ai/design）は 2026-12-14 に終了済み（下の「廃止・終了した機能」）。Slides（スライド）も同じ artifacts テンプレートの 1 つで、説明は 17153992 にある
 
 ## エージェント・自動化
 
@@ -201,7 +211,7 @@ GPTs（ChatGPT）や Gems（Gemini）に当たる単一の機能は無い。用�
 - **概要**: Cowork のタスクを定期または手動で実行（日次ブリーフィング・週次レポート等）。端末がオフでもクラウドで動く
 - **公式ページ**: [Schedule recurring tasks in Claude Cowork](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork)
 - **プラン・提供範囲**: 全有料プラン、Cowork と新しい Claude experience。根拠: 13854387
-- **注意**: 外出先から Cowork に指示する持続スレッドは [Assign tasks from anywhere in Claude Cowork](https://support.claude.com/en/articles/13947068-assign-tasks-from-anywhere-in-claude-cowork)
+- **注意**: 外出先からの指示に使っていた Dispatch は 2026-12-11 に終了（[desktop.md](desktop.md#dispatch)）。クラウドの Cowork か新版 projects を使う
 
 ### Claude in Chrome
 
@@ -228,16 +238,16 @@ GPTs（ChatGPT）や Gems（Gemini）に当たる単一の機能は無い。用�
 
 ### Claude Duet
 
-- **概要**: 人にメッセージするように使う、能動的なエージェントの research preview。接続したアプリで作業し、送信・支払い・署名・削除の前に確認する
+- **概要**: 人にメッセージするように使う、能動的なエージェント。接続したアプリで作業し、送信・支払い・署名・削除の前に確認する
 - **公式ページ**: [Get started with Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)
-- **プラン・提供範囲**: research preview。Pro・Max・Ultra、**米国のみ**、ウェイトリストか招待制。Team・Enterprise は未提供。根拠: 17631495
-- **注意**: リリースノート（2026-10-21）は「Pro and Max」、記事本文は Ultra も含む。本文を正にする。メモリ・過去チャット検索の設定を共有する
+- **プラン・提供範囲**: 2026-12-10 に research preview を終えた。Pro・Max・Ultra・Team、153 か国（支払いの国で決まる。英国・スイス・EEA は対象外）、ウェイトリストなし。Enterprise は個別の beta。根拠: 17631495・[変更ログ](https://claude.com/changelog/claude-duet-out-of-research-preview)
+- **注意**: 日本は 17631495 の国の一覧に入っている。メモリ・過去チャット検索の設定を共有する
 
 ## 音声
 
 ### Voice mode
 
-- **概要**: 話しかけて音声で返答を聞く。テキストと切り替えられ、web search や接続したツールも使える
+- **概要**: 話しかけて音声で返答を聞く。テキストと切り替えられ、web search や接続したツールも使える。会話しながら文書・スライド・表の作成を任せられる（2026-12-11〜、beta、Pro・Max・Ultra・Team）
 - **入口**: web・Desktop は新規チャットの右下のサウンドウェーブ記号
 - **公式ページ**: [Use voice mode](https://support.claude.com/en/articles/11101966-use-voice-mode)、モバイルの音声入力は [Use dictation on Claude Mobile](https://support.claude.com/en/articles/10065434-use-dictation-on-claude-mobile)
 - **プラン・提供範囲**: beta。全プラン（Free〜Enterprise）、Mobile・Desktop・web。スマートフォン向けに最適化。根拠: 11101966
@@ -286,9 +296,9 @@ GPTs（ChatGPT）や Gems（Gemini）に当たる単一の機能は無い。用�
 
 ### Standalone Claude Design
 
-- **概要**: 単独サイト claude.ai/design は **2026-12-14 に終了**。それまでは使える。新しいデザイン・design system・スライドは Claude の artifacts として作られる
+- **概要**: 単独サイト claude.ai/design は **2026-12-14 に終了済み**。新しいデザイン・design system・スライドは Claude の artifacts として作られる
 - **公式ページ**: [Move from standalone Claude Design to Claude](https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude)
-- **注意**: design system は "Move to Claude" で移せるが、チャットとコメントは移らない。移行済みの design system は単独版で読み取り専用になる。project は終了前に移すかダウンロードする
+- **注意**: 残した project は、Claude の **Artifacts**（Your library）ページの行の "…" メニューから **Move to Claude** か **Download project** で取り出す。チャットとコメントは移らず、もう読めない。残したものはいずれ削除されるので、早めに移す
 
 ### Legacy artifacts
 
