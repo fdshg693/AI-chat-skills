@@ -1,8 +1,8 @@
 ---
 type: Plan
-status: ready
+status: implementing-in-progress
 steps: # 上から実行順
-  01-research-official-docs: todo
+  01-research-official-docs: done
   02-probe-kit: todo
   03-run-probes: todo
   04-authoring-guide: todo

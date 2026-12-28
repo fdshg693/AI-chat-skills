@@ -21,6 +21,15 @@ type: Plan Step
 | E. ネットワーク | 実行環境から外に出られるか（AI の Web 検索機能とは別）                                             | 公開ページを 1 つ取得する                                            |
 | F. スキル       | 取り込み、自動起動、参照ファイルとスクリプトの読み込み、frontmatter の受け付け                     | 検証用スキルを入れ、本文・参照ファイルにだけ書いた合言葉を答えさせる |
 
+Step 1 で絞った結果:
+
+- 減らすもの: 添付の種類と上限、Claude・Gemini のスキルの取り込み手順（公式に明らか。F では入れられたことだけ確かめる）
+- **C・E**: ChatGPT は **Instant と medium 以上の推論で実行環境が違う**ので、両方で行う。medium 以上では Work network access の設定値も記録する。Claude は Allow network egress の設定値と、許可リストの内外のドメインを 1 つずつ試す
+- **D**: Gemini と ChatGPT は導入の可否が公式に無い。Claude は可とあるので、次の会話に残るかだけを見る
+- **F**: ChatGPT は plugin の ZIP（`plugin.json` と `skills/<name>/`）で入れる。**Add ZIP file** が出なければ Plugin Creator、それも駄目ならプロジェクトの指示か貼り付けにする。同梱スクリプトは Instant では動かないとあるので、medium 以上で試す
+- **F**: Gemini は ZIP の直下に `SKILL.md` を置いた版と、フォルダごと固めた版を試す（Claude はフォルダごとと決まっている。1 つの ZIP で両方に使えるかを知るため）
+- **追加**: Gemini のサイドバーに Gems が残っているか（廃止の実施を告げる公式の記述が無い）
+
 ## 読むべきファイル
 
 - Step 1 の調査結果
@@ -31,6 +40,7 @@ type: Plan Step
 - 新規: `probes/README.md`（ユーザー向けの手順。準備・順番・後片付け）
 - 新規: `probes/prompts.md`（貼り付ける文。群ごとに 1 つ）
 - 新規: `probes/probe-skill/`（最小の検証用スキル。参照ファイルとスクリプトを 1 つずつ。`meta:` 無し）と `probes/probe-skill-meta/`（`meta:` あり。ほかは同じ）
+- 新規: `probes/` の下に、ChatGPT 用の `plugin.json`（置き方はこのステップで決める）
 - 新規: `environments/README.md`（記録の形式と、「公式」「実測」「自己申告」の区別）
 
 ## 決定事項・注意点／落とし穴

@@ -8,4 +8,7 @@ type: Plan Step
 
 ## 報告事項
 
+- [ ] Gemini の Gems が予定どおり 2026-12-17 に削除されたかは、公式ページで確認できていない（Step 1）。Step 3 でユーザーの画面を見て、`ai-chat-apps` の `gemini.md` を直す
+- [ ] `ai-chat-apps` の `fetch` は、Claude の変更ログ（claude.com/changelog へ移転）を取れない（Step 1）。今は RSS を `curl` で取る手順で代えている
+
 ## 完了記録
