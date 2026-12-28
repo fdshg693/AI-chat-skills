@@ -25,6 +25,8 @@
 - 英語版を正にする。ChatGPT の日本語版リリースノートは英語版より約 4 か月遅れていた（2026-11 時点）
 - `tav extract` はキャッシュ版を返すことがあるので、上限・モデル名の確認には使わない（SKILL.md に書いた唯一のスキル固有の注意）
 
+- Claude のリリースノートはヘルプの記事から claude.com/changelog へ移った（2026-12-28 に確認）。`fetch` は support.claude.com だけを許すので転送先を取れない。RSS を `curl` で取る
+
 ## スクリプト
 
 すべて `webref_cli.py`（PEP 723 で `requests`・`typer` を宣言。`uv run` で依存が入る）から呼ぶ。
@@ -52,7 +54,7 @@ uv run chat-skills/_plugin/chat-apps-knowledge/skills/ai-chat-apps/webref_cli.py
 
 確認すること:
 
-- 記事数が大きく減っていない（2026-11-18: claude 386・chatgpt 499）。ChatGPT が 0 本ならヘルプセンターのマークアップが変わった。`download_index.py` の `CollectionPageParser`（記事カードは `<a><span>タイトル</span><span>説明</span></a>`）を直す
+- 記事数が大きく減っていない（2026-12-28: claude 420・chatgpt 526）。ChatGPT が 0 本ならヘルプセンターのマークアップが変わった。`download_index.py` の `CollectionPageParser`（記事カードは `<a><span>タイトル</span><span>説明</span></a>`）を直す
 - Claude の行に `lastmod` が付いている（sitemap の取得に失敗すると付かないだけで、索引は書かれる）
 
 ### Gemini の記事一覧を作り直す

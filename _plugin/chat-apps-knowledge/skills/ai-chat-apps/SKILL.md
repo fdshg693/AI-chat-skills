@@ -17,7 +17,7 @@ meta:
   requires_skills: web-lookup
   status: experimental
   description: Official-source answers about the ChatGPT, Gemini and Claude web and desktop apps, with a cross-app feature map
-  version: 0.2.3
+  version: 0.2.4
 ---
 
 # ChatGPT・Gemini・Claude アプリの最新情報
@@ -47,7 +47,7 @@ meta:
 
 | アプリ  | ヘルプセンター                                | 本文の取り方                                                                   | リリースノート                                                                                                                         |
 | ------- | --------------------------------------------- | ------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
-| Claude  | `support.claude.com/en/`                      | `fetch`（下記。`.md` 版を直取得）                                              | `https://support.claude.com/en/articles/12138966-release-notes`（`fetch` で取る）                                                      |
+| Claude  | `support.claude.com/en/`                      | `fetch`（下記。`.md` 版を直取得）                                              | `https://claude.com/changelog/rss.xml`（`curl -sL`。直近 50 件。`fetch` 不可。それより前は [claude-ai.md](claude-ai.md) の情報源）     |
 | ChatGPT | `help.openai.com/en/`                         | `web-lookup` の `page`                                                         | `https://help.openai.com/en/articles/6825453-chatgpt-release-notes`（巨大。先頭から読む）。Business・Enterprise/Edu 版は機能マップ参照 |
 | Gemini  | `support.google.com/gemini/answer/<id>?hl=en` | `web-lookup` の `page`。WEB 版の手順は `&co=GENIE.Platform%3DDesktop` を付ける | `https://gemini.google/release-notes/`                                                                                                 |
 
@@ -79,4 +79,4 @@ uv run "${CLAUDE_SKILL_DIR}/webref_cli.py" fetch https://support.claude.com/en/a
 - 開発者向けドキュメント（developers.openai.com 等）・企業向けの別製品（Gemini Enterprise 等）・別のヘルプセンターの記述を、利用者向けアプリの仕様として流用しない。使う場合は別物だと明記する
 - UI のメニュー名・ボタン名は記憶で書かない。本文にある英語表記をそのまま示し、日本語 UI での名前が分からなければそう書く
 - 横断比較では、1 対 1 に対応しない機能（Claude の projects＋skills＋plugins など）を無理に 1 つに寄せない。[comparison.md](comparison.md) の対応表に従う
-- デスクトップアプリの質問では OS を確かめる。ネイティブ機能は Mac だけのものが多い（Gemini の Windows 版はほぼ WEB 版と同じ）。ChatGPT の macOS・Windows の個別記事は 2026-07 の作り直し前（ChatGPT Classic）の内容が多いので、新アプリでも同じとは断定しない（[desktop.md](desktop.md)）
+- デスクトップアプリの質問では OS を確かめる。ネイティブ機能は Mac だけのものが多い（Gemini の Speak to Window・Computer use 等）。ChatGPT の macOS・Windows の個別記事は 2026-07 の作り直し前（ChatGPT Classic）の内容が多いので、新アプリでも同じとは断定しない（[desktop.md](desktop.md)）

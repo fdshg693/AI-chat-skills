@@ -1,13 +1,14 @@
 # Gemini アプリ（gemini.google.com）機能マップ
 
-最終確認日: 2026-11-18 ／ 対象: gemini.google.com の WEB 版。デスクトップアプリ（Mac・Windows）固有の機能は [desktop.md](desktop.md)。モバイルは記事に差分が書かれている範囲だけ注記する
+最終確認日: 2026-12-28（リリースノート全件と、下の「情報源」に挙げた記事の本文。ほかは 2026-11-18 の本文） ／ 対象: gemini.google.com の WEB 版。デスクトップアプリ（Mac・Windows）固有の機能は [desktop.md](desktop.md)。モバイルは記事に差分が書かれている範囲だけ注記する
 
 機能名 → 公式ページの索引。上限・料金・対応プランの**具体値は書かない**（変わりやすい）。回答前に必ずリンク先の本文を取る（取り方は [SKILL.md](SKILL.md)）。Gemini には索引スクリプトが無い。このファイルに無い記事は `tav search "site:support.google.com/gemini <語>"` で探す。
 
 ## 情報源
 
 - ヘルプセンター: https://support.google.com/gemini/?hl=en （Gemini Apps Help）。記事は `https://support.google.com/gemini/answer/<id>?hl=en`。WEB 版の手順は `&co=GENIE.Platform%3DDesktop` 付きの URL（下では付けてある）
-- 2026-11-18 の確認は、support.google.com が `page` で HTTP 429 を返したため `tav extract` で本文を取った。プラン条件・上限は `page` かブラウザで取り直してから答える。本文を取れなかった記事は「本文未確認」と書いた
+- 2026-12-28 は `page` を 4 秒ずつ空けて 1 本ずつ取り、429 にならなかった。本文を取ったのは 17094296・18560919・17102773・16275805・14903178・17094507・17094710・17209137・16047321・18648722・19051148・15146780 と、desktop.md の Mac・Windows の記事。ほかの記事の条件は 2026-11-18 に `tav extract` で取ったもの。本文を取れていない記事は「本文未確認」と書いた
+- 設定の **Keep Activity** は記事によって **History** と書く（同じ設定と思われるが、改名を明記した記述は未確認）。下の「Keep Activity」は History と読み替える
 - リリースノート: https://gemini.google/release-notes/ （個人向け Gemini アプリ。日本語ロケールで返ると日本語訳と英語原文が混在する。新しい項目ほど英語のまま）
 - プランと上限: [Gemini Apps limits & feature availability](https://support.google.com/gemini/answer/16275805?hl=en)（個人アカウント）、[Use Gemini Apps with a work or school Google Account](https://support.google.com/gemini/answer/14620100?hl=en)（Workspace 版の表）、料金ページ https://gemini.google/subscriptions/ （価格は JS 描画で抜けることがある）
 - 概要ページ: `https://gemini.google/overview/<機能>/`（canvas・deep-research・gemini-live・personal-intelligence 等）。機能の紹介だけ。手順と条件はヘルプを正にする
@@ -25,9 +26,9 @@
 - [カスタムアシスタント・再利用できる指示](#カスタムアシスタント再利用できる指示) — Skills / Gems
 - [外部連携](#外部連携) — Connected Apps / Custom apps (MCP)
 - [メモリ・パーソナライズ](#メモリパーソナライズ) — Memory / Personal Intelligence / Instructions for Gemini
-- [調査](#調査) — Deep Research
-- [作成物](#作成物) — Canvas / Images (Nano Banana) / Create video / Create music / Storybook
-- [エージェント・自動化](#エージェント自動化) — Tasks / Schedules / Auto browse (Gemini in Chrome) / Gemini Spark
+- [調査](#調査) — Deep Research / File uploads
+- [作成物](#作成物) — Canvas / Images (Nano Banana) / Create video / Create music / Storybook / File generation
+- [エージェント・自動化](#エージェント自動化) — Gemini agent / Tasks / Schedules / Auto browse (Gemini in Chrome) / Gemini Spark
 - [音声](#音声) — Gemini Live / Audio Overviews
 - [共有・チーム管理](#共有チーム管理) — Share a chat / Share a Gem / Work and school accounts
 - [プランと上限](#プランと上限) — Plans and limits / Models
@@ -48,19 +49,19 @@
 ### Skills
 
 - **概要**: 再利用できる指示（`SKILL.md`＋参照ファイル）。どのチャット・タスクでも使え、関連すると自動で適用され、複数を重ねて使える。Gems の後継
-- **入口**: 上部の **Skills**（Skills ページ。Gemini と対話して作る・テンプレート・`SKILL.md` やフォルダ／.zip のアップロード）。チャットで `/`（今後 `@`）＋スキル名で指定。リリースノート（2026-10-13）では左メニューの［カスタマイズ］からも追加できる
+- **入口**: サイドバーの **Customize** → **Skills**（無ければ先に **More**）→ **Create**（**Create with Gemini**／**Create manually**／**Upload**）。チャットで `/`（新しい画面は `@`）＋スキル名で指定
 - **公式ページ**: [Create & manage skills for Gemini Apps](https://support.google.com/gemini/answer/17094296?hl=en&co=GENIE.Platform%3DDesktop)、[Write effective skills for Gemini Apps](https://support.google.com/gemini/answer/17102773?hl=en)、[About the transition from Gems to skills](https://support.google.com/gemini/answer/18560919?hl=en)
-- **プラン・提供範囲**: 18 歳以上・個人アカウント（仕事・学校アカウントは今後）。WEB・モバイル・Mac アプリ。ファイルのアップロードで作るのは WEB と Mac アプリだけ。根拠: 17094296・18560919
-- **注意**: 他プラットフォームの `SKILL.md` を取り込める。インターネットにアクセスするスクリプトは不可。Canvas・Deep Research・Create video・Create music・Guided learning とはまだ併用できない。Keep Activity オフでは Connected Apps（Workspace 等）を使えない。同時に有効にできる数に上限がある
+- **プラン・提供範囲**: 18 歳以上でサインイン。WEB・モバイル・Mac アプリ。仕事・学校アカウントは移行記事が「まもなく」とし、17094296 には個人限定の記載が無くなった。ファイルのアップロードで作るのは WEB と Mac アプリだけ、共有は WEB だけ。根拠: 17094296・18560919
+- **注意**: 取り込みは `SKILL.md` 単体・フォルダ・`.zip`（main folder に `SKILL.md`。ZIP の直下か、1 段のフォルダの中でもよいかは書かれていない）。`name` は小文字とハイフン、`description` は 1024 字まで、合計 100 MB まで。受け付ける拡張子は本文に表がある（`.py`・`.sh`・`.js` は可、`.ts`・`.sql` は不可。`.pyc`・`.DS_Store` が混ざると失敗することがある）。自動で使うかは `name` と `description` だけで判断する（17102773）。同時に有効にできるのは 100 個まで。インターネットにアクセスするスクリプトは不可。Canvas・Deep Research・Create video・Create music・Guided learning とはまだ併用できない。共有（Viewer／Editor）は Drive に写しを作る方式で、notebook を付けた skill は共有できない。Keep Activity オフでは Connected Apps を使えない
 
 ### Gems
 
-- **別名**: 個人アカウントでは skills に移行中（[Skills](#skills)）
+- **別名**: 個人アカウントの後継は skills（[Skills](#skills)）
 - **概要**: 指示と Knowledge ファイルを持つカスタム版の Gemini。premade Gems もある
-- **入口**: サイドバーの **Gems**
+- **入口**: 個人アカウント（18 歳以上）は廃止日を過ぎた。仕事・学校アカウントなどはサイドバーの **Gems**
 - **公式ページ**: [About the transition from Gems to skills](https://support.google.com/gemini/answer/18560919?hl=en)（最初に読む）、[Use Gems in Gemini Apps](https://support.google.com/gemini/answer/15146780?hl=en)、[Get started with Gems](https://support.google.com/gemini/answer/15236321?hl=en)、[Tips for creating custom Gems](https://support.google.com/gemini/answer/15235603?hl=en)、[Share a Gem](#share-a-gem)
-- **プラン・提供範囲**: 移行の日程（18560919）: 個人アカウント（18 歳以上）は **2026-11-17 に読み取り専用**（使う・編集する・新規作成するのは不可）、**2026-12-17 に削除**。18 歳未満の個人アカウントは後日。Workspace の business・enterprise・nonprofit は 2027-03、education は 2027-06
-- **注意**: 削除時に skills へ自動で作り直される（手動で先に作り直す手順も 18560919）。個人アカウントで「Gem を作りたい・共有したい」と聞かれたら、2026-11-17 以降は作れないことと skills を案内する。仕事・学校アカウントは 2027 年の移行日まで Gems を使える。15146780 等の Gems 記事は移行前の内容のまま残っている
+- **プラン・提供範囲**: 日程（18560919）: 個人アカウント（18 歳以上）は 2026-11-17 に読み取り専用、**2026-12-17 に削除**。18 歳未満の個人アカウントは後日。Workspace の business・enterprise・nonprofit は 2027-03、education は 2027-06
+- **注意**: **予定どおり削除されたかは、公式ページでは確認できていない**（2026-12-28）。18560919 は「12-17 に削除する」という予定の文のままで、15146780 も「まもなく移行」のまま、リリースノートにも削除の項目が無い。延期の告知も無いので、個人アカウントには廃止済みとして skills を案内し、実画面での確認を促す。削除時に skills へ自動で作り直され（100 MB を超える分と非対応の形式のファイルは落ちる）、共有の権限も引き継がれる
 
 ## 外部連携
 
@@ -79,7 +80,7 @@
 - **入口**: Connected Apps settings で MCP サーバー URL を入力（Dynamic Client Registration 非対応なら "Advanced features" の **Show more** で認証情報）。"Custom apps" の下で解除・削除
 - **公式ページ**: [Connect & manage custom apps for Gemini Apps](https://support.google.com/gemini/answer/17209137?hl=en&co=GENIE.Platform%3DDesktop)
 - **プラン・提供範囲**: **18 歳以上かつ米国**・**個人アカウント**（仕事・学校は不可）・Keep Activity オン・英語のみ。追加は WEB からだけ（追加後はモバイルでも使える）。根拠: 17209137
-- **注意**: 日本在住なら現時点で使えない（地域拡大はリリースノート 2026-11-17 分まで見当たらない。2026-11-18 確認）。開発者向けの Connected Apps Platform・Gemini Developer Mode は別文書。Gemini Enterprise・Gemini Spark の MCP 情報を混ぜない。書き込み操作は手動確認が必要と本文にある
+- **注意**: 日本在住なら現時点で使えない（2026-12-28 の本文でも米国のみ）。開発者向けの Connected Apps Platform・Gemini Developer Mode は別文書。Gemini Enterprise の MCP 情報を混ぜない。書き込み操作は手動確認が必要と本文にある
 
 ## メモリ・パーソナライズ
 
@@ -117,6 +118,14 @@
 - **公式ページ**: [Use Deep Research in Gemini Apps](https://support.google.com/gemini/answer/15719111?hl=en&co=GENIE.Platform%3DDesktop)。概要 https://gemini.google/overview/deep-research/
 - **プラン・提供範囲**: 18 歳以上・サインイン。全員が使えるが、日次の件数・同時実行数に上限があり、Pro・Ultra は上限が高く Pro モデルを選べる。図表・シミュレーター入りのレポートは Ultra のみ。根拠: 15719111・16275805
 - **注意**: Gmail・Drive をソースにするには Google Workspace アプリの接続が必要。過去のレポートを探すには Keep Activity オン。skills とは併用できない
+
+### File uploads
+
+- **概要**: 文書・表・画像・動画・コードのフォルダ・GitHub リポジトリ・ZIP を付けて質問・分析する。表からグラフも作れる
+- **入口**: **Add files**
+- **公式ページ**: [Attach & analyze files in Gemini Apps](https://support.google.com/gemini/answer/14903178?hl=en&co=GENIE.Platform%3DDesktop)
+- **プラン・提供範囲**: サインイン必須。個数・大きさ・動画と音声の長さの上限は本文（一部はプラン依存）。根拠: 14903178
+- **注意**: チャットの中のコード実行環境（言語・時間・パッケージ）を説明した公式ヘルプは見つかっていない（2026-12-28）
 
 ## 作成物
 
@@ -156,7 +165,22 @@
 - **公式ページ**: [Create an illustrated storybook in Gemini Apps](https://support.google.com/gemini/answer/16434396?hl=en)
 - **注意**: 本文未確認
 
+### File generation
+
+- **概要**: チャットで頼むと、Google ドキュメント等・PDF・Word・Excel・CSV・LaTeX・TXT・RTF・Markdown のファイルを作る。端末に保存するか Drive に書き出す
+- **公式ページ**: [You can now easily generate files in Gemini](https://blog.google/innovation-and-ai/products/gemini-app/generate-files-in-gemini/)（公式ブログ。ヘルプの記事は未特定）
+- **プラン・提供範囲**: 全ユーザー・全世界。根拠: 同上
+
 ## エージェント・自動化
+
+### Gemini agent
+
+- **別名**: サイドバーの **Agent**。旧 Labs の「Gemini Agent」（16596215）とは別の世代
+- **概要**: 1 本の続いた会話で、質問・バックグラウンドのタスク・先回りの通知をまとめて扱う（2026-12-14〜）
+- **入口**: サイドバーの **Agent** → 初回の設定
+- **公式ページ**: [Use & manage your agent in Gemini Apps](https://support.google.com/gemini/answer/19051148?hl=en)、概要 https://gemini.google/overview/agent/
+- **プラン・提供範囲**: 無料。18 歳以上・個人アカウント・History オン・tasks オン・Google Workspace の接続。**米国・オーストラリア・カナダ・韓国のみ**（日本は対象外）。段階展開中。根拠: 19051148
+- **注意**: モデルは選べない。購入とテキストメッセージは米国のみ
 
 ### Tasks
 
@@ -164,16 +188,16 @@
 - **概要**: バックグラウンドで複数ステップの作業をさせる。Connected Apps・skills・ログイン済みサイト・Personal Intelligence 等を使い、ブラウザ操作（ローカルの Chrome またはクラウドの remote browser）もする。結果はファイル（PDF・スライド等）にもできる
 - **入口**: テキストボックスの下の **Task**。タスクスレッドで進行・確認
 - **公式ページ**: [Manage your tasks & workflows in Gemini Apps](https://support.google.com/gemini/answer/17094507?hl=en&co=GENIE.Platform%3DDesktop)、[Find & manage your tasks](https://support.google.com/gemini/answer/17094196?hl=en)（本文未確認）、[Manage browser & app permissions for tasks](https://support.google.com/gemini/answer/18766567?hl=en)（本文未確認）
-- **プラン・提供範囲**: 記事本文（tav 経由で取得）は 18 歳以上・個人アカウント・**Google AI Pro または Ultra**・Keep Activity オン、EEA・ナイジェリア・スイス・英国を除く、とする。一方 2026-11-17 のリリースノートは「米国・インド・カナダ・オーストラリア・日本・韓国で無料で展開」とする。根拠: 17094507・リリースノート
-- **注意**: **公式どうしの食い違い（要確認）**。記事が未更新か取得した版が古い可能性がある。回答では両方を示し、`page` で記事を取り直すか実画面で確かめるよう促す。メール（gemini@google.com）・テキストメッセージ・Google Pay 決済・電話の代行は 2026-11-17 時点で米国・英語・個人アカウント（18 歳以上）のみ（記事 18745518・18941404・18891937・18336420 は本文未確認）
+- **プラン・提供範囲**: 18 歳以上・個人アカウント・History オン。Gemini アプリの提供地域のうち EEA・ナイジェリア・スイス・英国を除く（日本を含む）。**有料プランの条件は無くなった**。WEB・モバイル・Mac アプリ。根拠: 17094507（2026-12-28）
+- **注意**: 2026-11-18 時点の「有料のみか無料か」の食い違いは、記事の更新で解消した。メール・テキストメッセージ・Google Pay 決済・電話の代行は国の条件が別にある（記事 18745518・18941404・18891937・18336420 は本文未確認）
 
 ### Schedules
 
 - **概要**: 2 種類ある。(1) タスクのスケジュール: 時刻・Gmail の受信・トピック監視をきっかけにタスクを実行する。(2) チャットのスケジュール: 決めた時刻に回答を用意する（日次ダイジェスト等）
 - **入口**: (1) **Task** で会話的に作る、または Scheduled ページで時刻ベースだけ手動作成。(2) プロンプトに時刻と頻度を書く。完了はサイドバーの未読と Scheduled ページで分かる
 - **公式ページ**: (1) [Create & manage schedules for tasks in Gemini](https://support.google.com/gemini/answer/17094710?hl=en&co=GENIE.Platform%3DDesktop)、(2) [Schedules in Gemini Apps](https://support.google.com/gemini/answer/16316416?hl=en&co=GENIE.Platform%3DDesktop)
-- **プラン・提供範囲**: (1) は Tasks と同じ条件＋Personal Intelligence へのオプトイン（記事本文）。(2) は個人アカウントまたは対象 Workspace エディションの仕事・学校アカウント、Keep Activity オン、段階展開中。根拠: 17094710・16316416
-- **注意**: どちらのスケジュールかを先に確かめる。(1) の条件は [Tasks](#tasks) と同じ食い違いがある
+- **プラン・提供範囲**: (1) は Tasks と同じ条件。Google AI Pro・Ultra は時刻・Gmail の受信・トピック監視の 3 種、無料と AI Plus は 1 日 1 回までのおおまかな時間帯だけ。(2) は個人アカウントまたは対象 Workspace エディションの仕事・学校アカウント、Keep Activity オン、段階展開中。根拠: 17094710・16316416
+- **注意**: どちらのスケジュールかを先に確かめる
 
 ### Auto browse (Gemini in Chrome)
 
@@ -188,13 +212,13 @@
 - **概要**: 代わりに作業を進める常駐の個人エージェント（リリースノートの説明）。アプリメニューの Spark タブ
 - **公式ページ**: リリースノート 2026-05-19（https://gemini.google/release-notes/ ）。ヘルプ記事は 2026-11-18 の記事一覧に無い
 - **プラン・提供範囲**: リリースノート時点で trusted testers と、米国の Google AI Ultra（18 歳以上）向けベータ
-- **注意**: Spark の条件を Tasks や custom apps の質問に流用しない
+- **注意**: Spark の条件を Tasks や custom apps の質問に流用しない。タスクの記事（17094507）は検索結果に「Use Gemini Spark to manage your tasks」の旧題で残っており、Tasks に改名されたと思われる（明記した公式の記述は未確認）
 
 ## 音声
 
 ### Gemini Live
 
-- **概要**: リアルタイムの音声会話（カメラ・画面共有を含む）。2026-05-19 のリリースノートでチャットに統合され、音声と文字入力を切り替えられるようになった（Android・iOS）
+- **概要**: リアルタイムの音声会話（カメラ・画面共有を含む）。2026-05-19 のリリースノートでチャットに統合され、音声と文字入力を切り替えられるようになった（Android・iOS）。2026-12-14 に次世代版が出て、会話しながら複数のタスクを任せられる（Android・iOS、無料。EEA・英国・スイス・ナイジェリアを除く）
 - **公式ページ**: [Talk naturally with Gemini Live - Android](https://support.google.com/gemini/answer/15274899?hl=en)（モバイル）、[Go Live with Gemini in Chrome](https://support.google.com/gemini/answer/16363185?hl=en)（デスクトップの Chrome）。概要 https://gemini.google/overview/gemini-live/
 - **注意**: 本文未確認。gemini.google.com の WEB 版で Live が使えるかは確認できていない。デスクトップでは Gemini in Chrome の Live の記事を見る
 
@@ -221,28 +245,28 @@
 - **入口**: **Gems** → 共有。一般アクセスは Public／Anyone with the link／Your organization／Private
 - **公式ページ**: [Share a Gem from Gemini Apps](https://support.google.com/gemini/answer/16504957?hl=en&co=GENIE.Platform%3DDesktop)
 - **プラン・提供範囲**: サインイン必須。仕事・学校アカウントは組織の Drive 共有設定に従い、Public／リンク共有が出ないことがある。根拠: 16504957
-- **注意**: 個人アカウントでは 2026-11-17 に Gems が読み取り専用、12-17 に削除（[Gems](#gems)）。skills の共有は未提供で、18560919 の FAQ が「数週間のうちに（in the coming weeks）共有・Drive ファイル・notebooks を追加する」とする（2026-11-18 時点）。移行した Gem の共有権限は skill に引き継がれ、共有を受けた側は Skills ページの "All" に無効の状態で出て、受け入れの通知が来る。それまでの代替は skill の Download（.zip）と Upload だが、公式が共有手段として案内しているわけではない。NotebookLM のノートブックは共有 Gem のソースにできない
+- **注意**: 個人アカウントの Gems は廃止日を過ぎた（[Gems](#gems)）。今は skills を共有する（WEB の Skills ページ → More → **Share skill**。Viewer／Editor。[Skills](#skills)）。共有を受けた skill は "All" に無効の状態で出る。NotebookLM のノートブックは共有 Gem のソースにできない
 
 ### Work and school accounts
 
 - **概要**: Workspace ライセンスで gemini.google.com を使う場合。使える機能・上限・データの扱いはエディションで決まる
 - **公式ページ**: [Use Gemini Apps with a work or school Google Account - Business / Enterprise](https://support.google.com/gemini/answer/14620100?hl=en)（学校向けは本文のリンク `co=DASHER._Family=Education`）、[Use apps connected to Gemini with a work or school Google Account](https://support.google.com/gemini/answer/14959807?hl=en)（本文未確認）
 - **プラン・提供範囲**: 18 歳以上。エディション別の表が 14620100 にある。根拠: 14620100
-- **注意**: custom apps・Memory・Personal Intelligence・Tasks・skills は 2026-11-18 時点で個人アカウントのみ（各記事）。個人向け上限（16275805）と混ぜない
+- **注意**: custom apps・Memory・Personal Intelligence・Tasks・Gemini agent は個人アカウントのみ（各記事）。skills は [Skills](#skills) を見る。個人向け上限（16275805）と混ぜない
 
 ## プランと上限
 
 ### Plans and limits
 
 - **概要**: 無料と、Google AI Plus・Google AI Pro・Google AI Ultra の有料プラン。モデル別のプロンプト数・コンテキスト長・機能ごとの上限
-- **公式ページ**: [Gemini Apps limits & feature availability](https://support.google.com/gemini/answer/16275805?hl=en)（本文未確認）、[Manage your Google AI plan from Gemini Apps](https://support.google.com/gemini/answer/14517446?hl=en)（本文未確認）、[Get Started with Gemini Go](https://support.google.com/gemini/answer/17079170?hl=en)（本文未確認。どのような提供形態かは未確認）、料金 https://gemini.google/subscriptions/
-- **注意**: 16275805 は `tav extract` で旧モデル名の古い版が返った前例がある。`page` かブラウザで取る。Ultra は複数の価格帯がある（2026-05-19 のリリースノート）。学生向けの無料提供はリリースノート参照（2026-08-19）
+- **公式ページ**: [Gemini Apps limits & feature availability](https://support.google.com/gemini/answer/16275805?hl=en)、[Manage your Google AI plan from Gemini Apps](https://support.google.com/gemini/answer/14517446?hl=en)（本文未確認）、[Get Started with Gemini Go](https://support.google.com/gemini/answer/17079170?hl=en)（本文未確認。どのような提供形態かは未確認）、料金 https://gemini.google/subscriptions/
+- **注意**: 上限はプロンプト数ではなく計算量で測り、5 時間と週の枠がある（残量は **Settings → Usage Limits**）。16275805 の機能別の表は、対応の印が画像なので `page` では空欄になる。ブラウザで確かめる。`tav extract` は旧モデル名の古い版を返した前例がある
 
 ### Models
 
-- **概要**: モデルピッカーで選ぶ（Fast・Thinking・Pro 等。2026-10-13 に Pro・Ultra 向けの Gemini 4 Argon、Ultra 向けの Deep Think モード）
-- **公式ページ**: [About Gemini models](https://support.google.com/gemini/answer/18648722?hl=en)（本文未確認）、リリースノート
-- **注意**: モデル名は数か月で変わる。記憶で答えず、18648722 とリリースノートの先頭を見る
+- **概要**: モデルピッカーで選ぶ。18648722 の表記は Auto・Helium・Neon・Carbon と、思考の深さ Low・Medium・High。使えるモデルはプランで変わる
+- **公式ページ**: [About Gemini models](https://support.google.com/gemini/answer/18648722?hl=en)、リリースノート
+- **注意**: **モデル名が公式どうしで食い違う**（2026-12-28）。18648722 は Helium・Neon・Carbon、リリースノートと 19051148 は Gemini 4 Hydrogen・Gemini 4 Argon と書く。両方を示し、実画面での確認を促す
 
 ## 廃止・終了した機能
 
@@ -250,7 +274,7 @@
 
 - **概要**: Google Labs のミニアプリ・ワークフロー作成（Gems from Google Labs）と Opal
 - **公式ページ**: [Create & manage AI mini-apps or custom workflows as Gems from Google Labs](https://support.google.com/gemini/answer/16802014?hl=en)（本文未確認）、[About the transition from Gems to skills](https://support.google.com/gemini/answer/18560919?hl=en)
-- **注意**: 18560919 によると、Gems の移行と同じ 2026 年 11 月に終了する（Opal の FAQ は developers.google.com/opal/faq）
+- **注意**: 18560919 によると、Gems の移行と同じ 2026 年 11 月に終了（予定の文のまま。終了を告げる記述は未確認。Opal の FAQ は developers.google.com/opal/faq）
 
 ### Extensions
 
@@ -260,4 +284,4 @@
 ### Gemini Advanced
 
 - **概要**: 旧有料プラン名。Google AI Pro に改名（リリースノート）
-- **注意**: 同様に「過去のチャット」は Memory に改名（[Memory](#memory)）、Gems は skills に移行中（[Gems](#gems)）
+- **注意**: 同様に「過去のチャット」は Memory に改名（[Memory](#memory)）、Gems は skills に置き換わった（[Gems](#gems)）

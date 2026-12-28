@@ -21,6 +21,15 @@ type: Plan Step
 | E. ネットワーク | 実行環境から外に出られるか（AI の Web 検索機能とは別）                                             | 公開ページを 1 つ取得する                                            |
 | F. スキル       | 取り込み、自動起動、参照ファイルとスクリプトの読み込み、frontmatter の受け付け                     | 検証用スキルを入れ、本文・参照ファイルにだけ書いた合言葉を答えさせる |
 
+Step 1 で絞った結果:
+
+- 減らすもの: 添付の種類と上限、Claude・Gemini のスキルの取り込み手順（公式に明らか。F では入れられたことだけ確かめる）
+- **C・E**: ChatGPT は **Instant と medium 以上の推論で実行環境が違う**ので、両方で行う。medium 以上では Work network access の設定値も記録する。Claude は Allow network egress の設定値と、許可リストの内外のドメインを 1 つずつ試す
+- **D**: Gemini と ChatGPT は導入の可否が公式に無い。Claude は可とあるので、次の会話に残るかだけを見る
+- **F**: ChatGPT は plugin の ZIP（`plugin.json` と `skills/<name>/`）で入れる。**Add ZIP file** が出なければ Plugin Creator、それも駄目ならプロジェクトの指示か貼り付けにする。同梱スクリプトは Instant では動かないとあるので、medium 以上で試す
+- **F**: Gemini は ZIP の直下に `SKILL.md` を置いた版と、フォルダごと固めた版を試す（Claude はフォルダごとと決まっている。1 つの ZIP で両方に使えるかを知るため）
+- **追加**: Gemini のサイドバーに Gems が残っているか（廃止の実施を告げる公式の記述が無い）
+
 ## 読むべきファイル
 
 - Step 1 の調査結果
@@ -31,6 +40,9 @@ type: Plan Step
 - 新規: `probes/README.md`（ユーザー向けの手順。準備・順番・後片付け）
 - 新規: `probes/prompts.md`（貼り付ける文。群ごとに 1 つ）
 - 新規: `probes/probe-skill/`（最小の検証用スキル。参照ファイルとスクリプトを 1 つずつ。`meta:` 無し）と `probes/probe-skill-meta/`（`meta:` あり。ほかは同じ）
+- 新規: `probes/chatgpt-plugin/plugin.json`（ChatGPT 用。スキルは写さず、ZIP を作るときに組み込む）
+- 新規: `probes/build_zips.py`（アップロードする ZIP を作る）と `probes/attachments/probe-a.csv`（A の添付）
+- 変更: `README.md`（構成の表に `environments/`）
 - 新規: `environments/README.md`（記録の形式と、「公式」「実測」「自己申告」の区別）
 
 ## 決定事項・注意点／落とし穴
@@ -41,14 +53,21 @@ type: Plan Step
 - `probes/` がアンブレラの走査から外れていることを先に確かめる。外れていないと、コミット時に `meta:` が足されて 2 つの版の差が消える。
 - `meta:` のある版と無い版で、独自の項目が受け付けられるかを F で確かめる。
 
+## 計画との差分
+
+- ZIP を作るスクリプトを足した。スキル 2 つ × 形 2 つ × スキル単体／plugin の 8 個を手で固めると、形を間違えやすいため。ChatGPT の plugin も、ZIP の直下に置く形とフォルダごとの形のどちらが通るかが公式に無いので、両方を作る。
+- AI が出力を推測で作るのを見分けるため、C と F は貼るたびに変える数字のハッシュで、B は実行環境が作った乱数と経過時間で判定する。
+- 貼る Python は、待ち時間を縮めたうえで手元で動かした。D1 は PEP 668 の環境で誤って「不可」になったので直した。3 アプリではまだ動かしていない。
+- ChatGPT は 2 つの条件で行うので、40 分ほどになる。
+
 ## ルール更新ポイント
 
 - なし（記録の形式は `environments/README.md` が持つ）
 
 ## 作業単位
 
-- [ ] 記録の形式と、検証用スキル
-- [ ] 貼り付ける文とユーザー向けの手順
+- [x] 記録の形式と、検証用スキル
+- [x] 貼り付ける文とユーザー向けの手順
 
 ## 進め方
 

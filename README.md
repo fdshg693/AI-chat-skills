@@ -13,6 +13,7 @@
 | [skills/](skills/)                                           | チャットの中で動くスキル（`skills/<name>/SKILL.md`）                                          |
 | [_plugin/chat-apps-knowledge/](_plugin/chat-apps-knowledge/) | チャットアプリの機能・設定を、手元のコーディングエージェントに説明する Claude Code プラグイン |
 | [probes/](probes/)                                           | 各チャットの実行環境を確かめる手順と、検証用のスキル                                          |
+| [environments/](environments/)                               | 検証で分かった、各チャットの実行環境の記録                                                    |
 | [plans/](plans/)                                             | 実装プラン                                                                                    |
 
 このリポジトリは [fdshg693/AI](https://github.com/fdshg693/AI) のサブモジュール（`chat-skills/`）。検査とフックはアンブレラ側にあるので、変更するときはアンブレラから clone する。
