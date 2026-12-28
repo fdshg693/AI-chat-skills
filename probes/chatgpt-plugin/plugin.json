@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "probe-plugin",
+  "version": "1.0.0",
+  "description": "Harmless test plugin that shows what a bundled skill can use in ChatGPT."
+}

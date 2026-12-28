@@ -20,7 +20,7 @@ type: Plan Step
 
 - 新規: `docs/writing-chat-skills.md`
 - 変更: `AGENTS.md`・`README.md`（使い方と届け方）
-- 新規（必要になったときだけ）: ZIP を作るスクリプト
+- 新規（必要になったときだけ）: ZIP を作るスクリプト（検証用の `probes/build_zips.py` を元にできる）
 
 ## 決定事項・注意点／落とし穴
 
